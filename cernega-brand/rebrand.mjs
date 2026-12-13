@@ -66,6 +66,15 @@ if (fs.existsSync(mf)) {
   fs.writeFileSync(mf, JSON.stringify(j, null, 2) + "\n");
 }
 
+// Allow exercise pictures from the free exercise database
+const nc = path.join(root, "next.config.ts");
+if (fs.existsSync(nc)) {
+  const t = fs.readFileSync(nc, "utf8");
+  if (!t.includes("raw.githubusercontent.com")) {
+    fs.writeFileSync(nc, t.replace("remotePatterns: [", 'remotePatterns: [\n      { protocol: "https", hostname: "raw.githubusercontent.com" },'));
+  }
+}
+
 // Copy logo, icons and sharing images over the old ones
 const assets = path.join(root, "cernega-brand", "assets");
 let copied = 0;
