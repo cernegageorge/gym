@@ -6,6 +6,8 @@ import path from "node:path";
 const NAME = "Cernega";
 const DOMAIN = "gym.cernega.ro";
 const EMAIL = "george@cernega.ro"; // change this if you want another contact address
+const DONATE = "https://revolut.me/georgecernega";
+const OWNER = "George Cernega";
 
 const root = process.cwd();
 if (!fs.existsSync(path.join(root, "package.json")) || !fs.existsSync(path.join(root, "src"))) {
@@ -18,6 +20,15 @@ const extraFiles = ["public/manifest.json", "app/robots.txt"];
 const exts = new Set([".ts", ".tsx", ".js", ".mjs", ".mdx", ".md", ".json"]);
 
 const rules = [
+  // links and people from the original project
+  [/https:\/\/ko-fi\.com\/workoutcool[^"'\s)]*/g, DONATE],
+  [/https:\/\/github\.com\/sponsors\/snouzy/gi, DONATE],
+  [/https:\/\/github\.com\/Snouzy\/workout-cool[^"'\s)]*/g, `https://${DOMAIN}`],
+  [/https:\/\/(twitter|x)\.com\/(workout_cool|snouzy_biceps)/g, `https://${DOMAIN}`],
+  [/coolworkout6@gmail\.com/g, EMAIL],
+  [/"@snouzy_biceps"/g, '""'],
+  [/Mathias BRADICEANU/g, OWNER],
+  [/, Strada Fagului 40F, 077010 Afumați/g, ""],
   [/https?:\/\/(www\.)?workout\.cool/g, `https://${DOMAIN}`],
   [/(hello|support)@workout\.cool/gi, EMAIL],
   [/(hello|support)@WorkoutCool\.io/g, EMAIL],
@@ -25,7 +36,7 @@ const rules = [
   [/Workout\.cool/g, NAME],
   [/Workout Cool/g, NAME],
   [/workout cool/g, NAME],
-  [/WorkoutCool(?![A-Za-z.])/g, NAME], // leaves image names like WorkoutCoolHappy.png alone
+  [/WorkoutCool(?![A-Za-z]|\.io)/g, NAME], // leaves image names like WorkoutCoolHappy.png alone
   [/(?<![.@\/a-z])workout\.cool(?![a-z])/g, DOMAIN], // leaves com.workout.cool (app ids) alone
 ];
 
@@ -81,6 +92,31 @@ edit("proxy.ts", [
 ]);
 edit("locales/client.ts", [[/export const languages = \[[^\]]*\];/, 'export const languages = ["en"];']]);
 edit("src/features/layout/Header.tsx", [[/\n\s*<LanguageSelector \/>/, ""]]);
+
+// Footer: only the e-mail icon, Donate goes to Revolut
+edit("src/features/layout/Footer.tsx", [
+  [/const SOCIAL_LINKS = \[[\s\S]*?\n\];/, `const SOCIAL_LINKS = [\n  {\n    href: "mailto:${EMAIL}",\n    icon: Mail,\n    label: "Email",\n  },\n];`],
+]);
+// Donation banner and pop-up: Revolut only
+edit("src/components/ui/donation-alert.tsx", [
+  [/\{" "\}\s*or\{" "\}\s*<Link[\s\S]*?GitHub Sponsors\s*<\/Link>/, ""],
+  [/>\s*Ko-fi\s*</, ">Revolut<"],
+]);
+edit("src/features/workout-session/ui/donation-modal.tsx", [
+  [/\s*<iframe[\s\S]*?<\/iframe>/, ""],
+  [/\s*<Button\s+className="flex-1 bg-gradient-to-r from-purple-500[\s\S]*?GitHub Sponsors\s*<\/Button>/, ""],
+  [/(<Coffee [^>]*\/>)\s*Ko-fi/, "$1\n                Revolut"],
+]);
+edit("locales/en.ts", [
+  [/discord_community: "Discord community"/, 'discord_community: "Community"'],
+  [/"Community support \(discord or [^)]*\)"/, `"Support by e-mail (${EMAIL})"`],
+  [/"Open discussions \(github\/discord\)"/, '"Open discussions by e-mail"'],
+]);
+// No release notes from the original project in the top bar
+edit("src/features/layout/Header.tsx", [[/\n\s*<ReleaseNotesDialog \/>/, ""]]);
+// Own About page
+const about = path.join(root, "cernega-brand", "about.mdx");
+if (fs.existsSync(about)) fs.copyFileSync(about, path.join(root, "content", "about", "en.mdx"));
 
 // Allow exercise pictures from the free exercise database
 const nc = path.join(root, "next.config.ts");

@@ -46,12 +46,12 @@ export function DonationModal({ isOpen, onClose }: DonationModalProps) {
   }, [onClose]);
 
   const handleDonateKofi = () => {
-    window.open("https://ko-fi.com/workoutcool", "_blank");
+    window.open("https://revolut.me/georgecernega", "_blank");
     onClose();
   };
 
   const handleDonateGitHub = () => {
-    window.open("https://github.com/sponsors/snouzy", "_blank");
+    window.open("https://revolut.me/georgecernega", "_blank");
     onClose();
   };
 
@@ -128,14 +128,6 @@ export function DonationModal({ isOpen, onClose }: DonationModalProps) {
             </ul>
             <p className="text-xs text-center text-green-700 dark:text-green-400 mt-2 font-medium">{t("donation_modal.impact_footer")}</p>
           </div>
-
-          <iframe
-            height="700"
-            id="kofiframe"
-            src="https://ko-fi.com/workoutcool/?hidefeed=true&widget=true&embed=true&preview=true"
-            style={{ border: "none", width: "100%", padding: "4px" }}
-            title="workoutcool"
-          ></iframe>
         </div>
 
         {/* Actions */}
@@ -169,15 +161,7 @@ export function DonationModal({ isOpen, onClose }: DonationModalProps) {
                 size="large"
               >
                 <Coffee className="h-4 w-4 mr-2" />
-                Ko-fi
-              </Button>
-              <Button
-                className="flex-1 bg-gradient-to-r from-purple-500 to-blue-500 hover:from-purple-600 hover:to-blue-600 text-white border-0"
-                onClick={handleDonateGitHub}
-                size="large"
-              >
-                <Github className="h-4 w-4 mr-2" />
-                GitHub Sponsors
+                Revolut
               </Button>
             </div>
             <Button className="w-full" onClick={onClose} size="small" variant="outline">

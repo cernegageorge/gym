@@ -258,7 +258,7 @@ export default {
         personalized_recommendations: "Personalized recommendations",
         pro_templates: "Pro templates (Powerlifting, bodybuilding, etc.)",
         community_access: "Community access",
-        discord_community: "Discord community",
+        discord_community: "Community",
         private_chat: "Private 1:1 chat with coach",
         community_support: "Community support",
         priority_support: "Priority support",
@@ -340,8 +340,8 @@ export default {
       additional_support: {
         title: "Still have questions?",
         description: "Our fitness-focused community is here to help you succeed",
-        community: "Community support (discord or george@cernega.ro)",
-        discussions: "Open discussions (github/discord)",
+        community: "Support by e-mail (george@cernega.ro)",
+        discussions: "Open discussions by e-mail",
         roadmap: "Transparent roadmap (github)",
       },
     },
@@ -1481,7 +1481,7 @@ export default {
       note_2025_06_23: {
         title: "🇵🇹 Portuguese Support & Donation Banner",
         content:
-          "The app now supports <strong>Portuguese</strong>! We've also added a <em>donation banner</em> to help support the ongoing costs of the project via <a href='https://github.com/sponsors/snouzy' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>GitHub Sponsors</a> or <a href='https://ko-fi.com/workoutcool' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>Ko-fi</a>. 🙏",
+          "The app now supports <strong>Portuguese</strong>! We've also added a <em>donation banner</em> to help support the ongoing costs of the project via <a href='https://revolut.me/georgecernega' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>GitHub Sponsors</a> or <a href='https://revolut.me/georgecernega' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>Ko-fi</a>. 🙏",
       },
       note_2025_06_22: {
         title: "🌍 New Languages & Performance Boost!",

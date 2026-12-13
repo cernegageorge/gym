@@ -1507,7 +1507,7 @@ export default {
       note_2025_06_23: {
         title: "🇵🇹 Support Portugais & Bannière de Don",
         content:
-          "L'app supporte maintenant le <strong>portugais</strong> ! Nous avons aussi ajouté une <em>bannière de don</em> pour aider à supporter les coûts du projet via <a href='https://github.com/sponsors/snouzy' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>GitHub Sponsors</a> ou <a href='https://ko-fi.com/workoutcool' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>Ko-fi</a>.",
+          "L'app supporte maintenant le <strong>portugais</strong> ! Nous avons aussi ajouté une <em>bannière de don</em> pour aider à supporter les coûts du projet via <a href='https://revolut.me/georgecernega' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>GitHub Sponsors</a> ou <a href='https://revolut.me/georgecernega' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>Ko-fi</a>.",
       },
       note_2025_06_22: {
         title: "🌍 Nouvelles langues & amélioration des performances !",

@@ -71,7 +71,6 @@ export const Header = () => {
         {/* User Menu */}
         <div className="navbar-end">
           {isPremium || !showAds || !hasAdProvider ? <WorkoutStreakHeader /> : <RemoveAdsText />}
-          <ReleaseNotesDialog />
           <ThemeToggle />
 
           <div className="dropdown dropdown-end ml-1">

@@ -31,7 +31,7 @@ export const SiteConfig = {
   maker: {
     image: "https://gym.cernega.ro/images/me/twitter-en.jpg",
     website: "https://gym.cernega.ro",
-    twitter: "https://twitter.com/workout_cool",
+    twitter: "https://gym.cernega.ro",
     name: "Cernega",
   },
   stores: {
@@ -48,7 +48,7 @@ export const SiteConfig = {
       width: 1200,
       height: 630,
     },
-    twitterHandle: "@snouzy_biceps",
+    twitterHandle: "",
     applicationName: "Cernega",
     category: "fitness",
     classification: "Fitness & Health",

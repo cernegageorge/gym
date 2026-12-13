@@ -10,29 +10,14 @@ import { DiscordSvg } from "@/components/svg/DiscordSvg";
 
 const SOCIAL_LINKS = [
   {
-    href: "https://github.com/Snouzy/workout-cool",
-    icon: Github,
-    label: "GitHub",
-  },
-  {
-    href: "https://x.com/snouzy_biceps",
-    icon: Twitter,
-    label: "Twitter/X",
-  },
-  {
-    href: "mailto:coolworkout6@gmail.com",
+    href: "mailto:george@cernega.ro",
     icon: Mail,
     label: "Email",
-  },
-  {
-    href: "https://discord.gg/NtrsUBuHUB",
-    icon: DiscordSvg,
-    label: "Discord",
   },
 ];
 
 const NAVIGATION = (t: TFunction) => [
-  { name: t("commons.donate"), href: "https://ko-fi.com/workoutcool" },
+  { name: t("commons.donate"), href: "https://revolut.me/georgecernega" },
   { name: t("commons.about"), href: "/about" },
   { name: t("commons.privacy"), href: paths.privacy, hideOnMobile: true },
 ];
