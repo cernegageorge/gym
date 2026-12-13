@@ -35,8 +35,8 @@ export const ShareWorkoutCard = forwardRef<HTMLDivElement, ShareWorkoutCardProps
     >
       <div className="flex items-center gap-3">
         {/* plain <img> on purpose: html-to-image needs it to capture the logo */}
-        <img alt="workout.cool" className="h-10 w-10 rounded-lg" height={40} src="/logo.png" width={40} />
-        <span className="text-xl font-bold tracking-tight">workout.cool</span>
+        <img alt="gym.cernega.ro" className="h-10 w-10 rounded-lg" height={40} src="/logo.png" width={40} />
+        <span className="text-xl font-bold tracking-tight">gym.cernega.ro</span>
       </div>
 
       <div className="flex flex-col items-center text-center">

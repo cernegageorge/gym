@@ -132,7 +132,7 @@ export default async function ToolsPage() {
                         }`}
                       >
                         <Image
-                          alt="Workout Cool Emoji"
+                          alt="Cernega Emoji"
                           className="object-contain"
                           height={48}
                           src={`/images/emojis/${tool.emoji}`}
@@ -195,7 +195,7 @@ export default async function ToolsPage() {
                       }`}
                     >
                       <Image
-                        alt="Workout Cool Emoji"
+                        alt="Cernega Emoji"
                         className="object-contain"
                         height={48}
                         src={`/images/emojis/${tool.emoji}`}

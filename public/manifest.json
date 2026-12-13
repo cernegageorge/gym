@@ -1,6 +1,10 @@
 {
   "background_color": "#f3f4f6",
-  "categories": ["health", "fitness", "sports"],
+  "categories": [
+    "health",
+    "fitness",
+    "sports"
+  ],
   "description": "Your personal workout companion - track workouts, build routines, and stay motivated",
   "display": "standalone",
   "icons": [
@@ -34,10 +38,10 @@
     }
   ],
   "lang": "en",
-  "name": "Workout Cool",
+  "name": "Cernega",
   "orientation": "portrait",
   "scope": "/",
-  "short_name": "Workout Cool",
+  "short_name": "Cernega",
   "start_url": "/",
-  "theme_color": "#FF5722"
+  "theme_color": "#E2410F"
 }

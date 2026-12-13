@@ -1,5 +1,5 @@
 export const SiteConfig = {
-  title: "Workout Cool",
+  title: "Cernega",
   description: "Modern fitness coaching platform with comprehensive exercise database",
   keywords: [
     "fitness",
@@ -13,26 +13,26 @@ export const SiteConfig = {
     "workout planner",
     "exercise database",
   ],
-  prodUrl: "https://workout.cool",
+  prodUrl: "https://gym.cernega.ro",
   logo: "/images/logo.png",
-  domain: "workout.cool",
+  domain: "gym.cernega.ro",
   appIcon: "/images/logo4.jpg",
   company: {
-    name: "Workout Cool",
-    address: "34 avenue des champ Elysée 75008 Paris, France",
+    name: "Cernega",
+    address: "Romania",
   },
   brand: {
     primary: "#007291",
   },
   email: {
-    from: "Workout Cool <hello@workout.cool>",
-    contact: "hello@workout.cool",
+    from: "Cernega <george@cernega.ro>",
+    contact: "george@cernega.ro",
   },
   maker: {
-    image: "https://workout.cool/images/me/twitter-en.jpg",
-    website: "https://workout.cool",
+    image: "https://gym.cernega.ro/images/me/twitter-en.jpg",
+    website: "https://gym.cernega.ro",
     twitter: "https://twitter.com/workout_cool",
-    name: "Workout Cool",
+    name: "Cernega",
   },
   stores: {
     appStoreId: "6749820499",
@@ -49,7 +49,7 @@ export const SiteConfig = {
       height: 630,
     },
     twitterHandle: "@snouzy_biceps",
-    applicationName: "Workout Cool",
+    applicationName: "Cernega",
     category: "fitness",
     classification: "Fitness & Health",
   },

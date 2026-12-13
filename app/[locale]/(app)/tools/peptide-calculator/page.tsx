@@ -51,7 +51,7 @@ export default async function PeptideCalculatorPage({ params }: { params: Promis
               operatingSystem: "Any",
               isAccessibleForFree: true,
               offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-              author: { "@type": "Organization", name: "WorkoutCool", url: getServerUrl() },
+              author: { "@type": "Organization", name: "Cernega", url: getServerUrl() },
               description: seo.description,
               inLanguage: locale,
               dateModified: new Date().toISOString().split("T")[0],

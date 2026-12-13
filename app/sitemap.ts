@@ -3,7 +3,7 @@ import { MetadataRoute } from "next/types";
 import { getSitemapData } from "@/features/programs/actions/get-sitemap-data.action";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://www.workout.cool";
+  const baseUrl = "https://gym.cernega.ro";
   const currentDate = new Date().toISOString();
 
   // Static routes with locale support

@@ -24,10 +24,10 @@ export type DownloadCopy = {
 
 export const downloadCopy: Record<Locale, DownloadCopy> = {
   en: {
-    metaTitle: "Download Workout.cool for iPhone and Android",
+    metaTitle: "Download Cernega for iPhone and Android",
     metaDescription:
       "Get the free, open-source workout app on the App Store or Google Play. Pick your equipment and target muscles, get a session, track every set.",
-    title: "Get Workout.cool on your phone",
+    title: "Get Cernega on your phone",
     subtitle: "Pick your equipment, pick your muscles, train. Free to download, open source.",
     appStore: "Download on the App Store",
     googlePlay: "Get it on Google Play",
@@ -37,10 +37,10 @@ export const downloadCopy: Record<Locale, DownloadCopy> = {
     webLink: "open the web version",
   },
   fr: {
-    metaTitle: "Télécharger Workout.cool sur iPhone et Android",
+    metaTitle: "Télécharger Cernega sur iPhone et Android",
     metaDescription:
       "L'app d'entraînement gratuite et open source sur l'App Store et Google Play. Choisis ton matériel et tes muscles, reçois ta séance, note chaque série.",
-    title: "Workout.cool dans ta poche",
+    title: "Cernega dans ta poche",
     subtitle: "Choisis ton matériel, choisis tes muscles, entraîne-toi. Gratuit au téléchargement, open source.",
     appStore: "Télécharger dans l'App Store",
     googlePlay: "Disponible sur Google Play",
@@ -50,10 +50,10 @@ export const downloadCopy: Record<Locale, DownloadCopy> = {
     webLink: "ouvrir la version web",
   },
   es: {
-    metaTitle: "Descarga Workout.cool para iPhone y Android",
+    metaTitle: "Descarga Cernega para iPhone y Android",
     metaDescription:
       "La app de entrenamiento gratuita y de código abierto en App Store y Google Play. Elige tu equipo y tus músculos, recibe tu sesión, registra cada serie.",
-    title: "Workout.cool en tu móvil",
+    title: "Cernega en tu móvil",
     subtitle: "Elige tu equipo, elige tus músculos, entrena. Descarga gratuita, código abierto.",
     appStore: "Descargar en App Store",
     googlePlay: "Disponible en Google Play",
@@ -63,10 +63,10 @@ export const downloadCopy: Record<Locale, DownloadCopy> = {
     webLink: "abrir la versión web",
   },
   pt: {
-    metaTitle: "Baixe o Workout.cool para iPhone e Android",
+    metaTitle: "Baixe o Cernega para iPhone e Android",
     metaDescription:
       "O app de treino gratuito e de código aberto na App Store e no Google Play. Escolha seu equipamento e seus músculos, receba seu treino, registre cada série.",
-    title: "Workout.cool no seu celular",
+    title: "Cernega no seu celular",
     subtitle: "Escolha seu equipamento, escolha seus músculos, treine. Download gratuito, código aberto.",
     appStore: "Baixar na App Store",
     googlePlay: "Disponível no Google Play",
@@ -76,10 +76,10 @@ export const downloadCopy: Record<Locale, DownloadCopy> = {
     webLink: "abrir a versão web",
   },
   ru: {
-    metaTitle: "Скачать Workout.cool для iPhone и Android",
+    metaTitle: "Скачать Cernega для iPhone и Android",
     metaDescription:
       "Бесплатное приложение для тренировок с открытым исходным кодом в App Store и Google Play. Выберите инвентарь и мышцы, получите тренировку, записывайте каждый подход.",
-    title: "Workout.cool в вашем телефоне",
+    title: "Cernega в вашем телефоне",
     subtitle: "Выберите инвентарь, выберите мышцы, тренируйтесь. Бесплатная загрузка, открытый исходный код.",
     appStore: "Загрузить в App Store",
     googlePlay: "Доступно в Google Play",
@@ -89,9 +89,9 @@ export const downloadCopy: Record<Locale, DownloadCopy> = {
     webLink: "открыть веб-версию",
   },
   "zh-CN": {
-    metaTitle: "下载 Workout.cool（iPhone 和 Android）",
+    metaTitle: "下载 Cernega（iPhone 和 Android）",
     metaDescription: "免费开源的健身训练应用，已上架 App Store 和 Google Play。选择器材和目标肌群，生成训练课程，记录每一组。",
-    title: "把 Workout.cool 装进手机",
+    title: "把 Cernega 装进手机",
     subtitle: "选器材，选肌群，开练。免费下载，开源。",
     appStore: "在 App Store 下载",
     googlePlay: "在 Google Play 获取",

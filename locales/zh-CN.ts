@@ -16,7 +16,7 @@ export default {
     workouts_per_week: "次/周",
     last_workout: "上次锻炼",
     page_title: "冠军排行榜",
-    page_subtitle: "登上顶峰，成为 Workout.cool 传奇",
+    page_subtitle: "登上顶峰，成为 Cernega 传奇",
     period_all_time: "所有时间",
     period_monthly: "月度",
     period_weekly: "每周",
@@ -115,7 +115,7 @@ export default {
     premium_required_title: "需要高级",
     premium_required_subtitle: "这是一个高级访问。升级以访问所有高级内容。",
     premium_required_button: "升级到高级",
-    already_premium: "您正在享受 Workout.cool Premium",
+    already_premium: "您正在享受 Cernega Premium",
     no_ads: "无广告",
     upgrade: "升级",
 
@@ -313,7 +313,7 @@ export default {
     // FAQ
     faq: {
       title: "常见问题",
-      subtitle: "关于 Workout.cool 和我们的使命",
+      subtitle: "关于 Cernega 和我们的使命",
       items: [
         {
           question: "为什么开源还要付费？",
@@ -321,7 +321,7 @@ export default {
             "这是一个很好的问题！代码将始终保持免费，但维护服务器、数据库和基础设施需要成本。您的贡献帮助我们让工具免费提供给每个人。这是一个双赢的模式：您获得高级功能，社区保持免费访问！",
         },
         {
-          question: "我可以自托管 Workout.cool 吗？",
+          question: "我可以自托管 Cernega 吗？",
           answer:
             "当然可以！整个代码库在 MIT 许可证下可在 GitHub 上获得。您可以在自己的服务器上部署它，根据需要进行定制，并完全免费使用。自托管为您提供对数据和锻炼隐私的完全控制。",
         },
@@ -368,7 +368,7 @@ export default {
       additional_support: {
         title: "还有问题吗？",
         description: "我们的健身社区在这里帮助您成功",
-        community: "社区支持（Discord 或 hello@workout.cool）",
+        community: "社区支持（Discord 或 george@cernega.ro）",
         discussions: "开放讨论（github/discord）",
         roadmap: "透明路线图（github）",
       },
@@ -395,7 +395,7 @@ export default {
       ],
       quote: {
         text: "我们相信健身工具应该对每个人都是可访问的。您的支持帮助我们继续创新，同时保持这一愿景。",
-        author: "— Workout.cool 团队",
+        author: "— Cernega 团队",
       },
     },
 
@@ -410,10 +410,10 @@ export default {
     premium_active_subtitle: "所有功能解锁",
     free_intro_title: "您已经免费获得很多了...",
     free_intro_text:
-      "Workout.cool 是一个免费、开源的健身应用，每天有 60,000+ 用户使用。它是由爱（不是 VC 资金 ^^）构建的，并且为我们保持运行需要真实的时间和金钱。",
+      "Cernega 是一个免费、开源的健身应用，每天有 60,000+ 用户使用。它是由爱（不是 VC 资金 ^^）构建的，并且为我们保持运行需要真实的时间和金钱。",
     donation_story_text:
       "起初，我们依靠捐赠运行。但正如您所想，捐赠不足以支付开发和运行成本。所以我们为您制作了一个包，将帮助我们保持灯光，并在路上解锁一些超级能力。",
-    health_upgrade_text: "如果 Workout.cool 帮助您提升健康，请考虑升级到高级：D ！",
+    health_upgrade_text: "如果 Cernega 帮助您提升健康，请考虑升级到高级：D ！",
     unlock_features_text: "解锁高级功能 & 支持开源健身。",
     invest_yourself_quote: "不要在健身和书籍上吝啬 — 投资于自己！",
     support_mission: "支持使命",
@@ -434,7 +434,7 @@ export default {
     thank_supporting: "感谢您的支持。",
     no_pressure: "没有压力。您可以随时升级。",
     keep_pushing: "继续努力！huhu",
-    still_unsure: "还不确定？没关系。Workout.cool 将始终保持免费和开源。",
+    still_unsure: "还不确定？没关系。Cernega 将始终保持免费和开源。",
     support_helps: "但如果你相信我们在构建的东西，并且你负担得起，你的支持将帮助 💚",
     self_hosting: "自托管",
     community: "社区",
@@ -531,7 +531,7 @@ export default {
     release_notes: "更新日志",
     notes: {
       note_2026_12_10: {
-        title: "❄️ Workout.cool 下雪啦！",
+        title: "❄️ Cernega 下雪啦！",
         content:
           "<li>1 月 6 日之前，应用换上<strong>圣诞装扮</strong>：雪花、圣诞帽和节日标志 🎄</li><li><strong>分享你的训练</strong>：训练结束后，点击“分享我的成就”即可生成适合社交媒体的图片</li><li><strong>支持小数重量</strong>：组中可记录 2.5 或 7.5 公斤</li><li><strong>界面更清爽</strong>：组数对齐，休息计时器固定在底部，训练生成器按钮始终触手可及</li><li>新工具：<a href='/tools/peptide-calculator' class='text-blue-500 hover:underline'>肽计算器</a></li><li><strong>统计更准确</strong>：公斤与磅自动换算，计时组纳入统计，修复周日的每周排行榜</li>",
       },
@@ -570,12 +570,12 @@ export default {
       },
       note_2025_06_19: {
         title: "📱 现已作为 PWA 提供！",
-        content: "Workout.cool v1.2 现在是一个渐进式网络应用！将其安装在您的手机上，即可享受原生应用体验和离线访问。🚀",
+        content: "Cernega v1.2 现在是一个渐进式网络应用！将其安装在您的手机上，即可享受原生应用体验和离线访问。🚀",
       },
       note_2025_06_18: {
         title:
           "🚀 在 <a href='https://news.ycombinator.com/item?id=44309320' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>Hacker News</a> 上排名第一！",
-        content: "Workout.cool 在 Hacker News 上登顶！感谢大家的大力支持，欢迎所有新用户！💪",
+        content: "Cernega 在 Hacker News 上登顶！感谢大家的大力支持，欢迎所有新用户！💪",
       },
       note_2025_06_01: {
         title: "🎉 新功能：版本说明对话框",
@@ -590,7 +590,7 @@ export default {
 
   // Premium Upsell Alert
   donation_alert: {
-    title: "使用 Workout.cool Premium 解锁高级功能",
+    title: "使用 Cernega Premium 解锁高级功能",
     or: "或",
   },
 
@@ -804,7 +804,7 @@ export default {
       share_card_subtitle: "恭喜你完成 {date} 的训练！",
       share_card_exercises_label: "个已完成动作",
       share_card_motivation: "继续加油！💪",
-      share_card_footer: "workout.cool — 免费开源",
+      share_card_footer: "gym.cernega.ro — 免费开源",
       delete: "删除",
     },
     attribute_value: {
@@ -927,7 +927,7 @@ export default {
     replace: "替换",
     loading: "加载中...",
     image_deleted: "图片已删除",
-    discover_workoutcool: "发现 Workout Cool",
+    discover_workoutcool: "发现 Cernega",
     received_just_now: "刚刚收到",
     copied: "已复制",
     url_copied: "URL 已复制",
@@ -1978,13 +1978,13 @@ export default {
     sponsor_nutri_and_co: "让营养成为日常习惯",
     visit_sponsor: "访问",
     rewarded_dialog_title: "准备好训练了吗？",
-    rewarded_dialog_subtitle: "观看短视频广告解锁训练 : 帮助Workout.cool保持免费。",
+    rewarded_dialog_subtitle: "观看短视频广告解锁训练 : 帮助Cernega保持免费。",
     rewarded_watch_ad: "观看广告并开始",
     rewarded_or: "或",
     rewarded_go_premium: "永远告别广告",
     rewarded_premium_hint: "Premium会员永远不看广告，立即开始训练",
     dialog_title: "您的品牌，被657K+健身爱好者看到",
-    dialog_description: "Workout.cool是健身爱好者每天来构建其训练课程的地方。让您的品牌展现在他们面前。",
+    dialog_description: "Cernega是健身爱好者每天来构建其训练课程的地方。让您的品牌展现在他们面前。",
     // eslint-disable-next-line quotes
     authority_title: '"workout"谷歌搜索排名第1',
     authority_subtitle: "同时也是Bing、DuckDuckGo和Yandex的第1名",

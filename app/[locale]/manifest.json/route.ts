@@ -47,7 +47,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     scope: `/${locale}/`,
     short_name: localizedData.applicationName,
     start_url: `/${locale}/`,
-    theme_color: "#FF5722",
+    theme_color: "#E2410F",
   };
 
   return new Response(JSON.stringify(manifest, null, 2), {

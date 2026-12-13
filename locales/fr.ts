@@ -16,7 +16,7 @@ export default {
     workouts_per_week: "entraînements/semaine",
     last_workout: "Dernier entraînement",
     page_title: "Classement des Champions",
-    page_subtitle: "Grimpez au sommet et devenez une légende Workout.cool",
+    page_subtitle: "Grimpez au sommet et devenez une légende Cernega",
     period_all_time: "Global",
     period_monthly: "Mois",
     period_weekly: "Semaine",
@@ -117,7 +117,7 @@ export default {
     premium_required_title: "Premium Requis",
     premium_required_subtitle: "Ceci est un accès premium. Passez Premium pour accéder à tout le contenu premium.",
     premium_required_button: "Passer Premium",
-    already_premium: "Vous profitez de Workout.cool Premium",
+    already_premium: "Vous profitez de Cernega Premium",
     no_ads: "Sans publicités",
     upgrade: "Passer Premium",
 
@@ -287,7 +287,7 @@ export default {
     // FAQ
     faq: {
       title: "Questions fréquemment posées",
-      subtitle: "Tout ce que vous devez savoir sur Workout.cool et notre mission",
+      subtitle: "Tout ce que vous devez savoir sur Cernega et notre mission",
       items: [
         {
           question: "Pourquoi payer si c'est open-source ?",
@@ -295,7 +295,7 @@ export default {
             "Excellente question ! Le code restera toujours gratuit, mais maintenir les serveurs, la base de données et l'infrastructure coûte de l'argent. Votre contribution nous aide à garder l'outil gratuit pour tous. C'est un modèle gagnant-gagnant : vous obtenez les fonctionnalités premium, la communauté garde l'accès gratuit !",
         },
         {
-          question: "Puis-je auto-héberger Workout.cool ?",
+          question: "Puis-je auto-héberger Cernega ?",
           answer:
             "Absolument ! Toute la base de code est disponible sur GitHub sous licence MIT. Vous pouvez la déployer sur vos propres serveurs, la personnaliser comme vous voulez et l'utiliser complètement gratuitement. L'auto-hébergement vous donne un contrôle total sur vos données et votre confidentialité d'entraînement.",
         },
@@ -342,7 +342,7 @@ export default {
       additional_support: {
         title: "Vous avez encore des questions ?",
         description: "Notre communauté axée fitness est là pour vous aider à réussir",
-        community: "Support communautaire (discord ou hello@workout.cool)",
+        community: "Support communautaire (discord ou george@cernega.ro)",
         discussions: "Discussions ouvertes (github/discord)",
         roadmap: "Roadmap transparente (github)",
       },
@@ -369,7 +369,7 @@ export default {
       ],
       quote: {
         text: "Nous croyons que les outils fitness doivent être accessibles à tous. Votre soutien nous aide à maintenir cette vision tout en continuant à innover.",
-        author: "— L'équipe Workout.cool",
+        author: "— L'équipe Cernega",
       },
     },
 
@@ -384,10 +384,10 @@ export default {
     premium_active_subtitle: "Toutes les fonctionnalités débloquées",
     free_intro_title: "Tu as déjà beaucoup gratuitement...",
     free_intro_text:
-      "Workout.cool est une application de fitness gratuite et open-source utilisée quotidiennement par plus de 60 000 utilisateurs. Elle est construite avec amour (pas avec l'argent des VCs ^^) et nous coûte du temps et de l'argent réels pour la maintenir en ligne.",
+      "Cernega est une application de fitness gratuite et open-source utilisée quotidiennement par plus de 60 000 utilisateurs. Elle est construite avec amour (pas avec l'argent des VCs ^^) et nous coûte du temps et de l'argent réels pour la maintenir en ligne.",
     donation_story_text:
       "Au début, nous fonctionnions grâce aux dons. Mais comme vous pouvez l'imaginer, les dons n'étaient pas suffisants pour couvrir les coûts de développement et de fonctionnement. Nous avons donc créé un package qui nous aidera à garder les lumières allumées et à débloquer quelques super-pouvoirs en cours de route.",
-    health_upgrade_text: "Si Workout.cool vous aide à améliorer votre santé, pensez à passer Premium :D !",
+    health_upgrade_text: "Si Cernega vous aide à améliorer votre santé, pensez à passer Premium :D !",
     unlock_features_text: "Débloquez des fonctionnalités avancées et soutenez le fitness open-source.",
     invest_yourself_quote: "Ne lésinez jamais sur le fitness et les livres — investissez en vous-même !",
     support_mission: "Soutenir la mission",
@@ -408,7 +408,7 @@ export default {
     thank_supporting: "Merci de votre soutien.",
     no_pressure: "Aucune pression. Vous pouvez passer à Premium à tout moment.",
     keep_pushing: "continue à pousser ! huhu",
-    still_unsure: "Toujours pas sûr ? Pas de souci. Workout.cool restera toujours gratuit et open-source.",
+    still_unsure: "Toujours pas sûr ? Pas de souci. Cernega restera toujours gratuit et open-source.",
     support_helps: "Mais si vous croyez en ce que nous construisons et que vous pouvez vous le permettre, votre soutien aidera 💚",
     self_hosting: "Auto-hébergement",
     community: "Communauté",
@@ -1475,7 +1475,7 @@ export default {
     release_notes: "Notes",
     notes: {
       note_2026_12_10: {
-        title: "❄️ Il neige sur Workout.cool !",
+        title: "❄️ Il neige sur Cernega !",
         content:
           "<li>Jusqu'au 6 janvier, l'app passe en <strong>mode Noël</strong> : flocons, bonnet et logo de fête 🎄</li><li><strong>Partage ta séance</strong> : à la fin d'un entraînement, « Partager mon succès » crée une image prête pour les réseaux</li><li><strong>Poids décimaux</strong> : saisis 2,5 ou 7,5 kg dans tes séries</li><li><strong>Interface plus nette</strong> : séries alignées, minuteur de repos ancré en bas, boutons du créateur toujours à portée</li><li>Nouvel outil : le <a href='/tools/peptide-calculator' class='text-blue-500 hover:underline'>calculateur de peptides</a></li><li><strong>Statistiques plus justes</strong> : kg et lbs convertis, séries en durée comptées, classement de la semaine corrigé le dimanche</li>",
       },
@@ -1517,13 +1517,13 @@ export default {
       note_2025_06_19: {
         title: "📱 Maintenant disponible en PWA !",
         content:
-          "Workout.cool v1.2 est maintenant une Progressive Web App ! Installez-la sur votre téléphone pour une expérience d'application native avec accès hors ligne.",
+          "Cernega v1.2 est maintenant une Progressive Web App ! Installez-la sur votre téléphone pour une expérience d'application native avec accès hors ligne.",
       },
       note_2025_06_18: {
         title:
           "🚀 Numéro #1 sur <a href='https://news.ycombinator.com/item?id=44309320' target='_blank' rel='noopener' class='text-blue-500 hover:underline'>Hacker News</a> !",
         content:
-          "Workout.cool a atteint le <strong>top spot</strong> sur Hacker News ! Merci à tous pour le support incroyable — bienvenue à tous les nouveaux utilisateurs ! 💪",
+          "Cernega a atteint le <strong>top spot</strong> sur Hacker News ! Merci à tous pour le support incroyable — bienvenue à tous les nouveaux utilisateurs ! 💪",
       },
       note_2025_06_01: {
         title: "🎉 Nouveau : Dialogue des notes de version",
@@ -1538,7 +1538,7 @@ export default {
 
   // Premium Upsell Alert
   donation_alert: {
-    title: "Débloquez des fonctionnalités avancées avec Workout.cool Premium",
+    title: "Débloquez des fonctionnalités avancées avec Cernega Premium",
     or: "ou",
   },
 
@@ -1756,7 +1756,7 @@ export default {
       share_card_subtitle: "Bravo pour ta séance du {date} !",
       share_card_exercises_label: "exercices terminés",
       share_card_motivation: "Continue comme ça ! 💪",
-      share_card_footer: "workout.cool — Gratuit & Open Source",
+      share_card_footer: "gym.cernega.ro — Gratuit & Open Source",
       delete: "Supprimer",
     },
     attribute_value: {
@@ -2068,14 +2068,14 @@ export default {
     sponsor_nutri_and_co: "La Nutra comme réflexe du quotidien",
     visit_sponsor: "Visiter",
     rewarded_dialog_title: "Prêt à t'entraîner ?",
-    rewarded_dialog_subtitle: "Regarde une courte pub pour débloquer ta séance : ça permet de garder Workout.cool gratuit.",
+    rewarded_dialog_subtitle: "Regarde une courte pub pour débloquer ta séance : ça permet de garder Cernega gratuit.",
     rewarded_watch_ad: "Regarder la pub & commencer",
     rewarded_or: "ou",
     rewarded_go_premium: "Plus jamais de pubs",
     rewarded_premium_hint: "Les membres Premium ne voient jamais de pubs et démarrent instantanément",
     dialog_title: "Votre marque, vue par 657K+ sportifs",
     dialog_description:
-      "Workout.cool est l'app où les passionnés de fitness construisent leurs séances chaque jour. Placez votre marque devant eux.",
+      "Cernega est l'app où les passionnés de fitness construisent leurs séances chaque jour. Placez votre marque devant eux.",
 
     authority_title: "#1 sur Google pour 'workout'",
     authority_subtitle: "Aussi #1 sur Bing, DuckDuckGo et Yandex",

@@ -163,15 +163,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       ],
     },
     alternates: {
-      canonical: "https://www.workout.cool",
+      canonical: "https://gym.cernega.ro",
       languages: {
-        "fr-FR": "https://www.workout.cool/fr",
-        "en-US": "https://www.workout.cool/en",
-        "es-ES": "https://www.workout.cool/es",
-        "pt-PT": "https://www.workout.cool/pt",
-        "ru-RU": "https://www.workout.cool/ru",
-        "zh-CN": "https://www.workout.cool/zh-CN",
-        "x-default": "https://www.workout.cool",
+        "fr-FR": "https://gym.cernega.ro/fr",
+        "en-US": "https://gym.cernega.ro/en",
+        "es-ES": "https://gym.cernega.ro/es",
+        "pt-PT": "https://gym.cernega.ro/pt",
+        "ru-RU": "https://gym.cernega.ro/ru",
+        "zh-CN": "https://gym.cernega.ro/zh-CN",
+        "x-default": "https://gym.cernega.ro",
       },
     },
     authors: [{ name: SiteConfig.company.name, url: getServerUrl() }],
@@ -252,7 +252,7 @@ export default async function RootLayout({ params, children }: RootLayoutProps) 
           {/* PWA Meta Tags */}
           <meta content="yes" name="apple-mobile-web-app-capable" />
           <meta content="default" name="apple-mobile-web-app-status-bar-style" />
-          <meta content="Workout Cool" name="apple-mobile-web-app-title" />
+          <meta content="Cernega" name="apple-mobile-web-app-title" />
           <meta content="yes" name="mobile-web-app-capable" />
           <meta content="#FF5722" name="msapplication-TileColor" />
           <meta content="/android-chrome-192x192.png" name="msapplication-TileImage" />
@@ -263,13 +263,13 @@ export default async function RootLayout({ params, children }: RootLayoutProps) 
           <link as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="preload" />
 
           {/* Alternate hreflang for i18n */}
-          <link href="https://www.workout.cool/fr" hrefLang="fr" rel="alternate" />
-          <link href="https://www.workout.cool/en" hrefLang="en" rel="alternate" />
-          <link href="https://www.workout.cool/es" hrefLang="es" rel="alternate" />
-          <link href="https://www.workout.cool/pt" hrefLang="pt" rel="alternate" />
-          <link href="https://www.workout.cool/ru" hrefLang="ru" rel="alternate" />
-          <link href="https://www.workout.cool/zh-CN" hrefLang="zh-CN" rel="alternate" />
-          <link href="https://www.workout.cool" hrefLang="x-default" rel="alternate" />
+          <link href="https://gym.cernega.ro/fr" hrefLang="fr" rel="alternate" />
+          <link href="https://gym.cernega.ro/en" hrefLang="en" rel="alternate" />
+          <link href="https://gym.cernega.ro/es" hrefLang="es" rel="alternate" />
+          <link href="https://gym.cernega.ro/pt" hrefLang="pt" rel="alternate" />
+          <link href="https://gym.cernega.ro/ru" hrefLang="ru" rel="alternate" />
+          <link href="https://gym.cernega.ro/zh-CN" hrefLang="zh-CN" rel="alternate" />
+          <link href="https://gym.cernega.ro" hrefLang="x-default" rel="alternate" />
 
           {/* Theme color for PWA */}
           <meta content="#FF5722" name="theme-color" />

@@ -5,8 +5,8 @@ import { getI18n } from "locales/server";
 import { SponsorOnboardingForm } from "@/features/sponsor/onboarding/SponsorOnboardingForm";
 
 export const metadata: Metadata = {
-  title: "Sponsor Onboarding | Workout Cool",
-  description: "Complete your sponsorship setup on Workout.cool",
+  title: "Sponsor Onboarding | Cernega",
+  description: "Complete your sponsorship setup on Cernega",
   robots: { index: false, follow: false },
 };
 
