@@ -66,6 +66,22 @@ if (fs.existsSync(mf)) {
   fs.writeFileSync(mf, JSON.stringify(j, null, 2) + "\n");
 }
 
+// English only: no other languages, no language switcher
+function edit(rel, pairs) {
+  const f = path.join(root, rel);
+  if (!fs.existsSync(f)) return;
+  let t = fs.readFileSync(f, "utf8");
+  for (const [from, to] of pairs) t = t.replace(from, to);
+  fs.writeFileSync(f, t);
+}
+edit("proxy.ts", [
+  [/const supportedLocales = \[[^\]]*\];/, 'const supportedLocales = ["en"];'],
+  [/(if \(locale\.startsWith\("zh"\)\) \{\s*return )"zh-CN";/, '$1"en";'],
+  [/locales: \["en", [^\]]*\],/, 'locales: ["en"],'],
+]);
+edit("locales/client.ts", [[/export const languages = \[[^\]]*\];/, 'export const languages = ["en"];']]);
+edit("src/features/layout/Header.tsx", [[/\n\s*<LanguageSelector \/>/, ""]]);
+
 // Allow exercise pictures from the free exercise database
 const nc = path.join(root, "next.config.ts");
 if (fs.existsSync(nc)) {

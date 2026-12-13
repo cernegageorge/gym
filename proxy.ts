@@ -21,7 +21,7 @@ function detectUserLocale(request: NextRequest): string {
     .sort((a, b) => b.quality - a.quality);
 
   // Map browser locales to supported locales
-  const supportedLocales = ["en", "fr", "es", "zh-cn", "ru", "pt"];
+  const supportedLocales = ["en"];
 
   for (const { locale } of languages) {
     // Exact match
@@ -37,7 +37,7 @@ function detectUserLocale(request: NextRequest): string {
 
     // Chinese variants
     if (locale.startsWith("zh")) {
-      return "zh-CN";
+      return "en";
     }
   }
 
@@ -45,7 +45,7 @@ function detectUserLocale(request: NextRequest): string {
 }
 
 const I18nMiddleware = createI18nMiddleware({
-  locales: ["en", "fr", "es", "zh-CN", "ru", "pt"],
+  locales: ["en"],
   defaultLocale: "en",
   urlMappingStrategy: "rewrite",
 });

@@ -73,7 +73,6 @@ export const Header = () => {
           {isPremium || !showAds || !hasAdProvider ? <WorkoutStreakHeader /> : <RemoveAdsText />}
           <ReleaseNotesDialog />
           <ThemeToggle />
-          <LanguageSelector />
 
           <div className="dropdown dropdown-end ml-1">
             <div className="tooltip tooltip-bottom" data-tip={t("commons.profile")}>
