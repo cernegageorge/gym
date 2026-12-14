@@ -2,7 +2,7 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 import { ExerciseAttributeValueEnum } from "@prisma/client";
 
-import { shuffleExerciseAction } from "@/features/workout-builder/actions/shuffle-exercise.action";
+import { findAlternativeExercise } from "@/server/exercises/exercise.service";
 
 const shuffleExerciseSchema = z.object({
   muscle: z.nativeEnum(ExerciseAttributeValueEnum),
@@ -19,20 +19,21 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "INVALID_INPUT", details: parsed.error.format() }, { status: 400 });
     }
 
-    const result = await shuffleExerciseAction(parsed.data);
+    const { muscle, equipment, excludeExerciseIds } = parsed.data;
 
-    if (result?.serverError) {
-      if (result.serverError === "No alternative exercises found") {
-        return NextResponse.json({ error: "NO_EXERCISES_FOUND" }, { status: 404 });
-      }
-      return NextResponse.json({ error: "SHUFFLE_FAILED", message: result.serverError }, { status: 500 });
+    let exercise;
+    try {
+      exercise = await findAlternativeExercise(muscle, equipment, excludeExerciseIds);
+    } catch (error) {
+      console.error("Error shuffling exercise:", error);
+      return NextResponse.json({ error: "SHUFFLE_FAILED", message: "Failed to shuffle exercise" }, { status: 500 });
     }
 
-    if (!result?.data?.exercise) {
-      return NextResponse.json({ error: "NO_EXERCISE_RETURNED" }, { status: 500 });
+    if (!exercise) {
+      return NextResponse.json({ error: "NO_EXERCISES_FOUND" }, { status: 404 });
     }
 
-    return NextResponse.json({ exercise: result.data.exercise });
+    return NextResponse.json({ exercise });
   } catch (error) {
     console.error("Shuffle exercise error:", error);
     return NextResponse.json({ error: "INTERNAL_SERVER_ERROR" }, { status: 500 });

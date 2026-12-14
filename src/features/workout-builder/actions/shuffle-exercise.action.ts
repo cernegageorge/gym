@@ -1,10 +1,10 @@
 "use server";
 
 import { z } from "zod";
-import { ExerciseAttributeNameEnum, ExerciseAttributeValueEnum } from "@prisma/client";
+import { ExerciseAttributeValueEnum } from "@prisma/client";
 
 import { actionClient } from "@/shared/api/safe-actions";
-import { prisma } from "@/server/db";
+import { findAlternativeExercise } from "@/server/exercises/exercise.service";
 
 const shuffleExerciseSchema = z.object({
   muscle: z.nativeEnum(ExerciseAttributeValueEnum),
@@ -16,144 +16,13 @@ export const shuffleExerciseAction = actionClient.schema(shuffleExerciseSchema).
   const { muscle, equipment, excludeExerciseIds } = parsedInput;
 
   try {
-    const [primaryMuscleAttributeName, secondaryMuscleAttributeName, equipmentAttributeName] = await Promise.all([
-      prisma.exerciseAttributeName.findUnique({
-        where: { name: ExerciseAttributeNameEnum.PRIMARY_MUSCLE },
-      }),
-      prisma.exerciseAttributeName.findUnique({
-        where: { name: ExerciseAttributeNameEnum.SECONDARY_MUSCLE },
-      }),
-      prisma.exerciseAttributeName.findUnique({
-        where: { name: ExerciseAttributeNameEnum.EQUIPMENT },
-      }),
-    ]);
+    const exercise = await findAlternativeExercise(muscle, equipment, excludeExerciseIds);
 
-    if (!primaryMuscleAttributeName || !secondaryMuscleAttributeName || !equipmentAttributeName) {
-      throw new Error("Missing attributes in database");
-    }
-
-    const primaryExercises = await prisma.exercise.findMany({
-      where: {
-        AND: [
-          {
-            id: {
-              notIn: excludeExerciseIds,
-            },
-          },
-          {
-            attributes: {
-              some: {
-                attributeNameId: primaryMuscleAttributeName.id,
-                attributeValue: {
-                  value: muscle,
-                },
-              },
-            },
-          },
-          {
-            attributes: {
-              some: {
-                attributeNameId: equipmentAttributeName.id,
-                attributeValue: {
-                  value: {
-                    in: equipment,
-                  },
-                },
-              },
-            },
-          },
-          {
-            NOT: {
-              attributes: {
-                some: {
-                  attributeValue: {
-                    value: ExerciseAttributeValueEnum.STRETCHING,
-                  },
-                },
-              },
-            },
-          },
-        ],
-      },
-      include: {
-        attributes: {
-          include: {
-            attributeName: true,
-            attributeValue: true,
-          },
-        },
-      },
-      take: 50,
-    });
-
-    let allExercises = [...primaryExercises];
-
-    if (allExercises.length < 3) {
-      const secondaryExercises = await prisma.exercise.findMany({
-        where: {
-          AND: [
-            {
-              id: {
-                notIn: [...excludeExerciseIds, ...primaryExercises.map((ex) => ex.id)],
-              },
-            },
-            {
-              attributes: {
-                some: {
-                  attributeNameId: secondaryMuscleAttributeName.id,
-                  attributeValue: {
-                    value: muscle,
-                  },
-                },
-              },
-            },
-            {
-              attributes: {
-                some: {
-                  attributeNameId: equipmentAttributeName.id,
-                  attributeValue: {
-                    value: {
-                      in: equipment,
-                    },
-                  },
-                },
-              },
-            },
-            {
-              NOT: {
-                attributes: {
-                  some: {
-                    attributeValue: {
-                      value: ExerciseAttributeValueEnum.STRETCHING,
-                    },
-                  },
-                },
-              },
-            },
-          ],
-        },
-        include: {
-          attributes: {
-            include: {
-              attributeName: true,
-              attributeValue: true,
-            },
-          },
-        },
-        take: 50 - primaryExercises.length,
-      });
-
-      allExercises = [...allExercises, ...secondaryExercises];
-    }
-
-    if (allExercises.length === 0) {
+    if (!exercise) {
       return { serverError: "No alternative exercises found" };
     }
 
-    const randomIndex = Math.floor(Math.random() * allExercises.length);
-    const selectedExercise = allExercises[randomIndex];
-
-    return { exercise: selectedExercise };
+    return { exercise };
   } catch (error) {
     console.error("Error shuffling exercise:", error);
     return { serverError: "Failed to shuffle exercise" };

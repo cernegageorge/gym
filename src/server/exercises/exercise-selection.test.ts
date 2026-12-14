@@ -1,0 +1,46 @@
+import { describe, expect, it } from "vitest";
+
+import { selectExercises, type Shuffle } from "./exercise-selection";
+
+// Keeps order, so the picks are predictable.
+const noShuffle: Shuffle = (items) => [...items];
+
+const exercises = (prefix: string, count: number) => Array.from({ length: count }, (_, i) => ({ id: `${prefix}${i + 1}` }));
+
+describe("selectExercises", () => {
+  it("takes about 70% primary and 30% secondary exercises", () => {
+    const picked = selectExercises(exercises("p", 10), exercises("s", 10), 10, noShuffle);
+
+    expect(picked.filter((e) => e.id.startsWith("p"))).toHaveLength(7);
+    expect(picked.filter((e) => e.id.startsWith("s"))).toHaveLength(3);
+  });
+
+  it("tops up with more primary exercises when there are not enough secondary ones", () => {
+    const picked = selectExercises(exercises("p", 10), exercises("s", 1), 5, noShuffle);
+
+    // 4 primary (70% of 5, rounded up) + 1 secondary = 5: nothing missing.
+    expect(picked.map((e) => e.id)).toEqual(["p1", "p2", "p3", "p4", "s1"]);
+
+    const onlyPrimary = selectExercises(exercises("p", 10), [], 5, noShuffle);
+    expect(onlyPrimary.map((e) => e.id)).toEqual(["p1", "p2", "p3", "p4", "p5"]);
+  });
+
+  it("never picks an exercise twice when it is both primary and secondary", () => {
+    const shared = { id: "p1" };
+    const picked = selectExercises([shared, { id: "p2" }], [shared, { id: "s1" }], 4, noShuffle);
+
+    expect(picked.map((e) => e.id)).toEqual(["p1", "p2", "s1"]);
+  });
+
+  it("leaves no room for secondary exercises at a limit of 3, the default", () => {
+    // 70% of 3 rounds up to 3 primary slots: a muscle with few primary exercises gets no secondary ones.
+    const picked = selectExercises(exercises("p", 1), exercises("s", 5), 3, noShuffle);
+
+    expect(picked.map((e) => e.id)).toEqual(["p1"]);
+  });
+
+  it("returns what exists when there are fewer exercises than the limit", () => {
+    expect(selectExercises(exercises("p", 1), [], 3, noShuffle)).toHaveLength(1);
+    expect(selectExercises([], [], 3, noShuffle)).toEqual([]);
+  });
+});

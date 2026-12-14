@@ -3,7 +3,7 @@
 import { z } from "zod";
 
 import { authenticatedActionClient } from "@/shared/api/safe-actions";
-import { prisma } from "@/server/db";
+import { replaceFavoriteExercises } from "@/server/exercises/exercise.service";
 
 const syncFavoriteExercisesSchema = z.object({
   exerciseIds: z.array(z.string()),
@@ -12,26 +12,8 @@ const syncFavoriteExercisesSchema = z.object({
 export const syncFavoriteExercisesAction = authenticatedActionClient
   .schema(syncFavoriteExercisesSchema)
   .action(async ({ parsedInput, ctx }) => {
-    const { user } = ctx;
-    const { exerciseIds } = parsedInput;
-
     try {
-      await prisma.$transaction(async (tx) => {
-        // Delete all current favorites
-        await tx.userFavoriteExercise.deleteMany({
-          where: { userId: user.id },
-        });
-
-        // Create new favorites
-        if (exerciseIds.length > 0) {
-          await tx.userFavoriteExercise.createMany({
-            data: exerciseIds.map((exerciseId) => ({
-              userId: user.id,
-              exerciseId,
-            })),
-          });
-        }
-      });
+      await replaceFavoriteExercises(ctx.user.id, parsedInput.exerciseIds);
 
       return { success: true };
     } catch (error) {

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
+import { generateExercisesForMuscles } from "@/server/exercises/exercise.service";
 import { getExercisesSchema } from "@/features/workout-builder/schema/get-exercises.schema";
-import { getExercisesAction } from "@/features/workout-builder/actions/get-exercises.action";
 
 export async function GET(req: NextRequest) {
   try {
@@ -18,17 +18,14 @@ export async function GET(req: NextRequest) {
       return NextResponse.json({ error: "INVALID_INPUT", details: parsed.error.format() }, { status: 400 });
     }
 
-    const result = await getExercisesAction(parsed.data);
+    const { equipment, muscles, limit } = parsed.data;
+    const exercisesByMuscle = await generateExercisesForMuscles(equipment, muscles, limit);
 
-    if (result?.data && result.data.length === 0) {
+    if (exercisesByMuscle.length === 0) {
       return NextResponse.json({ error: "NO_EXERCISES_FOUND" }, { status: 404 });
     }
 
-    if (!result?.data) {
-      return NextResponse.json({ error: "NO_EXERCISES_FOUND" }, { status: 404 });
-    }
-
-    return NextResponse.json(result.data);
+    return NextResponse.json(exercisesByMuscle);
   } catch (error) {
     console.error(error);
     return NextResponse.json({ error: "INTERNAL_SERVER_ERROR" }, { status: 500 });

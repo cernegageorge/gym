@@ -1,32 +1,11 @@
 "use server";
 
 import { authenticatedActionClient } from "@/shared/api/safe-actions";
-import { prisma } from "@/server/db";
+import { getFavoriteExercises as getFavorites } from "@/server/exercises/exercise.service";
 
 export const getFavoriteExercises = authenticatedActionClient.action(async ({ ctx }) => {
-  const { user } = ctx;
-
   try {
-    const favorites = await prisma.userFavoriteExercise.findMany({
-      where: {
-        userId: user.id,
-      },
-      select: {
-        exerciseId: true,
-        updatedAt: true,
-      },
-      orderBy: {
-        updatedAt: "desc",
-      },
-    });
-
-    return {
-      success: true,
-      favorites: favorites.map((f) => ({
-        exerciseId: f.exerciseId,
-        updatedAt: f.updatedAt.toISOString(),
-      })),
-    };
+    return { success: true, favorites: await getFavorites(ctx.user.id) };
   } catch (error) {
     console.error("Error getting favorite exercises:", error);
     throw new Error(`Failed to get favorites: ${error instanceof Error ? error.message : "Unknown error"}`);
