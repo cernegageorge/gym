@@ -2,10 +2,10 @@
 
 import { NextRequest, NextResponse } from "next/server";
 
-import { RevenueCatMapping } from "@/shared/lib/revenuecat/revenuecat.mapping";
-import { RevenueCatConfig } from "@/shared/lib/revenuecat/revenuecat.config";
 import { prisma } from "@/shared/lib/prisma";
-import { PremiumService } from "@/shared/lib/premium/premium.service";
+import { RevenueCatMapping } from "@/modules/premium/lib/revenuecat/revenuecat.mapping";
+import { RevenueCatConfig } from "@/modules/premium/lib/revenuecat/revenuecat.config";
+import { PremiumService } from "@/modules/premium/lib/premium.service";
 
 /**
  * RevenueCat Webhook Handler

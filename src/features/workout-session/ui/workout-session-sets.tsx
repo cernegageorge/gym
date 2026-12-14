@@ -14,14 +14,14 @@ import { ShareWorkoutButton } from "./share-workout-button";
 
 import { cn } from "@/shared/lib/utils";
 import { useWorkoutFeedback } from "@/shared/hooks/use-workout-feedback";
+import { PremiumUpsellAlert } from "@/modules/premium/ui/premium-upsell-alert";
+import { HorizontalBottomBanner } from "@/modules/ads/ui";
 import { useWorkoutSession } from "@/features/workout-session/model/use-workout-session";
 import { useSyncWorkoutSessions } from "@/features/workout-session/model/use-sync-workout-sessions";
 import { ExerciseVideoModal } from "@/features/workout-builder/ui/exercise-video-modal";
 import { useSyncFavoriteExercises } from "@/features/workout-builder/hooks/use-sync-favorite-exercises";
 import { env } from "@/env";
-import { PremiumUpsellAlert } from "@/components/ui/premium-upsell-alert";
 import { Button } from "@/components/ui/button";
-import { HorizontalBottomBanner } from "@/components/ads";
 
 export function WorkoutSessionSets({
   showCongrats,

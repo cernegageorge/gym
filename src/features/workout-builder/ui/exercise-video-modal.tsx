@@ -7,9 +7,9 @@ import { ExerciseAttributeNameEnum, ExerciseAttributeValueEnum } from "@prisma/c
 import type { ExerciseWithAttributes } from "@/entities/exercise/types/exercise.types";
 
 import { getYouTubeEmbedUrl } from "@/shared/lib/youtube";
-import { useIsPremium } from "@/shared/lib/premium/use-premium";
 import { getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
 import { StatisticsTimeframe } from "@/shared/constants/statistics";
+import { useIsPremium } from "@/modules/premium/lib/use-premium";
 import { ExerciseCharts } from "@/features/statistics/components/ExerciseStatisticsTab";
 import { TimeframeSelector } from "@/features/statistics/components";
 import { getExerciseAttributesValueOf } from "@/entities/exercise/shared/muscles";

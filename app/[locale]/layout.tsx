@@ -11,6 +11,8 @@ import { generateStructuredData, StructuredDataScript } from "@/shared/lib/struc
 import { getServerUrl } from "@/shared/lib/server-url";
 import { SiteConfig } from "@/shared/config/site-config";
 import { getLocalizedMetadata } from "@/shared/config/localized-metadata";
+import { AdScripts } from "@/modules/ads/ui/AdScripts";
+import { AdBlockerForPremium } from "@/modules/ads/ui";
 import { WorkoutSessionsSynchronizer } from "@/features/workout-session/ui/workout-sessions-synchronizer";
 import { FavoriteExercisesSynchronizer } from "@/features/workout-builder/model/favorite-exercises-synchronizer";
 import { ThemeSynchronizer } from "@/features/theme/ui/ThemeSynchronizer";
@@ -19,8 +21,6 @@ import { Version } from "@/components/version";
 import { TailwindIndicator } from "@/components/utils/TailwindIndicator";
 import { NextTopLoader } from "@/components/ui/next-top-loader";
 import { ServiceWorkerRegistration } from "@/components/pwa/ServiceWorkerRegistration";
-import { AdScripts } from "@/components/ads/AdScripts";
-import { AdBlockerForPremium } from "@/components/ads";
 
 import "@/shared/styles/globals.css";
 

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-import { PremiumManager } from "@/shared/lib/premium/premium.manager";
+import { PremiumManager } from "@/modules/premium/lib/premium.manager";
 import { serverRequiredUser } from "@/entities/user/model/get-server-session-user";
 
 /**

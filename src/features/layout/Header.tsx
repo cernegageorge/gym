@@ -7,8 +7,9 @@ import Logo from "@public/logo.png";
 import ChristmasLogo from "@public/images/seasonal/logo-christmas.png";
 
 import { LanguageSelector } from "@/widgets/language-selector/language-selector";
-import { usePremiumStatus } from "@/shared/lib/premium/use-premium";
 import { SiteConfig } from "@/shared/config/site-config";
+import { RemoveAdsText } from "@/modules/premium/ui/RemoveAdsText";
+import { usePremiumStatus } from "@/modules/premium/lib/use-premium";
 import { ThemeToggle } from "@/features/theme/ThemeToggle";
 import { useWinterSeason } from "@/features/seasonal";
 import { ReleaseNotesDialog } from "@/features/release-notes";
@@ -17,7 +18,6 @@ import { useLogout } from "@/features/auth/model/useLogout";
 import { useSession } from "@/features/auth/lib/auth-client";
 import { env } from "@/env";
 import { Link } from "@/components/ui/link";
-import { RemoveAdsText } from "@/components/premium/RemoveAdsText";
 
 export const Header = () => {
   const session = useSession();

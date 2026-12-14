@@ -2,9 +2,9 @@
 
 import { useI18n } from "locales/client";
 
+import { InArticle } from "@/modules/ads/ui";
 import { FormulaCard, createFraction, createSuperscript } from "@/features/tools/bmi-calculator/ui/components/MathEquation";
 import { env } from "@/env";
-import { InArticle } from "@/components/ads";
 
 
 export function BmiEducationalContent() {

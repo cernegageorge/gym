@@ -4,9 +4,9 @@ import { NextRequest, NextResponse } from "next/server";
 import { VolumeResponse, StatisticsErrorResponse } from "@/shared/types/statistics.types";
 import { convertWeight } from "@/shared/lib/weight-conversion";
 import { prisma } from "@/shared/lib/prisma";
-import { PremiumService } from "@/shared/lib/premium/premium.service";
 import { STATISTICS_TIMEFRAMES, DEFAULT_TIMEFRAME, TIMEFRAME_DAYS } from "@/shared/constants/statistics";
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
+import { PremiumService } from "@/modules/premium/lib/premium.service";
 
 const timeframeSchema = z.enum([
   STATISTICS_TIMEFRAMES.FOUR_WEEKS,

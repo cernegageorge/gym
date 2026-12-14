@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useI18n } from "locales/client";
 
+import { HorizontalBottomBanner } from "@/modules/ads/ui";
 import { BodyFatInput } from "@/features/tools/calorie-calculator/ui/components/BodyFatInput";
 import {
   ActivityLevelSelector,
@@ -19,7 +20,6 @@ import {
   CalorieResults,
 } from "@/features/tools/calorie-calculator/lib/calorie-formulas.utils";
 import { env } from "@/env";
-import { HorizontalBottomBanner } from "@/components/ads";
 
 interface FormulaResult {
   name: string;

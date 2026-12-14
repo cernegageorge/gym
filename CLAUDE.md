@@ -9,16 +9,20 @@ Code style, import order and naming rules are in `AGENTS.md`.
 
 ## Where things are
 
-- `app/` — routes and API handlers (`app/api/**`)
+- `brand/` — everything brand-specific: `brand.config.ts` (name, domain, emails, store links, feature switches),
+  `assets/public/` (logo, favicons, OG images, copied to `public/` by `pnpm brand:sync` before dev/build),
+  `content/` (about, terms, privacy MDX), `data/exercises.csv`. Never hardcode the brand name, domain or email in code:
+  use `SiteConfig` from `@/shared/config/site-config` (a re-export of `@brand/brand.config`).
+- `app/` — routes and API handlers only (`app/api/**`). Put page logic and components in `src/`, not next to `page.tsx`.
 - `src/` — Feature-Sliced Design: `shared/`, `entities/`, `features/`, `widgets/`, plus `components/ui/`
+  - `src/features/tools/<tool>/` — calculators (BMI, calories, heart-rate zones)
+  - `src/modules/` — optional code behind a feature switch: `ads/`, `premium/`, `sponsor/`, `mobile-app/` (see its README)
 - `prisma/schema.prisma` — database schema (PostgreSQL via Prisma). `prisma/migrations_backup/` is history, not applied.
 - `locales/` — UI text per language (`en`, `es`, `fr`, `pt`, `ru`, `zh-CN`); the i18n middleware in `proxy.ts` currently serves `en` only
-- `src/shared/config/site-config.ts` — brand name, domain, emails, store links and feature switches
-- `cernega-brand/` — brand assets, `about.mdx`, the full exercise CSV and the old `rebrand.mjs` text-replacement script
 
 ## Feature switches
 
-`SiteConfig.features` in `src/shared/config/site-config.ts` decides what the build ships:
+`SiteConfig.features` in `brand/brand.config.ts` decides what the build ships:
 
 - `premium: false` — no paid plans: every signed-in user is treated as premium (session in `better-auth.ts`,
   `PremiumService.checkUserPremiumStatus`, `/api/premium/status`), the premium tab, menu item and `/premium` page are hidden
@@ -34,7 +38,7 @@ Check these switches before touching premium, ads or download code.
 - Embedded exercise videos (YouTube)
 - In-session tracking: sets with reps, weight, time or bodyweight
 - Session history on the profile, repeat and share past sessions
-- Programs, statistics, leaderboard, fitness calculators (`app/[locale]/(app)/tools/`)
+- Programs, statistics, leaderboard, fitness calculators (`src/features/tools/`)
 
 ## Integrations
 

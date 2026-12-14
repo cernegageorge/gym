@@ -7,6 +7,7 @@ import { useI18n } from "locales/client";
 
 import type { CalculatorConfig } from "@/features/tools/calorie-calculator/types";
 
+import { HorizontalBottomBanner } from "@/modules/ads/ui";
 import { BodyFatInput } from "@/features/tools/calorie-calculator/ui/components/BodyFatInput";
 import {
   GenderSelector,
@@ -20,7 +21,6 @@ import {
 } from "@/features/tools/calorie-calculator/ui/components";
 import { calculateCalories, type CalorieCalculatorInputs, type CalorieResults } from "@/features/tools/calorie-calculator/lib/calorie-formulas.utils";
 import { env } from "@/env";
-import { HorizontalBottomBanner } from "@/components/ads";
 
 interface CalorieCalculatorClientProps {
   config: CalculatorConfig;

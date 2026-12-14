@@ -3,10 +3,10 @@ import { Locale } from "locales/types";
 
 import type { Metadata } from "next";
 
-import { buildStoreUrl, normalizeDownloadSource } from "@/shared/lib/stores/store-links";
 import { SiteConfig } from "@/shared/config/site-config";
-import { DownloadHero } from "@/features/download/ui/download-hero";
-import { getDownloadCopy } from "@/features/download/copy";
+import { buildStoreUrl, normalizeDownloadSource } from "@/modules/mobile-app/lib/store-links";
+import { DownloadHero } from "@/modules/mobile-app/download/ui/download-hero";
+import { getDownloadCopy } from "@/modules/mobile-app/download/copy";
 import { env } from "@/env";
 
 type PageProps = {

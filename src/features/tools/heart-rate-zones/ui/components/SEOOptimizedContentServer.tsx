@@ -1,10 +1,10 @@
 import Link from "next/link";
 import { getI18n } from "locales/server";
 
+import { InArticle } from "@/modules/ads/ui";
 import { ScrollToTopButton } from "@/features/tools/heart-rate-zones/ui/components/ScrollToTopButton";
 import { FAQAccordion } from "@/features/tools/heart-rate-zones/ui/components/FAQAccordion";
 import { env } from "@/env";
-import { InArticle } from "@/components/ads";
 
 export async function SEOOptimizedContentServer() {
   const t = await getI18n();

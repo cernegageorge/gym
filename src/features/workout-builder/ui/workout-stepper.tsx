@@ -20,6 +20,7 @@ import { AddExerciseModal } from "./add-exercise-modal";
 import type { ExerciseWithAttributes, WorkoutBuilderStep } from "../types";
 
 import useBoolean from "@/shared/hooks/useBoolean";
+import { HorizontalTopBanner, HorizontalBottomBanner } from "@/modules/ads/ui";
 import { WorkoutSessionSets } from "@/features/workout-session/ui/workout-session-sets";
 import { WorkoutSessionHeader } from "@/features/workout-session/ui/workout-session-header";
 import { ShareWorkoutButton } from "@/features/workout-session/ui/share-workout-button";
@@ -28,7 +29,6 @@ import { useDonationModal } from "@/features/workout-session/hooks/use-donation-
 import { WorkoutBuilderFooter } from "@/features/workout-builder/ui/workout-stepper-footer";
 import { env } from "@/env";
 import { Button } from "@/components/ui/button";
-import { HorizontalTopBanner, HorizontalBottomBanner } from "@/components/ads";
 
 export function WorkoutStepper() {
   const { loadSessionFromLocal } = useWorkoutSession();

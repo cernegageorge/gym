@@ -3,7 +3,7 @@ import { Sparkles } from "lucide-react";
 import { getI18n } from "locales/server";
 
 import { SiteConfig } from "@/shared/config/site-config";
-import { SponsorOnboardingForm } from "@/features/sponsor/onboarding/SponsorOnboardingForm";
+import { SponsorOnboardingForm } from "@/modules/sponsor/onboarding/SponsorOnboardingForm";
 
 export const metadata: Metadata = {
   title: `Sponsor Onboarding | ${SiteConfig.title}`,

@@ -4,10 +4,10 @@ import { ChevronLeftIcon } from "lucide-react";
 import { getI18n } from "locales/server";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { HorizontalTopBanner } from "@/modules/ads/ui";
 import { CalorieCalculatorComparison } from "@/features/tools/calorie-calculator/ui/CalorieCalculatorComparison";
 import { env } from "@/env";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
-import { HorizontalTopBanner } from "@/components/ads";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;

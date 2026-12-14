@@ -5,8 +5,8 @@ import Link from "next/link";
 import { TrendingUpIcon, AwardIcon, TargetIcon, BrainIcon, GlobeIcon, ChartBarIcon } from "lucide-react";
 import { useI18n } from "locales/client";
 
+import { HorizontalBottomBanner, HorizontalTopBanner } from "@/modules/ads/ui";
 import { env } from "@/env";
-import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";
 
 interface CalculatorFormula {
   id: string;

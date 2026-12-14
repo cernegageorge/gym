@@ -1,8 +1,8 @@
 
 import { getI18n } from "locales/server";
 
+import { PremiumGate } from "@/modules/premium/ui/premium-gate";
 import { ExercisesBrowser } from "@/features/statistics/components/ExercisesBrowser";
-import { PremiumGate } from "@/components/ui/premium-gate";
 
 export default async function StatisticsPage() {
   const t = await getI18n();

@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { Metadata } from "next";
 
 import { SiteConfig } from "@/shared/config/site-config";
-import { PremiumUpgradeCard } from "@/features/premium/ui/premium-upgrade-card";
+import { PremiumUpgradeCard } from "@/modules/premium/ui/premium-upgrade-card";
 
 export const metadata: Metadata = {
   title: "Premium Plans - Train freely, support the mission",

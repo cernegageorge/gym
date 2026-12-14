@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
 
+import { VerticalLeftBanner, VerticalRightBanner } from "@/modules/ads/ui";
 import { SeasonalLayer } from "@/features/seasonal";
 import { Header } from "@/features/layout/Header";
 import { Footer } from "@/features/layout/Footer";
 import { BottomNavigation } from "@/features/layout/BottomNavigation";
-import { VerticalLeftBanner, VerticalRightBanner } from "@/components/ads";
 
 interface RootLayoutProps {
   params: Promise<{ locale: string }>;

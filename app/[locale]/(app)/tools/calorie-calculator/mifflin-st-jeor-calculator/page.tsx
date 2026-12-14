@@ -4,11 +4,11 @@ import { ChevronLeftIcon } from "lucide-react";
 import { getI18n } from "locales/server";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { HorizontalTopBanner } from "@/modules/ads/ui";
 import { CalorieCalculatorClient } from "@/features/tools/calorie-calculator/ui/CalorieCalculatorClient";
 import { calculatorConfigs } from "@/features/tools/calorie-calculator/model/calculator-configs";
 import { env } from "@/env";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
-import { HorizontalTopBanner } from "@/components/ads";
 
 import "@/features/tools/calorie-calculator/ui/styles.css";
 

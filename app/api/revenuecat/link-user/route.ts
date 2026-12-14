@@ -11,7 +11,7 @@ import { NextRequest, NextResponse } from "next/server";
 export async function GET(request: NextRequest) {
   try {
     const { getMobileCompatibleSession } = await import("@/shared/api/mobile-auth");
-    const { PremiumService } = await import("@/shared/lib/premium/premium.service");
+    const { PremiumService } = await import("@/modules/premium/lib/premium.service");
 
     // Get authenticated user
     const session = await getMobileCompatibleSession(request);

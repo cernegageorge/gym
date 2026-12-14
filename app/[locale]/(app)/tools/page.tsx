@@ -6,8 +6,8 @@ import { CalculatorIcon, ScaleIcon, HeartIcon, DumbbellIcon, RepeatIcon } from "
 import { getI18n } from "locales/server";
 
 import { SiteConfig } from "@/shared/config/site-config";
+import { HorizontalBottomBanner, HorizontalTopBanner } from "@/modules/ads/ui";
 import { env } from "@/env";
-import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";
 
 interface FitnessTool {
   id: string;

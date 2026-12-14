@@ -7,8 +7,8 @@ import { useI18n } from "locales/client";
 import { zodResolver } from "@hookform/resolvers/zod";
 
 import "@/features/tools/heart-rate-zones/ui/styles.css";
+import { InArticle } from "@/modules/ads/ui";
 import { env } from "@/env";
-import { InArticle } from "@/components/ads";
 
 const simpleHeartRateSchema = z.object({
   age: z.coerce.number().min(1).max(120),

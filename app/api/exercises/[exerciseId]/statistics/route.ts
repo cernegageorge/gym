@@ -2,9 +2,9 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
 import { ExerciseStatisticsResponse, StatisticsErrorResponse } from "@/shared/types/statistics.types";
-import { PremiumService } from "@/shared/lib/premium/premium.service";
 import { STATISTICS_TIMEFRAMES, DEFAULT_TIMEFRAME } from "@/shared/constants/statistics";
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
+import { PremiumService } from "@/modules/premium/lib/premium.service";
 
 const timeframeSchema = z.enum([
   STATISTICS_TIMEFRAMES.FOUR_WEEKS,

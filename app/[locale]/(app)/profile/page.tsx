@@ -2,6 +2,7 @@
 import { useRouter } from "next/navigation";
 import { useI18n } from "locales/client";
 
+import { HorizontalTopBanner } from "@/modules/ads/ui";
 import { WorkoutSessionList } from "@/features/workout-session/ui/workout-session-list";
 import { WorkoutSessionHeatmap } from "@/features/workout-session/ui/workout-session-heatmap";
 import { useWorkoutSessions } from "@/features/workout-session/model/use-workout-sessions";
@@ -9,7 +10,6 @@ import { env } from "@/env";
 import { useCurrentSession } from "@/entities/user/model/useCurrentSession";
 import { LocalAlert } from "@/components/ui/local-alert";
 import { Button } from "@/components/ui/button";
-import { HorizontalTopBanner } from "@/components/ads";
 
 export default function ProfilePage() {
   const router = useRouter();

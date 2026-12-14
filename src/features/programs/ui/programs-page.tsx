@@ -7,8 +7,8 @@ import { getPublicPrograms } from "../actions/get-public-programs.action";
 import { ProgramCard } from "./program-card";
 
 import { SiteConfig } from "@/shared/config/site-config";
+import { HorizontalBottomBanner, HorizontalTopBanner } from "@/modules/ads/ui";
 import { env } from "@/env";
-import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";
 
 
 interface ProgramsPageProps {

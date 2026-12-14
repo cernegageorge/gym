@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 import { prisma } from "@/shared/lib/prisma";
-import { PremiumService } from "@/shared/lib/premium/premium.service";
+import { PremiumService } from "@/modules/premium/lib/premium.service";
 import { auth } from "@/features/auth/lib/better-auth";
 
 export async function GET(request: NextRequest) {

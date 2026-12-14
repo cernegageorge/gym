@@ -4,8 +4,8 @@ import { useI18n } from "locales/client";
 
 import type { ReactNode } from "react";
 
+import { RewardedAdGate } from "@/modules/ads/ui/custom/RewardedAdGate";
 import { Button } from "@/components/ui/button";
-import { RewardedAdGate } from "@/components/ads/custom/RewardedAdGate";
 
 export function WorkoutBuilderFooter({
   currentStep,

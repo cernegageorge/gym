@@ -2,12 +2,12 @@ import { Metadata } from "next";
 import { getI18n } from "locales/server";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { HorizontalBottomBanner, HorizontalTopBanner } from "@/modules/ads/ui";
 import { BmiEducationalContent } from "@/features/tools/bmi-calculator/ui/components/BmiEducationalContent";
 import { BmiCalculatorClient } from "@/features/tools/bmi-calculator/ui/BmiCalculatorClient";
 import { env } from "@/env";
 import { RelatedTools } from "@/components/tools/RelatedTools";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
-import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;

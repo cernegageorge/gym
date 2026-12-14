@@ -3,8 +3,8 @@ import { createI18nMiddleware } from "next-international/middleware";
 import { NextRequest, NextResponse } from "next/server";
 import { getSessionCookie } from "better-auth/cookies";
 
-import { resolveDownloadRedirect } from "@/shared/lib/stores/download-redirect";
 import { trackFromProxy } from "@/shared/lib/analytics/proxy";
+import { resolveDownloadRedirect } from "@/modules/mobile-app/lib/download-redirect";
 
 function detectUserLocale(request: NextRequest): string {
   const acceptLanguage = request.headers.get("accept-language");

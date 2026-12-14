@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-import { PremiumManager } from "@/shared/lib/premium/premium.manager";
+import { PremiumManager } from "@/modules/premium/lib/premium.manager";
 
 /**
  * Detect user region - Platform agnostic approach
