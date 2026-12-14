@@ -3,8 +3,8 @@
 import { z } from "zod";
 import { Prisma, UserRole } from "@prisma/client";
 
-import { prisma } from "@/shared/lib/prisma";
 import { authenticatedActionClient, ActionError } from "@/shared/api/safe-actions";
+import { prisma } from "@/server/db";
 
 const getUsersSchema = z.object({
   page: z.number().default(1),

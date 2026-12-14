@@ -2,8 +2,8 @@
 
 import { revalidatePath } from "next/cache";
 
-import { prisma } from "@/shared/lib/prisma";
 import { mobileAuthenticatedActionClient } from "@/shared/api/mobile-safe-actions";
+import { prisma } from "@/server/db";
 import { updateUserSchema } from "@/entities/user/schemas/update-user.schema";
 
 export const updateUserAction = mobileAuthenticatedActionClient.schema(updateUserSchema).action(async ({ parsedInput, ctx }) => {

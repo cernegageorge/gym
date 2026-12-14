@@ -6,7 +6,7 @@ import { UserRole, WorkoutSetType, WorkoutSetUnit } from "@prisma/client";
 
 import { ExerciseWithAttributes } from "../types/program.types";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { auth } from "@/features/auth/lib/better-auth";
 
 

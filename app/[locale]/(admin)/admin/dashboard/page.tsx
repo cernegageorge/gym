@@ -2,8 +2,8 @@ import { Suspense } from "react";
 import Image from "next/image";
 import { Users, Target } from "lucide-react";
 
-import { prisma } from "@/shared/lib/prisma";
 import { SiteConfig } from "@/shared/config/site-config";
+import { prisma } from "@/server/db";
 import { Skeleton } from "@/components/ui/skeleton";
 
 async function getDashboardStats() {

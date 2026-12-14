@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 
 const paginationSchema = z.object({
   page: z.coerce.number().min(1).default(1),

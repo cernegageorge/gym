@@ -4,7 +4,7 @@ import Stripe from "stripe";
 import type { CheckoutResult, PremiumPlan } from "@/modules/premium/types/premium.types";
 import type { CheckoutOptions, PaymentProvider, WebhookResult } from "@/modules/premium/lib/providers/base-provider";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { env } from "@/env";
 
 

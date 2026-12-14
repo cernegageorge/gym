@@ -4,7 +4,7 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 import { Platform } from "@prisma/client";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 
 /**
  * RevenueCat Webhook Handler

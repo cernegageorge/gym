@@ -2,8 +2,8 @@
 
 import { z } from "zod";
 
-import { prisma } from "@/shared/lib/prisma";
 import { actionClient } from "@/shared/api/safe-actions";
+import { prisma } from "@/server/db";
 import { getDateRangeForPeriod } from "@/features/leaderboard/lib/utils";
 
 const inputSchema = z.object({

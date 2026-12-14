@@ -1,10 +1,10 @@
 "use server";
 
 
-import { prisma } from "@/shared/lib/prisma";
 import { ERROR_MESSAGES } from "@/shared/constants/errors";
 import { ActionError } from "@/shared/api/safe-actions";
 import { mobileAuthenticatedActionClient } from "@/shared/api/mobile-safe-actions";
+import { prisma } from "@/server/db";
 import { UpdatePasswordSchema } from "@/features/update-password/model/update-password.schema";
 import { validatePassword } from "@/features/update-password/lib/validate-password";
 import { hashStringWithSalt } from "@/features/update-password/lib/hash";

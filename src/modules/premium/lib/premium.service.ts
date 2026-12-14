@@ -2,8 +2,8 @@ import { PaymentProcessor, Platform } from "@prisma/client";
 
 import type { PremiumStatus, UserSubscription } from "@/modules/premium/types/premium.types";
 
-import { prisma } from "@/shared/lib/prisma";
 import { SiteConfig } from "@/shared/config/site-config";
+import { prisma } from "@/server/db";
 import { revenueCatApi } from "@/modules/premium/lib/revenuecat";
 
 

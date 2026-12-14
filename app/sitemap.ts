@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next/types";
 
 import { SiteConfig } from "@/shared/config/site-config";
-import { getSitemapData } from "@/features/programs/actions/get-sitemap-data.action";
+import { getSitemapData } from "@/server/programs/program-catalog.service";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = SiteConfig.prodUrl;

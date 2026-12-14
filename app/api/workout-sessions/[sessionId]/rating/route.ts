@@ -1,8 +1,8 @@
 import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
-import { prisma } from "@/shared/lib/prisma";
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
+import { prisma } from "@/server/db";
 
 // Validation schema for rating
 const ratingSchema = z.object({

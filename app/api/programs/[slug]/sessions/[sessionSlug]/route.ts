@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { getSessionBySlug } from "@/features/programs/actions/get-session-by-slug.action";
+import { getPublishedSessionDetail } from "@/server/programs/program-catalog.service";
 
 export async function GET(request: Request, { params }: { params: Promise<{ slug: string; sessionSlug: string }> }) {
   try {
@@ -8,7 +8,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ slug
     const locale = searchParams.get("locale") || "fr";
 
     const { slug, sessionSlug } = await params;
-    const sessionDetail = await getSessionBySlug(slug, sessionSlug, locale as any);
+    const sessionDetail = await getPublishedSessionDetail(slug, sessionSlug, locale as any);
 
     if (!sessionDetail) {
       return NextResponse.json({ error: "Session not found" }, { status: 404 });

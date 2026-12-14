@@ -5,7 +5,7 @@ import { PaymentProcessor, PlanProviderMapping } from "@prisma/client";
 import type { PremiumPlan, CheckoutResult } from "@/modules/premium/types/premium.types";
 import type { PaymentProvider } from "@/modules/premium/lib/providers/base-provider";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { StripeProvider } from "@/modules/premium/lib/providers/stripe-provider";
 import { PremiumService } from "@/modules/premium/lib/premium.service";
 

@@ -1,4 +1,4 @@
-import { prisma } from "../src/shared/lib/prisma";
+import { prisma } from "../src/server/db";
 
 // Configuration
 const USER_ID = "bwZuBQO4cJgBX6NiZaXgv81vKfgBQcFe";

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
-import { prisma } from "@/shared/lib/prisma";
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
+import { prisma } from "@/server/db";
 
 export async function GET(request: NextRequest, { params }: { params: Promise<{ sessionId: string }> }) {
   try {

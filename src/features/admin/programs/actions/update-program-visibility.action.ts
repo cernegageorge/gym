@@ -4,7 +4,7 @@ import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
 import { UserRole, ProgramVisibility } from "@prisma/client";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { auth } from "@/features/auth/lib/better-auth";
 
 export async function updateProgramVisibility(programId: string, visibility: ProgramVisibility) {

@@ -5,7 +5,7 @@ import { UserRole, ProgramVisibility } from "@prisma/client";
 
 import { ProgramWithStats, ProgramWithFullDetails } from "../types/program.types";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { auth } from "@/features/auth/lib/better-auth";
 
 

@@ -3,8 +3,8 @@
 import { z } from "zod";
 import dayjs from "dayjs";
 
-import { prisma } from "@/shared/lib/prisma";
 import { actionClient } from "@/shared/api/safe-actions";
+import { prisma } from "@/server/db";
 import { TopWorkoutUser } from "@/features/leaderboard/models/types";
 import { getDateRangeForPeriod } from "@/features/leaderboard/lib/utils";
 

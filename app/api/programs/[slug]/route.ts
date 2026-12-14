@@ -1,11 +1,11 @@
 import { NextResponse } from "next/server";
 
-import { getProgramBySlug } from "@/features/programs/actions/get-program-by-slug.action";
+import { getPublishedProgramDetail } from "@/server/programs/program-catalog.service";
 
 export async function GET(request: Request, { params }: { params: Promise<{ slug: string }> }) {
   try {
     const { slug } = await params;
-    const program = await getProgramBySlug(slug);
+    const program = await getPublishedProgramDetail(slug);
 
     if (!program) {
       return NextResponse.json({ error: "Program not found" }, { status: 404 });

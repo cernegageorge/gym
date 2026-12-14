@@ -2,8 +2,8 @@
 
 import { z } from "zod";
 
-import { prisma } from "@/shared/lib/prisma";
 import { authenticatedActionClient } from "@/shared/api/safe-actions";
+import { prisma } from "@/server/db";
 
 const syncFavoriteExercisesSchema = z.object({
   exerciseIds: z.array(z.string()),

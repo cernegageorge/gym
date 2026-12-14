@@ -1,7 +1,7 @@
 "use server";
 
-import { prisma } from "@/shared/lib/prisma";
 import { authenticatedActionClient } from "@/shared/api/safe-actions";
+import { prisma } from "@/server/db";
 
 export const getFavoriteExercises = authenticatedActionClient.action(async ({ ctx }) => {
   const { user } = ctx;

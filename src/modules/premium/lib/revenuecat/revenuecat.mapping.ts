@@ -1,6 +1,6 @@
 import { PaymentProcessor } from "@prisma/client";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 
 /**
  * RevenueCat Product Mapping Service

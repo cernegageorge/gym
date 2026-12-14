@@ -3,9 +3,9 @@
 import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
 
-import { prisma } from "@/shared/lib/prisma";
 import { setupAnalytics } from "@/shared/lib/analytics/server";
 import { LogEvents } from "@/shared/lib/analytics/events";
+import { enrollUserInProgram } from "@/server/programs/program-enrollment.service";
 import { auth } from "@/features/auth/lib/better-auth";
 import { env } from "@/env";
 
@@ -24,42 +24,13 @@ export async function enrollInProgram(programId: string) {
     throw new Error("User not found");
   }
 
-  // Check if already enrolled
-  const existingEnrollment = await prisma.userProgramEnrollment.findUnique({
-    where: {
-      userId_programId: {
-        userId,
-        programId,
-      },
-    },
-  });
+  const { enrollment, isNew, programSlug } = await enrollUserInProgram(userId, programId);
 
-  if (existingEnrollment) {
-    return { enrollment: existingEnrollment, isNew: false };
+  if (!isNew) {
+    return { enrollment, isNew };
   }
 
-  // Create new enrollment
-  const enrollment = await prisma.userProgramEnrollment.create({
-    data: {
-      userId,
-      programId,
-    },
-    include: {
-      program: true,
-    },
-  });
-
-  // Update participant count
-  await prisma.program.update({
-    where: { id: programId },
-    data: {
-      participantCount: {
-        increment: 1,
-      },
-    },
-  });
-
-  revalidatePath(`/programs/${enrollment.program.slug}`);
+  revalidatePath(`/programs/${programSlug}`);
 
   if (env.NEXT_PUBLIC_OPENPANEL_CLIENT_ID) {
     const analytics = await setupAnalytics({
@@ -75,5 +46,5 @@ export async function enrollInProgram(programId: string) {
     });
   }
 
-  return { enrollment, isNew: true };
+  return { enrollment, isNew };
 }

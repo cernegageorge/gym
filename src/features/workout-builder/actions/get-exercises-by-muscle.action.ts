@@ -3,8 +3,8 @@
 import { z } from "zod";
 import { ExerciseAttributeNameEnum, ExerciseAttributeValueEnum } from "@prisma/client";
 
-import { prisma } from "@/shared/lib/prisma";
 import { actionClient } from "@/shared/api/safe-actions";
+import { prisma } from "@/server/db";
 
 
 const getExercisesByMuscleSchema = z.object({

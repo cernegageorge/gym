@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 
-import { prisma } from "@/shared/lib/prisma";
 import { SiteConfig } from "@/shared/config/site-config";
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
+import { prisma } from "@/server/db";
 
 /**
  * Get Premium Status (Unified)

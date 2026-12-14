@@ -12,7 +12,7 @@ const prismaMock = vi.hoisted(() => ({
   },
 }));
 
-vi.mock("@/shared/lib/prisma", () => ({ prisma: prismaMock }));
+vi.mock("@/server/db", () => ({ prisma: prismaMock }));
 
 import {
   SESSION_NOT_FOUND,

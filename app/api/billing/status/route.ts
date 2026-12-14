@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { PremiumService } from "@/modules/premium/lib/premium.service";
 import { auth } from "@/features/auth/lib/better-auth";
 

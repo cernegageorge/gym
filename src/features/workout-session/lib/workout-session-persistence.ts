@@ -2,8 +2,8 @@ import { z } from "zod";
 import { ExerciseAttributeValueEnum } from "@prisma/client";
 
 import { workoutSessionStatuses } from "@/shared/lib/workout-session/types/workout-session";
-import { prisma } from "@/shared/lib/prisma";
 import { ALL_WORKOUT_SET_TYPES, WORKOUT_SET_UNITS_TUPLE } from "@/shared/constants/workout-set-types";
+import { prisma } from "@/server/db";
 
 /**
  * Persistence of workout sessions, owned by an explicit user.

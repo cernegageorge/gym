@@ -4,8 +4,8 @@ import { ExerciseAttributeNameEnum } from "@prisma/client";
 
 import { getExercisesSchema } from "../schema/get-exercises.schema";
 
-import { prisma } from "@/shared/lib/prisma";
 import { actionClient } from "@/shared/api/safe-actions";
+import { prisma } from "@/server/db";
 
 
 // Utility function to shuffle an array (Fisher-Yates shuffle)

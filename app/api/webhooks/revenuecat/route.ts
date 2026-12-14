@@ -2,7 +2,7 @@
 
 import { NextRequest, NextResponse } from "next/server";
 
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { RevenueCatMapping } from "@/modules/premium/lib/revenuecat/revenuecat.mapping";
 import { RevenueCatConfig } from "@/modules/premium/lib/revenuecat/revenuecat.config";
 import { PremiumService } from "@/modules/premium/lib/premium.service";

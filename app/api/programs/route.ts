@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { getPublicPrograms } from "@/features/programs/actions/get-public-programs.action";
+import { getPublicPrograms } from "@/server/programs/program-catalog.service";
 
 export async function GET() {
   try {

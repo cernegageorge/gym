@@ -5,7 +5,7 @@ import { revalidatePath } from "next/cache";
 import { ProgramLevel, ExerciseAttributeValueEnum, UserRole, ProgramVisibility } from "@prisma/client";
 
 import { generateSlug } from "@/shared/lib/slug";
-import { prisma } from "@/shared/lib/prisma";
+import { prisma } from "@/server/db";
 import { auth } from "@/features/auth/lib/better-auth";
 
 interface CreateProgramData {
