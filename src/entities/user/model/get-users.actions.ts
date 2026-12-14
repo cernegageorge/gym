@@ -4,7 +4,7 @@ import { z } from "zod";
 import { Prisma, UserRole } from "@prisma/client";
 
 import { authenticatedActionClient, ActionError } from "@/shared/api/safe-actions";
-import { prisma } from "@/server/db";
+import { listUsers } from "@/server/users/user.service";
 
 const getUsersSchema = z.object({
   page: z.number().default(1),
@@ -33,58 +33,7 @@ export const getUsersAction = authenticatedActionClient.schema(getUsersSchema).a
       throw new ActionError("Limit must be between 1 and 100");
     }
 
-    const where: Prisma.UserWhereInput = search
-      ? {
-          OR: [
-            { id: { contains: search, mode: Prisma.QueryMode.insensitive } },
-            { email: { contains: search, mode: Prisma.QueryMode.insensitive } },
-          ],
-        }
-      : {};
-
-    const selectClause = {
-      id: true,
-      email: true,
-      emailVerified: true,
-      firstName: true,
-      lastName: true,
-      createdAt: true,
-      role: true,
-    };
-
-    const totalCount = await prisma.user.count({ where });
-    const skip = (page - 1) * limit;
-
-    let orderByPrisma: Prisma.UserOrderByWithRelationInput = {};
-    if (sortBy === "createdAt") {
-      orderByPrisma = { createdAt: sortOrder };
-    } else if (sortBy === "email") {
-      orderByPrisma = { email: sortOrder };
-    }
-
-    const fetchedUsers = await prisma.user.findMany({
-      select: selectClause,
-      where,
-      orderBy: orderByPrisma,
-      skip,
-      take: limit,
-    });
-
-    const usersToReturn = fetchedUsers.map((u) => ({
-      ...u,
-      // Ensure dates are properly serialized
-      createdAt: u.createdAt.toISOString(),
-    }));
-
-    return {
-      users: usersToReturn,
-      pagination: {
-        total: totalCount,
-        pages: Math.ceil(totalCount / limit),
-        page,
-        limit,
-      },
-    };
+    return await listUsers({ page, limit, search, sortBy, sortOrder });
   } catch (error) {
     console.error("Error in getUsersAction:", error);
 

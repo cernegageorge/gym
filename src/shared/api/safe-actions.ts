@@ -1,5 +1,6 @@
 import { createSafeActionClient } from "next-safe-action";
 
+import { isServerError } from "@/server/errors";
 import { serverAuth } from "@/entities/user/model/get-server-session-user";
 
 export class ActionError extends Error {
@@ -10,8 +11,9 @@ export class ActionError extends Error {
 
 type HandleReturnedServerError = (e: Error) => string;
 
-const handleReturnedServerError: HandleReturnedServerError = (e) => {
-  if (e instanceof ActionError) {
+// Messages of ActionError and of a service's ServerError are written for the user; anything else stays hidden.
+export const handleReturnedServerError: HandleReturnedServerError = (e) => {
+  if (e instanceof ActionError || isServerError(e)) {
     return e.message;
   }
 

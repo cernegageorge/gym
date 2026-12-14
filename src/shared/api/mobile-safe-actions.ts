@@ -2,7 +2,7 @@ import { createSafeActionClient } from "next-safe-action";
 import { headers } from "next/headers";
 
 
-import { ActionError } from "./safe-actions";
+import { ActionError, handleReturnedServerError } from "./safe-actions";
 import { cleanMobileCookies } from "./mobile-cookie-utils";
 
 import { auth } from "@/features/auth/lib/better-auth";
@@ -58,12 +58,7 @@ async function getMobileCompatibleUser() {
  * ```
  */
 export const mobileAuthenticatedActionClient = createSafeActionClient({
-  handleServerError: (e: Error) => {
-    if (e instanceof ActionError) {
-      return e.message;
-    }
-    return "An unexpected error occurred.";
-  },
+  handleServerError: handleReturnedServerError,
 }).use(async ({ next }: { next: any }) => {
   const user = await getMobileCompatibleUser();
   return await next({ ctx: { user } });

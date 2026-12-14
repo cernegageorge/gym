@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 
 import { mobileAuthenticatedActionClient } from "@/shared/api/mobile-safe-actions";
-import { prisma } from "@/server/db";
+import { updateUserProfile } from "@/server/users/user.service";
 import { updateUserSchema } from "@/entities/user/schemas/update-user.schema";
 
 export const updateUserAction = mobileAuthenticatedActionClient.schema(updateUserSchema).action(async ({ parsedInput, ctx }) => {
@@ -15,20 +15,7 @@ export const updateUserAction = mobileAuthenticatedActionClient.schema(updateUse
 
   const { locale, firstName, lastName, image, revalidatePath: path } = parsedInput;
 
-  // Build update object with only provided fields
-  const updateData: Record<string, any> = {};
-  if (locale !== undefined) updateData.locale = locale;
-  if (firstName !== undefined) updateData.firstName = firstName;
-  if (lastName !== undefined) updateData.lastName = lastName;
-  if (image !== undefined) updateData.image = image;
-
-  // Only perform update if there are fields to update
-  if (Object.keys(updateData).length > 0) {
-    await prisma.user.update({
-      where: { id: user.id },
-      data: updateData,
-    });
-  }
+  await updateUserProfile(user.id, { locale, firstName, lastName, image });
 
   // Revalidate path if provided
   if (path) {

@@ -1,9 +1,9 @@
 import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
-import { ActionError } from "@/shared/api/safe-actions";
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
-import { updateUserPassword } from "@/features/update-password/model/update-password.action";
+import { changePassword } from "@/server/users/user.service";
+import { isServerError } from "@/server/errors";
 
 const changePasswordSchema = z.object({
   currentPassword: z.string().min(1),
@@ -26,8 +26,7 @@ export async function PUT(req: NextRequest) {
       return NextResponse.json({ error: "INVALID_INPUT", details: parsed.error.format() }, { status: 400 });
     }
 
-    // Use the core password update function directly
-    await updateUserPassword(session.user.id, parsed.data.currentPassword, parsed.data.newPassword, parsed.data.confirmPassword);
+    await changePassword(session.user.id, parsed.data.currentPassword, parsed.data.newPassword, parsed.data.confirmPassword);
 
     return NextResponse.json({
       success: true,
@@ -36,8 +35,7 @@ export async function PUT(req: NextRequest) {
   } catch (error: any) {
     console.error("Update password error:", error);
 
-    // Handle ActionError instances
-    if (error instanceof ActionError) {
+    if (isServerError(error)) {
       return NextResponse.json({ error: error.message }, { status: 400 });
     }
 

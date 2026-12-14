@@ -2,7 +2,7 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
-import { prisma } from "@/server/db";
+import { updateUserProfile } from "@/server/users/user.service";
 
 const updateProfileSchema = z.object({
   firstName: z.string().min(1).optional(),
@@ -51,22 +51,7 @@ export async function PUT(req: NextRequest) {
       return NextResponse.json({ error: "INVALID_INPUT", details: parsed.error.format() }, { status: 400 });
     }
 
-    // Update user directly
-    const { firstName, lastName, image } = parsed.data;
-
-    // Build update object with only provided fields
-    const updateData: Record<string, any> = {};
-    if (firstName !== undefined) updateData.firstName = firstName;
-    if (lastName !== undefined) updateData.lastName = lastName;
-    if (image !== undefined) updateData.image = image;
-
-    // Only perform update if there are fields to update
-    if (Object.keys(updateData).length > 0) {
-      await prisma.user.update({
-        where: { id: session.user.id },
-        data: updateData,
-      });
-    }
+    await updateUserProfile(session.user.id, parsed.data);
 
     // Get updated user data
     const updatedSession = await getMobileCompatibleSession(req);

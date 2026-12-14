@@ -2,7 +2,7 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
-import { prisma } from "@/server/db";
+import { getOnboardingPreferences, saveOnboardingPreferences } from "@/server/users/user.service";
 
 const preferencesSchema = z.object({
   goals: z.array(z.string()),
@@ -23,13 +23,8 @@ export async function GET(req: NextRequest) {
       return NextResponse.json({ error: "UNAUTHORIZED" }, { status: 401 });
     }
 
-    const user = await prisma.user.findUnique({
-      where: { id: session.user.id },
-      select: { onboardingPreferences: true },
-    });
-
     return NextResponse.json({
-      preferences: user?.onboardingPreferences ?? null,
+      preferences: await getOnboardingPreferences(session.user.id),
     });
   } catch (error) {
     console.error("Get preferences error:", error);
@@ -52,10 +47,7 @@ export async function PUT(req: NextRequest) {
       return NextResponse.json({ error: "INVALID_INPUT", details: parsed.error.format() }, { status: 400 });
     }
 
-    await prisma.user.update({
-      where: { id: session.user.id },
-      data: { onboardingPreferences: parsed.data },
-    });
+    await saveOnboardingPreferences(session.user.id, parsed.data);
 
     return NextResponse.json({ success: true });
   } catch (error) {
