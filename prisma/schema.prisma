@@ -127,6 +127,7 @@ model Exercise {
   id                String   @id @default(cuid())
   name              String
   nameEn            String?
+  nameRo            String?
   description       String?  @db.Text
   descriptionEn     String?  @db.Text
   fullVideoUrl      String?  @db.Text

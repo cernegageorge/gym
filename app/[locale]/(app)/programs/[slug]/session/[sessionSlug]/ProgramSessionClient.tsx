@@ -17,6 +17,7 @@ import { enrollInProgram } from "@/features/programs/actions/enroll-program.acti
 import { completeProgramSession } from "@/features/programs/actions/complete-program-session.action";
 import { ProgramSessionWithExercises } from "@/entities/program-session/types/program-session.types";
 import { ProgramI18nReference } from "@/entities/program/types/program.types";
+import { getExerciseName } from "@/entities/exercise/shared/exercise-name";
 import { Button } from "@/components/ui/button";
 import { SessionRichSnippets } from "@/components/seo/session-rich-snippets";
 
@@ -70,6 +71,7 @@ export function ProgramSessionClient({ program, week, session, isAuthenticated, 
         id: ex.exercise.id,
         name: ex.exercise.name,
         nameEn: ex.exercise.nameEn || null,
+        nameRo: ex.exercise.nameRo || null,
         description: ex.exercise.description || "",
         descriptionEn: ex.exercise.descriptionEn || "",
         fullVideoUrl: ex.exercise.fullVideoUrl || null,
@@ -241,7 +243,7 @@ export function ProgramSessionClient({ program, week, session, isAuthenticated, 
                 <h2 className="text-lg font-semibold text-gray-900 dark:text-white">{t("programs.exercises_in_session")}</h2>
                 <div className="grid gap-3">
                   {session.exercises.map((exercise, index) => {
-                    const exerciseName = locale === "fr" ? exercise.exercise.name : exercise.exercise.nameEn;
+                    const exerciseName = getExerciseName(exercise.exercise, locale);
                     return (
                       <div className="flex items-center p-4 bg-gray-50 dark:bg-gray-700 rounded-lg" key={exercise.id}>
                         <div className="w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center text-sm font-bold mr-4">

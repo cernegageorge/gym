@@ -69,6 +69,7 @@ export function findUserSessionWithSets(sessionId: string, userId: string) {
             select: {
               name: true,
               nameEn: true,
+              nameRo: true,
               attributes: { include: { attributeName: true, attributeValue: true } },
             },
           },

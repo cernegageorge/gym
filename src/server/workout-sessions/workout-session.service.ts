@@ -206,6 +206,7 @@ export async function getWorkoutSessionSummary(sessionId: string, userId: string
     exercises: workoutSession.exercises.map((sessionExercise) => ({
       name: sessionExercise.exercise.name,
       nameEn: sessionExercise.exercise.nameEn,
+      nameRo: sessionExercise.exercise.nameRo,
       completedSets: sessionExercise.sets.filter((s) => s.completed).length,
       totalSets: sessionExercise.sets.length,
     })),
