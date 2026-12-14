@@ -21,7 +21,7 @@ import {
   syncWorkoutSessionForUser,
   syncWorkoutSessionSchema,
   type SyncWorkoutSessionInput,
-} from "./workout-session-persistence";
+} from "./workout-session.service";
 
 const ALICE = "user-alice";
 const MALLORY = "user-mallory";

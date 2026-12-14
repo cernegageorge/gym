@@ -5,7 +5,7 @@ import {
   SESSION_NOT_FOUND,
   syncWorkoutSessionForUser,
   syncWorkoutSessionSchema,
-} from "@/features/workout-session/lib/workout-session-persistence";
+} from "@/server/workout-sessions/workout-session.service";
 
 export async function POST(request: NextRequest) {
   try {

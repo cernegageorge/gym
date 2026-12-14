@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
-import { deleteWorkoutSessionForUser } from "@/features/workout-session/lib/workout-session-persistence";
+import { deleteWorkoutSessionForUser } from "@/server/workout-sessions/workout-session.service";
 
 export async function DELETE(request: NextRequest, { params }: { params: Promise<{ sessionId: string }> }) {
   try {

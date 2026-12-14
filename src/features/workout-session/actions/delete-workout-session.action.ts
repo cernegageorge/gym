@@ -3,7 +3,7 @@
 import { z } from "zod";
 
 import { authenticatedActionClient } from "@/shared/api/safe-actions";
-import { deleteWorkoutSessionForUser } from "@/features/workout-session/lib/workout-session-persistence";
+import { deleteWorkoutSessionForUser } from "@/server/workout-sessions/workout-session.service";
 
 const deleteWorkoutSessionSchema = z.object({
   id: z.string(),

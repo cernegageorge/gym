@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
-import { getWorkoutSessionsForUser } from "@/features/workout-session/lib/workout-session-persistence";
+import { getWorkoutSessionsForUser } from "@/server/workout-sessions/workout-session.service";
 
 export async function GET(request: NextRequest) {
   try {

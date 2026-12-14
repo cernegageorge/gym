@@ -2,7 +2,8 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
-import { prisma } from "@/server/db";
+import { rateWorkoutSession } from "@/server/workout-sessions/workout-session.service";
+import { httpStatusOf, isServerError } from "@/server/errors";
 
 // Validation schema for rating
 const ratingSchema = z.object({
@@ -31,35 +32,14 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
     // Await params
     const { sessionId } = await params;
 
-    // Verify the workout session exists and belongs to the user
-    const workoutSession = await prisma.workoutSession.findFirst({
-      where: {
-        id: sessionId,
-        userId: session.user.id,
-      },
-    });
+    const data = await rateWorkoutSession(sessionId, session.user.id, rating, ratingComment);
 
-    if (!workoutSession) {
-      return NextResponse.json({ error: "Workout session not found or unauthorized" }, { status: 404 });
+    return NextResponse.json({ success: true, data });
+  } catch (error) {
+    if (isServerError(error)) {
+      return NextResponse.json({ error: error.message }, { status: httpStatusOf(error) });
     }
 
-    // Update the workout session with rating
-    const updatedSession = await prisma.workoutSession.update({
-      where: { id: sessionId },
-      data: {
-        rating,
-        ratingComment,
-      },
-    });
-
-    return NextResponse.json({
-      success: true,
-      data: {
-        rating: updatedSession.rating,
-        ratingComment: updatedSession.ratingComment,
-      },
-    });
-  } catch (error) {
     console.error("Error updating workout session rating:", error);
     return NextResponse.json({ error: "Failed to update rating" }, { status: 500 });
   }

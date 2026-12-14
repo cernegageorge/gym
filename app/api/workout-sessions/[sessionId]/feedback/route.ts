@@ -2,7 +2,8 @@ import { z } from "zod";
 import { NextRequest, NextResponse } from "next/server";
 
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
-import { prisma } from "@/server/db";
+import { saveWorkoutSessionFeedback } from "@/server/workout-sessions/workout-session.service";
+import { httpStatusOf, isServerError } from "@/server/errors";
 
 // Validation schema for feedback
 const feedbackSchema = z.object({
@@ -31,34 +32,20 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
     // Await params
     const { sessionId } = await params;
 
-    // Verify the workout session exists and belongs to the user
-    const workoutSession = await prisma.workoutSession.findFirst({
-      where: {
-        id: sessionId,
-        userId: session.user.id,
-      },
-    });
-
-    if (!workoutSession) {
-      return NextResponse.json({ error: "Workout session not found or unauthorized" }, { status: 404 });
-    }
-
-    // Update the workout session with feedback (map to existing fields)
-    const updatedSession = await prisma.workoutSession.update({
-      where: { id: sessionId },
-      data: {
-        ratingComment: feedbackText || null,
-      },
-    });
+    const { feedbackText: savedText } = await saveWorkoutSessionFeedback(sessionId, session.user.id, feedbackText);
 
     return NextResponse.json({
       success: true,
       data: {
         feedbackEmoji: feedbackEmoji || null,
-        feedbackText: updatedSession.ratingComment,
+        feedbackText: savedText,
       },
     });
   } catch (error) {
+    if (isServerError(error)) {
+      return NextResponse.json({ error: error.message }, { status: httpStatusOf(error) });
+    }
+
     console.error("Error updating workout session feedback:", error);
     return NextResponse.json({ error: "Failed to update feedback" }, { status: 500 });
   }
