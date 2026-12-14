@@ -163,15 +163,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       ],
     },
     alternates: {
-      canonical: "https://gym.cernega.ro",
+      canonical: SiteConfig.prodUrl,
       languages: {
-        "fr-FR": "https://gym.cernega.ro/fr",
-        "en-US": "https://gym.cernega.ro/en",
-        "es-ES": "https://gym.cernega.ro/es",
-        "pt-PT": "https://gym.cernega.ro/pt",
-        "ru-RU": "https://gym.cernega.ro/ru",
-        "zh-CN": "https://gym.cernega.ro/zh-CN",
-        "x-default": "https://gym.cernega.ro",
+        "fr-FR": `${SiteConfig.prodUrl}/fr`,
+        "en-US": `${SiteConfig.prodUrl}/en`,
+        "es-ES": `${SiteConfig.prodUrl}/es`,
+        "pt-PT": `${SiteConfig.prodUrl}/pt`,
+        "ru-RU": `${SiteConfig.prodUrl}/ru`,
+        "zh-CN": `${SiteConfig.prodUrl}/zh-CN`,
+        "x-default": SiteConfig.prodUrl,
       },
     },
     authors: [{ name: SiteConfig.company.name, url: getServerUrl() }],
@@ -252,7 +252,7 @@ export default async function RootLayout({ params, children }: RootLayoutProps) 
           {/* PWA Meta Tags */}
           <meta content="yes" name="apple-mobile-web-app-capable" />
           <meta content="default" name="apple-mobile-web-app-status-bar-style" />
-          <meta content="Cernega" name="apple-mobile-web-app-title" />
+          <meta content={SiteConfig.title} name="apple-mobile-web-app-title" />
           <meta content="yes" name="mobile-web-app-capable" />
           <meta content="#FF5722" name="msapplication-TileColor" />
           <meta content="/android-chrome-192x192.png" name="msapplication-TileImage" />
@@ -263,13 +263,13 @@ export default async function RootLayout({ params, children }: RootLayoutProps) 
           <link as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="preload" />
 
           {/* Alternate hreflang for i18n */}
-          <link href="https://gym.cernega.ro/fr" hrefLang="fr" rel="alternate" />
-          <link href="https://gym.cernega.ro/en" hrefLang="en" rel="alternate" />
-          <link href="https://gym.cernega.ro/es" hrefLang="es" rel="alternate" />
-          <link href="https://gym.cernega.ro/pt" hrefLang="pt" rel="alternate" />
-          <link href="https://gym.cernega.ro/ru" hrefLang="ru" rel="alternate" />
-          <link href="https://gym.cernega.ro/zh-CN" hrefLang="zh-CN" rel="alternate" />
-          <link href="https://gym.cernega.ro" hrefLang="x-default" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/fr`} hrefLang="fr" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/en`} hrefLang="en" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/es`} hrefLang="es" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/pt`} hrefLang="pt" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/ru`} hrefLang="ru" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/zh-CN`} hrefLang="zh-CN" rel="alternate" />
+          <link href={SiteConfig.prodUrl} hrefLang="x-default" rel="alternate" />
 
           {/* Theme color for PWA */}
           <meta content="#FF5722" name="theme-color" />

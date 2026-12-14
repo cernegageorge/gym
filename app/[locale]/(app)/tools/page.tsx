@@ -5,6 +5,7 @@ import { Metadata } from "next";
 import { CalculatorIcon, ScaleIcon, HeartIcon, DumbbellIcon, RepeatIcon } from "lucide-react";
 import { getI18n } from "locales/server";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { env } from "@/env";
 import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";
 
@@ -124,7 +125,7 @@ export default async function ToolsPage() {
                         }`}
                       >
                         <Image
-                          alt="Cernega Emoji"
+                          alt={`${SiteConfig.title} Emoji`}
                           className="object-contain"
                           height={48}
                           src={`/images/emojis/${tool.emoji}`}
@@ -187,7 +188,7 @@ export default async function ToolsPage() {
                       }`}
                     >
                       <Image
-                        alt="Cernega Emoji"
+                        alt={`${SiteConfig.title} Emoji`}
                         className="object-contain"
                         height={48}
                         src={`/images/emojis/${tool.emoji}`}

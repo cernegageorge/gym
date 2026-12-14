@@ -4,7 +4,7 @@ import { SiteConfig } from "@/shared/config/site-config";
 import { getSitemapData } from "@/features/programs/actions/get-sitemap-data.action";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = "https://gym.cernega.ro";
+  const baseUrl = SiteConfig.prodUrl;
   const currentDate = new Date().toISOString();
 
   // Static routes with locale support

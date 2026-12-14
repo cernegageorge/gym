@@ -2,12 +2,13 @@ import { Metadata } from "next";
 import { Locale } from "locales/types";
 import { getI18n } from "locales/server";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { ProgramsPage } from "@/features/programs/ui/programs-page";
 import { Breadcrumbs } from "@/components/seo/breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Programmes",
-  description: "Découvrez nos programmes d'entraînement gamifiés pour tous les niveaux - Rejoins la communauté Cernega !",
+  description: `Découvrez nos programmes d'entraînement gamifiés pour tous les niveaux - Rejoins la communauté ${SiteConfig.title} !`,
 };
 
 export default async function ProgramsRootPage({ params }: { params: Promise<{ locale: string }> }) {

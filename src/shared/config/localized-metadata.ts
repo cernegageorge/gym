@@ -1,6 +1,8 @@
+import { SiteConfig } from "@/shared/config/site-config";
+
 export const LocalizedMetadata = {
   en: {
-    title: "Cernega",
+    title: SiteConfig.title,
     description: "Modern fitness coaching platform with comprehensive exercise database",
     keywords: [
       "fitness",
@@ -14,13 +16,13 @@ export const LocalizedMetadata = {
       "workout planner",
       "exercise database",
     ],
-    ogAlt: "Cernega - Modern fitness platform",
-    applicationName: "Cernega",
+    ogAlt: `${SiteConfig.title} - Modern fitness platform`,
+    applicationName: SiteConfig.title,
     category: "fitness",
     classification: "Fitness & Health",
   },
   fr: {
-    title: "Cernega",
+    title: SiteConfig.title,
     description: "Plateforme de coaching fitness moderne avec base de données d'exercices complète",
     keywords: [
       "fitness",
@@ -34,13 +36,13 @@ export const LocalizedMetadata = {
       "planificateur d'entraînement",
       "base de données d'exercices",
     ],
-    ogAlt: "Cernega - Plateforme de fitness moderne",
-    applicationName: "Cernega",
+    ogAlt: `${SiteConfig.title} - Plateforme de fitness moderne`,
+    applicationName: SiteConfig.title,
     category: "fitness",
     classification: "Fitness et Santé",
   },
   es: {
-    title: "Cernega",
+    title: SiteConfig.title,
     description: "Plataforma moderna de entrenamiento fitness con base de datos completa de ejercicios",
     keywords: [
       "fitness",
@@ -54,13 +56,13 @@ export const LocalizedMetadata = {
       "planificador de entrenamientos",
       "base de datos de ejercicios",
     ],
-    ogAlt: "Cernega - Plataforma de fitness moderna",
-    applicationName: "Cernega",
+    ogAlt: `${SiteConfig.title} - Plataforma de fitness moderna`,
+    applicationName: SiteConfig.title,
     category: "fitness",
     classification: "Fitness y Salud",
   },
   pt: {
-    title: "Cernega",
+    title: SiteConfig.title,
     description: "Plataforma moderna de coaching fitness com base de dados abrangente de exercícios",
     keywords: [
       "fitness",
@@ -74,13 +76,13 @@ export const LocalizedMetadata = {
       "planejador de treinos",
       "base de dados de exercícios",
     ],
-    ogAlt: "Cernega - Plataforma de fitness moderna",
-    applicationName: "Cernega",
+    ogAlt: `${SiteConfig.title} - Plataforma de fitness moderna`,
+    applicationName: SiteConfig.title,
     category: "fitness",
     classification: "Fitness e Saúde",
   },
   ru: {
-    title: "Cernega",
+    title: SiteConfig.title,
     description: "Современная платформа фитнес-коучинга с comprehensive базой данных упражнений",
     keywords: [
       "фитнес",
@@ -94,17 +96,17 @@ export const LocalizedMetadata = {
       "планировщик тренировок",
       "база данных упражнений",
     ],
-    ogAlt: "Cernega - Современная фитнес платформа",
-    applicationName: "Cernega",
+    ogAlt: `${SiteConfig.title} - Современная фитнес платформа`,
+    applicationName: SiteConfig.title,
     category: "фитнес",
     classification: "Фитнес и Здоровье",
   },
   "zh-CN": {
-    title: "Cernega",
+    title: SiteConfig.title,
     description: "现代健身教练平台，拥有全面的运动数据库",
     keywords: ["健身", "锻炼", "运动", "训练", "肌肉训练", "力量训练", "健美", "健身应用", "锻炼计划", "运动数据库"],
-    ogAlt: "Cernega - 现代健身平台",
-    applicationName: "Cernega",
+    ogAlt: `${SiteConfig.title} - 现代健身平台`,
+    applicationName: SiteConfig.title,
     category: "健身",
     classification: "健身与健康",
   },

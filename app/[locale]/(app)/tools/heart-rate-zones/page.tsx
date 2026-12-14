@@ -9,6 +9,7 @@ import { HEART_RATE_ZONES_SEO } from "app/[locale]/(app)/tools/heart-rate-zones/
 import { calculateHeartRateZones } from "app/[locale]/(app)/tools/heart-rate-zones/lib/utils";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { SiteConfig } from "@/shared/config/site-config";
 import { env } from "@/env";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
 import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";
@@ -112,7 +113,7 @@ export default async function HeartRateZonesPage({ params }: { params: Promise<{
             },
             author: {
               "@type": "Organization",
-              name: "Cernega",
+              name: SiteConfig.title,
             },
             datePublished: "2024-01-01",
             dateModified: new Date().toISOString().split("T")[0],
@@ -147,12 +148,12 @@ export default async function HeartRateZonesPage({ params }: { params: Promise<{
             dateModified: new Date().toISOString(),
             author: {
               "@type": "Organization",
-              name: "Cernega",
+              name: SiteConfig.title,
               url: getServerUrl(),
             },
             publisher: {
               "@type": "Organization",
-              name: "Cernega",
+              name: SiteConfig.title,
               logo: {
                 "@type": "ImageObject",
                 url: `${getServerUrl()}/logo.png`,

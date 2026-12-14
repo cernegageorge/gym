@@ -7,6 +7,7 @@ import { getI18n } from "locales/server";
 import { ProgramSessionClient } from "./ProgramSessionClient";
 
 import { generateStructuredData, StructuredDataScript } from "@/shared/lib/structured-data";
+import { SiteConfig } from "@/shared/config/site-config";
 import { getSessionTitle, getProgramTitle } from "@/features/programs/lib/translations-mapper";
 import { generateSessionMetadata } from "@/features/programs/lib/session-metadata";
 import { getSessionBySlug } from "@/features/programs/actions/get-session-by-slug.action";
@@ -38,8 +39,8 @@ export async function generateMetadata({ params }: SessionDetailPageProps): Prom
     openGraph: {
       title: sessionMetadata.title,
       description: sessionMetadata.description,
-      url: `https://gym.cernega.ro/${locale}/programs/${slug}/session/${sessionSlug}`,
-      siteName: "Cernega",
+      url: `${SiteConfig.prodUrl}/${locale}/programs/${slug}/session/${sessionSlug}`,
+      siteName: SiteConfig.title,
       images: [
         {
           url: imageUrl,
@@ -56,18 +57,18 @@ export async function generateMetadata({ params }: SessionDetailPageProps): Prom
       title: sessionMetadata.title,
       description: sessionMetadata.description,
       images: [imageUrl],
-      creator: "@Cernega",
+      creator: `@${SiteConfig.title}`,
     },
     alternates: {
-      canonical: `https://gym.cernega.ro/${locale}/programs/${slug}/session/${sessionSlug}`,
+      canonical: `${SiteConfig.prodUrl}/${locale}/programs/${slug}/session/${sessionSlug}`,
       languages: {
-        "fr-FR": `https://gym.cernega.ro/fr/programs/${slug}/session/${sessionSlug}`,
-        "en-US": `https://gym.cernega.ro/en/programs/${slug}/session/${sessionSlug}`,
-        "es-ES": `https://gym.cernega.ro/es/programs/${slug}/session/${sessionSlug}`,
-        "pt-PT": `https://gym.cernega.ro/pt/programs/${slug}/session/${sessionSlug}`,
-        "ru-RU": `https://gym.cernega.ro/ru/programs/${slug}/session/${sessionSlug}`,
-        "zh-CN": `https://gym.cernega.ro/zh-CN/programs/${slug}/session/${sessionSlug}`,
-        "x-default": `https://gym.cernega.ro/programs/${slug}/session/${sessionSlug}`,
+        "fr-FR": `${SiteConfig.prodUrl}/fr/programs/${slug}/session/${sessionSlug}`,
+        "en-US": `${SiteConfig.prodUrl}/en/programs/${slug}/session/${sessionSlug}`,
+        "es-ES": `${SiteConfig.prodUrl}/es/programs/${slug}/session/${sessionSlug}`,
+        "pt-PT": `${SiteConfig.prodUrl}/pt/programs/${slug}/session/${sessionSlug}`,
+        "ru-RU": `${SiteConfig.prodUrl}/ru/programs/${slug}/session/${sessionSlug}`,
+        "zh-CN": `${SiteConfig.prodUrl}/zh-CN/programs/${slug}/session/${sessionSlug}`,
+        "x-default": `${SiteConfig.prodUrl}/programs/${slug}/session/${sessionSlug}`,
       },
     },
     robots: {
@@ -130,7 +131,7 @@ export default async function SessionDetailPage({ params }: SessionDetailPagePro
     locale,
     title: `${sessionTitle} - ${programTitle}`,
     description: response.session.description || `${sessionTitle} workout session`,
-    url: `https://gym.cernega.ro/${locale}/programs/${slug}/session/${sessionSlug}`,
+    url: `${SiteConfig.prodUrl}/${locale}/programs/${slug}/session/${sessionSlug}`,
     image: response.session.exercises[0]?.exercise.fullVideoImageUrl || undefined,
     sessionData: {
       duration: Math.round(response.session.exercises.length * 3), // Estimate 3 min per exercise

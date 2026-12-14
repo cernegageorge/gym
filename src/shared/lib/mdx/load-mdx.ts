@@ -9,7 +9,7 @@ export async function getLocalizedMdx(
   pageSlug: string, // ex: "privacy-policy"
   locale: string, // ex: "fr" or "en"
 ) {
-  const filePath = path.join(process.cwd(), "content", pageSlug, `${locale}.mdx`);
+  const filePath = path.join(process.cwd(), "brand", "content", pageSlug, `${locale}.mdx`);
 
   const source = await readFile(filePath, "utf-8");
 

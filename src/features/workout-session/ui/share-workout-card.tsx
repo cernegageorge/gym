@@ -7,6 +7,7 @@ import { ExerciseAttributeValueEnum } from "@prisma/client";
 
 import { formatDate } from "@/shared/lib/date";
 import { getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
+import { SiteConfig } from "@/shared/config/site-config";
 
 interface ShareWorkoutCardProps {
   startedAt: string;
@@ -35,8 +36,8 @@ export const ShareWorkoutCard = forwardRef<HTMLDivElement, ShareWorkoutCardProps
     >
       <div className="flex items-center gap-3">
         {/* plain <img> on purpose: html-to-image needs it to capture the logo */}
-        <img alt="gym.cernega.ro" className="h-10 w-10 rounded-lg" height={40} src="/logo.png" width={40} />
-        <span className="text-xl font-bold tracking-tight">gym.cernega.ro</span>
+        <img alt={SiteConfig.domain} className="h-10 w-10 rounded-lg" height={40} src="/logo.png" width={40} />
+        <span className="text-xl font-bold tracking-tight">{SiteConfig.domain}</span>
       </div>
 
       <div className="flex flex-col items-center text-center">

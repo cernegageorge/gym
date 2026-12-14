@@ -11,6 +11,7 @@ import { ExerciseAttributeValueEnum } from "@prisma/client";
 import { useWorkoutBuilderStore } from "../model/workout-builder.store";
 import { getExercisesByMuscleAction } from "../actions/get-exercises-by-muscle.action";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { FavoriteButton } from "@/features/workout-builder/ui/favorite-button";
 import { useFavoritesModal } from "@/features/workout-builder/hooks/use-favorites-modal";
 
@@ -115,7 +116,7 @@ export const AddExerciseModal = ({ isOpen, onClose, selectedEquipment }: AddExer
           <div className="flex items-center gap-4">
             <div className="relative">
               <Image
-                alt="Cernega mascotte"
+                alt={`${SiteConfig.title} mascotte`}
                 className="rounded-full"
                 height={40}
                 src="/images/emojis/WorkoutCoolHappy.png"

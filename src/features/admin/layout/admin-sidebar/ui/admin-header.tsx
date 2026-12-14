@@ -10,6 +10,7 @@ import type { SessionUser } from "@/entities/user/types/session-user";
 
 import { PLACEHOLDERS } from "@/shared/constants/placeholders";
 import { paths } from "@/shared/constants/paths";
+import { SiteConfig } from "@/shared/config/site-config";
 import { useLogout } from "@/features/auth/model/useLogout";
 import { displayFirstNameAndFirstLetterLastName } from "@/entities/user/lib/display-name";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
@@ -33,7 +34,7 @@ export function AdminHeader({ user }: AdminHeaderProps) {
           </Button>
 
           <Link className="flex items-center space-x-3" href="/admin">
-            <Image alt="Cernega Logo" className="h-8 w-8" height={32} src={Logo} width={32} />
+            <Image alt={`${SiteConfig.title} Logo`} className="h-8 w-8" height={32} src={Logo} width={32} />
             <span className="hidden text-xl font-semibold text-gray-900 sm:block dark:text-white">Administration</span>
           </Link>
         </div>

@@ -1,4 +1,5 @@
 import { getLocalizedMdx } from "@/shared/lib/mdx/load-mdx";
+import { SiteConfig } from "@/shared/config/site-config";
 import { Layout, LayoutContent } from "@/features/page/layout";
 import { Typography } from "@/components/ui/typography";
 
@@ -19,8 +20,8 @@ export default async function SalesTermsPage({ params }: PageProps) {
           </Typography>
           <p className="text-muted-foreground text-base md:text-lg">
             {locale === "fr"
-              ? "Les conditions qui régissent l’achat d’un abonnement Cernega."
-              : "The terms governing the purchase of a Cernega subscription."}
+              ? `Les conditions qui régissent l’achat d’un abonnement ${SiteConfig.title}.`
+              : `The terms governing the purchase of a ${SiteConfig.title} subscription.`}
           </p>
         </header>
 

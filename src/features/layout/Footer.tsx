@@ -4,13 +4,14 @@ import { TFunction } from "locales/client";
 
 import { cn } from "@/shared/lib/utils";
 import { paths } from "@/shared/constants/paths";
+import { SiteConfig } from "@/shared/config/site-config";
 import { WorkoutSessionTimer } from "@/features/workout-session/ui/workout-session-timer";
 import { Link } from "@/components/ui/link";
 import { DiscordSvg } from "@/components/svg/DiscordSvg";
 
 const SOCIAL_LINKS = [
   {
-    href: "mailto:george@cernega.ro",
+    href: `mailto:${SiteConfig.email.contact}`,
     icon: Mail,
     label: "Email",
   },

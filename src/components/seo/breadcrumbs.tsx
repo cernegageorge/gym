@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ChevronRight, Home } from "lucide-react";
 
 import { StructuredDataScript } from "@/shared/lib/structured-data";
+import { SiteConfig } from "@/shared/config/site-config";
 
 interface BreadcrumbItem {
   label: string;
@@ -23,7 +24,7 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
       "@type": "ListItem",
       position: index + 1,
       name: item.label,
-      item: item.href ? `https://gym.cernega.ro${item.href}` : undefined,
+      item: item.href ? `${SiteConfig.prodUrl}${item.href}` : undefined,
     })),
   };
 

@@ -2,10 +2,11 @@ import Link from "next/link";
 import { getI18n } from "locales/server";
 
 import { paths } from "@/shared/constants/paths";
+import { SiteConfig } from "@/shared/config/site-config";
 import { SignUpForm } from "@/features/auth/signup/ui/signup-form";
 
 export const metadata = {
-  title: "Sign Up - Cernega",
+  title: `Sign Up - ${SiteConfig.title}`,
   description: "Créez votre compte pour commencer",
 };
 

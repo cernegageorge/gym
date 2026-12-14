@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Users, Target } from "lucide-react";
 
 import { prisma } from "@/shared/lib/prisma";
+import { SiteConfig } from "@/shared/config/site-config";
 import { Skeleton } from "@/components/ui/skeleton";
 
 async function getDashboardStats() {
@@ -213,7 +214,7 @@ export default function AdminDashboard() {
         </div>
         <div>
           <h1 className="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Dashboard Admin</h1>
-          <p className="text-gray-600 dark:text-gray-300">Cernega Admin</p>
+          <p className="text-gray-600 dark:text-gray-300">{SiteConfig.title} Admin</p>
         </div>
       </div>
 

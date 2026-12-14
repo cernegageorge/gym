@@ -6,6 +6,7 @@ import { Trophy, Target, Calendar, Zap, X } from "lucide-react";
 import { useI18n } from "locales/client";
 import confetti from "canvas-confetti";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { Button } from "@/components/ui/button";
 
 interface WelcomeModalProps {
@@ -81,7 +82,7 @@ export function WelcomeModal({
             <div className="relative inline-block mb-4">
               <div className="w-24 h-24 mx-auto relative animate-bounce">
                 <Image
-                  alt="Cernega Mascot"
+                  alt={`${SiteConfig.title} Mascot`}
                   className="object-contain"
                   height={96}
                   src="/images/emojis/WorkoutCoolSwag.png"

@@ -1,4 +1,5 @@
 import { getLocalizedMdx } from "@/shared/lib/mdx/load-mdx";
+import { SiteConfig } from "@/shared/config/site-config";
 import { Typography } from "@/components/ui/typography";
 
 type PageProps = {
@@ -19,7 +20,7 @@ export default async function PrivacyPolicyPage({ params }: PageProps) {
           <p className="text-muted-foreground text-base md:text-lg">
             {locale === "fr"
               ? "Voici comment nous traitons vos données personnelles."
-              : "How we handle your personal data at Cernega."}
+              : `How we handle your personal data at ${SiteConfig.title}.`}
           </p>
         </header>
 

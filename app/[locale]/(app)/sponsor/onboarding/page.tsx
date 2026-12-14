@@ -2,11 +2,12 @@ import { Metadata } from "next";
 import { Sparkles } from "lucide-react";
 import { getI18n } from "locales/server";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { SponsorOnboardingForm } from "@/features/sponsor/onboarding/SponsorOnboardingForm";
 
 export const metadata: Metadata = {
-  title: "Sponsor Onboarding | Cernega",
-  description: "Complete your sponsorship setup on Cernega",
+  title: `Sponsor Onboarding | ${SiteConfig.title}`,
+  description: `Complete your sponsorship setup on ${SiteConfig.title}`,
   robots: { index: false, follow: false },
 };
 

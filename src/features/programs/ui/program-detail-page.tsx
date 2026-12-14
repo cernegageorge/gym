@@ -27,6 +27,7 @@ import { ProgramDetail } from "../actions/get-program-by-slug.action";
 import { useIsPremium } from "@/shared/lib/premium/use-premium";
 import { getSlugForLocale } from "@/shared/lib/locale-slug";
 import { ATTRIBUTE_VALUE_TRANSLATION_KEYS, getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
+import { SiteConfig } from "@/shared/config/site-config";
 import { WelcomeModal } from "@/features/programs/ui/welcome-modal";
 import { ShareButton } from "@/features/programs/ui/share-button";
 import { ProgramProgress } from "@/features/programs/ui/program-progress";
@@ -193,7 +194,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
           {/* Mascot Emoji */}
           <div className="absolute top-4 right-4 w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full border-2 border-white/30 flex items-center justify-center">
             <Image
-              alt="Mascotte Cernega"
+              alt={`Mascotte ${SiteConfig.title}`}
               className="w-12 h-12 object-contain"
               height={48}
               src="/images/emojis/WorkoutCoolSwag.png"

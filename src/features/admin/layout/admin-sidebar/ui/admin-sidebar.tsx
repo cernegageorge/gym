@@ -7,6 +7,7 @@ import { Users, LayoutDashboard, BarChart3, Settings } from "lucide-react";
 import version from "../../../../../../package.json";
 
 import { cn } from "@/shared/lib/utils";
+import { SiteConfig } from "@/shared/config/site-config";
 
 
 const navigation = [
@@ -82,7 +83,7 @@ export const AdminSidebar = () => {
         {/* Footer */}
         <div className="border-t border-gray-200 p-4 dark:border-gray-700">
           <div className="text-xs text-gray-500 dark:text-gray-400">
-            <p>Cernega Admin</p>
+            <p>{SiteConfig.title} Admin</p>
             <p className="mt-1">Version {version.version}</p>
           </div>
         </div>

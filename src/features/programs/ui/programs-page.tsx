@@ -6,6 +6,7 @@ import { getI18n } from "locales/server";
 import { getPublicPrograms } from "../actions/get-public-programs.action";
 import { ProgramCard } from "./program-card";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { env } from "@/env";
 import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";
 
@@ -24,7 +25,7 @@ export async function ProgramsPage({ locale }: ProgramsPageProps) {
         <div className="flex flex-col items-center justify-center flex-1 p-6">
           <div className="mb-6">
             <Image
-              alt="Mascotte Cernega triste"
+              alt={`Mascotte ${SiteConfig.title} triste`}
               className="object-contain w-20 h-20"
               height={80}
               priority
@@ -78,7 +79,7 @@ export async function ProgramsPage({ locale }: ProgramsPageProps) {
             <div className="relative ml-4">
               <div className="w-16 h-16 sm:w-20 sm:h-20 relative">
                 <Image
-                  alt="Mascotte Cernega"
+                  alt={`Mascotte ${SiteConfig.title}`}
                   className="object-contain w-full h-full"
                   height={80}
                   priority
@@ -122,7 +123,7 @@ export async function ProgramsPage({ locale }: ProgramsPageProps) {
               <div className="bg-gradient-to-br from-slate-100 to-slate-200 dark:from-slate-800 dark:to-slate-900 border-2 border-dashed border-slate-300 dark:border-slate-600 rounded-2xl p-3 sm:p-8 text-center relative">
                 <div className="absolute -top-2 -right-2 sm:top-4 sm:right-4">
                   <Image
-                    alt="Mascotte Cernega excitée"
+                    alt={`Mascotte ${SiteConfig.title} excitée`}
                     className="object-contain w-10 h-10 sm:w-12 sm:h-12 opacity-60"
                     height={48}
                     src="/images/emojis/WorkoutCoolWooow.png"
