@@ -5,7 +5,7 @@ import { ContactFeedbackSchema } from "./contact-feedback.schema";
 import { sendEmail } from "@/shared/lib/mail/sendEmail";
 import { SiteConfig } from "@/shared/config/site-config";
 import { actionClient } from "@/shared/api/safe-actions";
-import { prisma } from "@/server/db";
+import { createFeedback } from "@/server/feedback/feedback.repository";
 import { serverAuth } from "@/entities/user/model/get-server-session-user";
 
 
@@ -13,13 +13,11 @@ export const contactFeedbackAction = actionClient.schema(ContactFeedbackSchema).
   const user = await serverAuth();
   const email = user?.email ?? parsedInput.email;
 
-  const feedback = await prisma.feedbacks.create({
-    data: {
-      message: parsedInput.message,
-      review: Number(parsedInput.review) || 0,
-      userId: user?.id,
-      email,
-    },
+  const feedback = await createFeedback({
+    message: parsedInput.message,
+    review: Number(parsedInput.review) || 0,
+    userId: user?.id,
+    email,
   });
 
   await sendEmail({

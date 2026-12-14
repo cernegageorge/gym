@@ -3,60 +3,8 @@ import Image from "next/image";
 import { Users, Target } from "lucide-react";
 
 import { SiteConfig } from "@/shared/config/site-config";
-import { prisma } from "@/server/db";
+import { getDashboardStats } from "@/server/admin/admin-dashboard.repository";
 import { Skeleton } from "@/components/ui/skeleton";
-
-async function getDashboardStats() {
-  const [totalUsers, totalWorkoutSessions, totalExercises, activeSubscriptions, recentUsers, recentWorkouts, totalPrograms] =
-    await Promise.all([
-      // Total users
-      prisma.user.count(),
-
-      // Total workout sessions
-      prisma.workoutSession.count(),
-
-      // Total exercises
-      prisma.exercise.count(),
-
-      // Active subscriptions
-      prisma.subscription.count({
-        where: {
-          status: "ACTIVE",
-        },
-      }),
-
-      // Users created in last 7 days
-      prisma.user.count({
-        where: {
-          createdAt: {
-            gte: new Date(Date.now() - 7 * 24 * 60 * 60 * 1000),
-          },
-        },
-      }),
-
-      // Workout sessions in last 7 days
-      prisma.workoutSession.count({
-        where: {
-          startedAt: {
-            gte: new Date(Date.now() - 7 * 24 * 60 * 60 * 1000),
-          },
-        },
-      }),
-
-      // Total programs
-      prisma.program.count(),
-    ]);
-
-  return {
-    totalUsers,
-    totalWorkoutSessions,
-    totalExercises,
-    activeSubscriptions,
-    recentUsers,
-    recentWorkouts,
-    totalPrograms,
-  };
-}
 
 async function DashboardStats() {
   const stats = await getDashboardStats();

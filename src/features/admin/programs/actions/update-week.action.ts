@@ -1,58 +1,17 @@
 "use server";
 
-import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
-import { UserRole } from "@prisma/client";
 
-import { prisma } from "@/server/db";
-import { auth } from "@/features/auth/lib/better-auth";
+import { requireAdmin } from "../lib/require-admin";
 
-interface UpdateWeekData {
-  title: string;
-  titleEn: string;
-  titleEs: string;
-  titlePt: string;
-  titleRu: string;
-  titleZhCn: string;
-  description?: string;
-  descriptionEn?: string;
-  descriptionEs?: string;
-  descriptionPt?: string;
-  descriptionRu?: string;
-  descriptionZhCn?: string;
-}
+import { updateWeek as saveWeek, type WeekInput } from "@/server/programs/program-admin.service";
 
-export async function updateWeek(weekId: string, data: UpdateWeekData) {
-  const session = await auth.api.getSession({
-    headers: await headers(),
-  });
-
-  if (!session || session.user?.role !== UserRole.admin) {
-    throw new Error("Unauthorized");
-  }
+export async function updateWeek(weekId: string, data: WeekInput) {
+  await requireAdmin();
 
   try {
-    const updatedWeek = await prisma.programWeek.update({
-      where: {
-        id: weekId,
-      },
-      data: {
-        title: data.title,
-        titleEn: data.titleEn,
-        titleEs: data.titleEs,
-        titlePt: data.titlePt,
-        titleRu: data.titleRu,
-        titleZhCn: data.titleZhCn,
-        description: data.description || "",
-        descriptionEn: data.descriptionEn || "",
-        descriptionEs: data.descriptionEs || "",
-        descriptionPt: data.descriptionPt || "",
-        descriptionRu: data.descriptionRu || "",
-        descriptionZhCn: data.descriptionZhCn || "",
-      },
-    });
+    const updatedWeek = await saveWeek(weekId, data);
 
-    // Revalider les caches
     revalidatePath("/admin/programs");
 
     return updatedWeek;

@@ -189,6 +189,34 @@ const config = [
       quotes: ["error", "double", { avoidEscape: false, allowTemplateLiterals: false }],
     },
   },
+  // The database is reached only through src/server/*/ repositories. Pages, actions and API routes call
+  // a service from src/server instead. Exceptions: the auth adapter, and the optional premium module
+  // with its billing routes, which stay self-contained while premium is switched off.
+  {
+    files: ["app/**/*.{ts,tsx}", "src/**/*.{ts,tsx}"],
+    ignores: [
+      "src/server/**",
+      "src/modules/premium/**",
+      "src/features/auth/lib/better-auth.ts",
+      "app/api/billing/**",
+      "app/api/premium/**",
+      "app/api/revenuecat/**",
+      "app/api/webhooks/revenuecat/**",
+    ],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        {
+          paths: [
+            {
+              name: "@/server/db",
+              message: "Prisma is only used in src/server/*/ repositories: call a service from src/server instead.",
+            },
+          ],
+        },
+      ],
+    },
+  },
 ];
 
 export default config;

@@ -17,6 +17,9 @@ Code style, import order and naming rules are in `AGENTS.md`.
 - `src/` — Feature-Sliced Design: `shared/`, `entities/`, `features/`, `widgets/`, plus `components/ui/`
   - `src/features/tools/<tool>/` — calculators (BMI, calories, heart-rate zones)
   - `src/modules/` — optional code behind a feature switch: `ads/`, `premium/`, `sponsor/`, `mobile-app/` (see its README)
+  - `src/server/<domain>/` — business logic and the only Prisma access (`*.repository.ts`), shared by server actions
+    and `app/api/**`. Services take the user id from the caller and throw `ServerError`; see `src/server/README.md`.
+    ESLint rejects `@/server/db` outside `src/server` (except the auth adapter and the premium module)
 - `prisma/schema.prisma` — database schema (PostgreSQL via Prisma). `prisma/migrations_backup/` is history, not applied.
 - `locales/` — UI text per language (`en`, `es`, `fr`, `pt`, `ru`, `zh-CN`); the i18n middleware in `proxy.ts` currently serves `en` only
 

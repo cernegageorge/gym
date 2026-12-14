@@ -1,71 +1,20 @@
 "use server";
 
-import { headers } from "next/headers";
 import { revalidatePath } from "next/cache";
-import { UserRole } from "@prisma/client";
 
-import { prisma } from "@/server/db";
-import { auth } from "@/features/auth/lib/better-auth";
+import { requireAdmin } from "../lib/require-admin";
 
-interface AddWeekData {
+import { addWeek, type WeekInput } from "@/server/programs/program-admin.service";
+
+interface AddWeekData extends WeekInput {
   programId: string;
   weekNumber: number;
-  title: string;
-  titleEn: string;
-  titleEs: string;
-  titlePt: string;
-  titleRu: string;
-  titleZhCn: string;
-  description?: string;
-  descriptionEn?: string;
-  descriptionEs?: string;
-  descriptionPt?: string;
-  descriptionRu?: string;
-  descriptionZhCn?: string;
 }
 
 export async function addWeekToProgram(data: AddWeekData) {
-  const session = await auth.api.getSession({
-    headers: await headers(),
-  });
+  await requireAdmin();
 
-  // TODO: middleware or layout
-  if (!session || session.user?.role !== UserRole.admin) {
-    throw new Error("Unauthorized");
-  }
-
-  // Check if week number already exists
-  const existingWeek = await prisma.programWeek.findUnique({
-    where: {
-      programId_weekNumber: {
-        programId: data.programId,
-        weekNumber: data.weekNumber,
-      },
-    },
-  });
-
-  if (existingWeek) {
-    throw new Error(`La semaine ${data.weekNumber} existe déjà`);
-  }
-
-  const week = await prisma.programWeek.create({
-    data: {
-      programId: data.programId,
-      weekNumber: data.weekNumber,
-      title: data.title,
-      titleEn: data.titleEn,
-      titleEs: data.titleEs,
-      titlePt: data.titlePt,
-      titleRu: data.titleRu,
-      titleZhCn: data.titleZhCn,
-      description: data.description || "",
-      descriptionEn: data.descriptionEn || "",
-      descriptionEs: data.descriptionEs || "",
-      descriptionPt: data.descriptionPt || "",
-      descriptionRu: data.descriptionRu || "",
-      descriptionZhCn: data.descriptionZhCn || "",
-    },
-  });
+  const week = await addWeek(data);
 
   revalidatePath("/admin/programs");
 
