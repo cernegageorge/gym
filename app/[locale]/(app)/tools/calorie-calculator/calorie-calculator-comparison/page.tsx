@@ -3,9 +3,8 @@ import { Metadata } from "next";
 import { ChevronLeftIcon } from "lucide-react";
 import { getI18n } from "locales/server";
 
-import { CalorieCalculatorComparison } from "./CalorieCalculatorComparison";
-
 import { getServerUrl } from "@/shared/lib/server-url";
+import { CalorieCalculatorComparison } from "@/features/tools/calorie-calculator/ui/CalorieCalculatorComparison";
 import { env } from "@/env";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
 import { HorizontalTopBanner } from "@/components/ads";

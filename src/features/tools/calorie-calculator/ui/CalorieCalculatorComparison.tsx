@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { useI18n } from "locales/client";
-import { BodyFatInput } from "app/[locale]/(app)/tools/calorie-calculator/shared/components/BodyFatInput";
+
+import { BodyFatInput } from "@/features/tools/calorie-calculator/ui/components/BodyFatInput";
 import {
   ActivityLevelSelector,
   AgeInput,
@@ -11,13 +12,12 @@ import {
   HeightInput,
   UnitSelector,
   WeightInput,
-} from "app/[locale]/(app)/tools/calorie-calculator/shared/components";
+} from "@/features/tools/calorie-calculator/ui/components";
 import {
   calculateCalories,
   CalorieCalculatorInputs,
   CalorieResults,
-} from "app/[locale]/(app)/tools/calorie-calculator/shared/calorie-formulas.utils";
-
+} from "@/features/tools/calorie-calculator/lib/calorie-formulas.utils";
 import { env } from "@/env";
 import { HorizontalBottomBanner } from "@/components/ads";
 

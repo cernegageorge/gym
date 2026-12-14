@@ -2,7 +2,8 @@
 
 import { UserIcon, UsersIcon } from "lucide-react";
 import { useI18n } from "locales/client";
-import { Gender } from "app/[locale]/(app)/tools/calorie-calculator/calorie-calculator.utils";
+
+import { Gender } from "@/features/tools/calorie-calculator/lib/calorie-calculator.utils";
 
 interface GenderSelectorProps {
   value: Gender;

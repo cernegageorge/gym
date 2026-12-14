@@ -2,8 +2,7 @@
 
 import { useI18n } from "locales/client";
 
-import { FormulaCard, createFraction, createSuperscript } from "./MathEquation";
-
+import { FormulaCard, createFraction, createSuperscript } from "@/features/tools/bmi-calculator/ui/components/MathEquation";
 import { env } from "@/env";
 import { InArticle } from "@/components/ads";
 

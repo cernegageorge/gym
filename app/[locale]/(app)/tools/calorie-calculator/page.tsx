@@ -1,9 +1,8 @@
 import { Metadata } from "next";
 import { getI18n } from "locales/server";
 
-import { CalorieCalculatorHub } from "./CalorieCalculatorHub";
-
 import { getServerUrl } from "@/shared/lib/server-url";
+import { CalorieCalculatorHub } from "@/features/tools/calorie-calculator/ui/CalorieCalculatorHub";
 import { RelatedTools } from "@/components/tools/RelatedTools";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
 

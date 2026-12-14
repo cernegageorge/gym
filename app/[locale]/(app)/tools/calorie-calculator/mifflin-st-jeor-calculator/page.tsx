@@ -2,15 +2,15 @@ import Link from "next/link";
 import { Metadata } from "next";
 import { ChevronLeftIcon } from "lucide-react";
 import { getI18n } from "locales/server";
-import { CalorieCalculatorClient } from "app/[locale]/(app)/tools/calorie-calculator/shared/CalorieCalculatorClient";
-import { calculatorConfigs } from "app/[locale]/(app)/tools/calorie-calculator/shared/calculator-configs";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { CalorieCalculatorClient } from "@/features/tools/calorie-calculator/ui/CalorieCalculatorClient";
+import { calculatorConfigs } from "@/features/tools/calorie-calculator/model/calculator-configs";
 import { env } from "@/env";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
 import { HorizontalTopBanner } from "@/components/ads";
 
-import "../styles.css";
+import "@/features/tools/calorie-calculator/ui/styles.css";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;

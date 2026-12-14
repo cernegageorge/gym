@@ -2,6 +2,12 @@
 
 import { useState, useEffect } from "react";
 import { useI18n } from "locales/client";
+
+
+import { BmiWeightInput } from "@/features/tools/bmi-calculator/ui/components/BmiWeightInput";
+import { BmiUnitSelector } from "@/features/tools/bmi-calculator/ui/components/BmiUnitSelector";
+import { BmiResultsDisplay } from "@/features/tools/bmi-calculator/ui/components/BmiResultsDisplay";
+import { BmiHeightInput } from "@/features/tools/bmi-calculator/ui/components/BmiHeightInput";
 import {
   BmiData,
   BmiResult,
@@ -9,12 +15,7 @@ import {
   calculateBmi,
   convertHeight,
   convertWeight,
-} from "app/[locale]/(app)/tools/bmi-calculator/bmi-calculator.utils";
-
-import { BmiWeightInput } from "./components/BmiWeightInput";
-import { BmiUnitSelector } from "./components/BmiUnitSelector";
-import { BmiResultsDisplay } from "./components/BmiResultsDisplay";
-import { BmiHeightInput } from "./components/BmiHeightInput";
+} from "@/features/tools/bmi-calculator/lib/bmi-calculator.utils";
 
 export function BmiCalculatorClient() {
   const t = useI18n();

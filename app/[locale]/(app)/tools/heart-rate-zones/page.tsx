@@ -1,15 +1,15 @@
 import { Metadata } from "next";
 import { Locale } from "locales/types";
 import { getI18n } from "locales/server";
-import { HeartRateZonesCalculatorClient } from "app/[locale]/(app)/tools/heart-rate-zones/ui/HeartRateZonesCalculatorClient";
-import { SEOOptimizedContentServer } from "app/[locale]/(app)/tools/heart-rate-zones/ui/components/SEOOptimizedContentServer";
-import { EducationalContentServer } from "app/[locale]/(app)/tools/heart-rate-zones/ui/components/EducationalContentServer";
-import { HEART_RATE_ZONES_CONTENT } from "app/[locale]/(app)/tools/heart-rate-zones/seo/page-content";
-import { HEART_RATE_ZONES_SEO } from "app/[locale]/(app)/tools/heart-rate-zones/seo/config";
-import { calculateHeartRateZones } from "app/[locale]/(app)/tools/heart-rate-zones/lib/utils";
 
 import { getServerUrl } from "@/shared/lib/server-url";
 import { SiteConfig } from "@/shared/config/site-config";
+import { HeartRateZonesCalculatorClient } from "@/features/tools/heart-rate-zones/ui/HeartRateZonesCalculatorClient";
+import { SEOOptimizedContentServer } from "@/features/tools/heart-rate-zones/ui/components/SEOOptimizedContentServer";
+import { EducationalContentServer } from "@/features/tools/heart-rate-zones/ui/components/EducationalContentServer";
+import { HEART_RATE_ZONES_CONTENT } from "@/features/tools/heart-rate-zones/seo/page-content";
+import { HEART_RATE_ZONES_SEO } from "@/features/tools/heart-rate-zones/seo/config";
+import { calculateHeartRateZones } from "@/features/tools/heart-rate-zones/lib/utils";
 import { env } from "@/env";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";
 import { HorizontalBottomBanner, HorizontalTopBanner } from "@/components/ads";

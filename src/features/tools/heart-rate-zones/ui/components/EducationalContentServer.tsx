@@ -1,6 +1,7 @@
 
 import { getI18n } from "locales/server";
-import { ScrollToTopButton } from "app/[locale]/(app)/tools/heart-rate-zones/ui/components/ScrollToTopButton";
+
+import { ScrollToTopButton } from "@/features/tools/heart-rate-zones/ui/components/ScrollToTopButton";
 
 export async function EducationalContentServer() {
   const t = await getI18n();

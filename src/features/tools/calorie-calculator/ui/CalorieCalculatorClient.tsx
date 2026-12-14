@@ -5,7 +5,9 @@ import { Calculator } from "lucide-react";
 import { useI18n } from "locales/client";
 
 
-import { BodyFatInput } from "./components/BodyFatInput";
+import type { CalculatorConfig } from "@/features/tools/calorie-calculator/types";
+
+import { BodyFatInput } from "@/features/tools/calorie-calculator/ui/components/BodyFatInput";
 import {
   GenderSelector,
   WeightInput,
@@ -15,11 +17,8 @@ import {
   ActivityLevelSelector,
   GoalSelector,
   ResultsDisplay,
-} from "./components";
-import { calculateCalories, type CalorieCalculatorInputs, type CalorieResults } from "./calorie-formulas.utils";
-
-import type { CalculatorConfig } from "./types";
-
+} from "@/features/tools/calorie-calculator/ui/components";
+import { calculateCalories, type CalorieCalculatorInputs, type CalorieResults } from "@/features/tools/calorie-calculator/lib/calorie-formulas.utils";
 import { env } from "@/env";
 import { HorizontalBottomBanner } from "@/components/ads";
 

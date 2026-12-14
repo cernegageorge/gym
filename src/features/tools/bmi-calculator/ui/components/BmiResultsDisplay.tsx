@@ -2,7 +2,8 @@
 
 import { CheckCircleIcon, AlertTriangleIcon, XCircleIcon, InfoIcon, TrendingUpIcon, TrendingDownIcon } from "lucide-react";
 import { useI18n } from "locales/client";
-import { BmiResult, BmiCategory, HealthRisk } from "app/[locale]/(app)/tools/bmi-calculator/bmi-calculator.utils";
+
+import { BmiResult, BmiCategory, HealthRisk } from "@/features/tools/bmi-calculator/lib/bmi-calculator.utils";
 
 interface BmiResultsDisplayProps {
   result: BmiResult;

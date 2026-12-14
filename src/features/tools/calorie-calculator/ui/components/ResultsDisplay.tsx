@@ -4,10 +4,11 @@ import { useState } from "react";
 import Image from "next/image";
 import { BeefIcon, WheatIcon, DropletIcon, FlameIcon, ActivityIcon } from "lucide-react";
 import { useI18n } from "locales/client";
-import { CalorieResults } from "app/[locale]/(app)/tools/calorie-calculator/calorie-calculator.utils";
 
-import { InfoModal } from "./InfoModal";
-import { InfoButton } from "./InfoButton";
+
+import { InfoModal } from "@/features/tools/calorie-calculator/ui/components/InfoModal";
+import { InfoButton } from "@/features/tools/calorie-calculator/ui/components/InfoButton";
+import { CalorieResults } from "@/features/tools/calorie-calculator/lib/calorie-calculator.utils";
 
 interface ResultsDisplayProps {
   results: CalorieResults;

@@ -2,7 +2,8 @@
 
 
 import { useI18n } from "locales/client";
-import { UnitSystem } from "app/[locale]/(app)/tools/bmi-calculator/bmi-calculator.utils";
+
+import { UnitSystem } from "@/features/tools/bmi-calculator/lib/bmi-calculator.utils";
 
 interface BmiHeightInputProps {
   value: number;

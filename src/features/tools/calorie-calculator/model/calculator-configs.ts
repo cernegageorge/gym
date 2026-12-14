@@ -1,4 +1,4 @@
-import type { CalculatorConfig } from "./types";
+import type { CalculatorConfig } from "@/features/tools/calorie-calculator/types";
 
 // Calculator configurations
 export const calculatorConfigs: Record<string, CalculatorConfig> = {

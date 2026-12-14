@@ -1,9 +1,9 @@
 import { Metadata } from "next";
 import { getI18n } from "locales/server";
-import { BmiEducationalContent } from "app/[locale]/(app)/tools/bmi-calculator/shared/components/BmiEducationalContent";
-import { BmiCalculatorClient } from "app/[locale]/(app)/tools/bmi-calculator/shared/BmiCalculatorClient";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { BmiEducationalContent } from "@/features/tools/bmi-calculator/ui/components/BmiEducationalContent";
+import { BmiCalculatorClient } from "@/features/tools/bmi-calculator/ui/BmiCalculatorClient";
 import { env } from "@/env";
 import { RelatedTools } from "@/components/tools/RelatedTools";
 import { generateSEOMetadata, SEOScripts } from "@/components/seo/SEOHead";

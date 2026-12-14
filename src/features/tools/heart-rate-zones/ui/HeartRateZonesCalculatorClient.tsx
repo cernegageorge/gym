@@ -6,7 +6,7 @@ import { useState, useEffect } from "react";
 import { useI18n } from "locales/client";
 import { zodResolver } from "@hookform/resolvers/zod";
 
-import "./styles.css";
+import "@/features/tools/heart-rate-zones/ui/styles.css";
 import { env } from "@/env";
 import { InArticle } from "@/components/ads";
 
