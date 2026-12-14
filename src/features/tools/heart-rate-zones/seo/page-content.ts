@@ -6,6 +6,9 @@ interface PageContent {
 
 // Page content separate from SEO metadata
 export const HEART_RATE_ZONES_CONTENT: Record<Locale, PageContent> = {
+  ro: {
+    heroSubtitle: "Află-ți zonele de antrenament personalizate ca să ai performanțe mai bune, să arzi mai multe grăsimi și să-ți îmbunătățești condiția cardiovasculară",
+  },
   en: {
     heroSubtitle: "Discover your personalized training zones to optimize performance, burn more fat, and improve cardiovascular fitness",
   },

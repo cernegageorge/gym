@@ -55,7 +55,7 @@ export interface StructuredDataProps {
 
 export function generateStructuredData({
   type,
-  locale = "en",
+  locale = "ro",
   title,
   description,
   url,
@@ -77,7 +77,9 @@ export function generateStructuredData({
     name: title || localizedData.title,
     description: description || localizedData.description,
     inLanguage:
-      locale === "en"
+      locale === "ro"
+        ? "ro-RO"
+        : locale === "en"
         ? "en-US"
         : locale === "es"
           ? "es-ES"
@@ -124,7 +126,15 @@ export function generateStructuredData({
           availability: "https://schema.org/InStock",
         },
         featureList:
-          locale === "en"
+          locale === "ro"
+            ? [
+                "Generator de antrenamente personalizate",
+                "Bază completă de exerciții",
+                "Urmărirea progresului",
+                "Antrenament pe grupe musculare",
+                "Filtrare după echipament",
+              ]
+            : locale === "en"
             ? [
                 "Personalized workout builder",
                 "Comprehensive exercise database",
@@ -205,7 +215,9 @@ export function generateStructuredData({
         downloadUrl: baseUrl,
         softwareVersion: "1.2.1",
         releaseNotes:
-          locale === "en"
+          locale === "ro"
+            ? "Ultima actualizare aduce o bază de exerciții îmbunătățită și o experiență mai bună"
+            : locale === "en"
             ? "Latest update includes improved exercise database and better user experience"
             : locale === "es"
               ? "La última actualización incluye una base de datos de ejercicios mejorada y una mejor experiencia de usuario"
@@ -274,7 +286,9 @@ export function generateStructuredData({
         },
         educationalLevel: difficultyLevel,
         teaches:
-          locale === "en"
+          locale === "ro"
+            ? "Tehnici de fitness și antrenament"
+            : locale === "en"
             ? "Fitness and workout techniques"
             : locale === "es"
               ? "Técnicas de fitness y entrenamiento"
@@ -319,7 +333,9 @@ export function generateStructuredData({
         },
         keywords: [courseData.category, difficultyLevel, "fitness", "workout", "training", ...courseData.equipment].join(", "),
         inLanguage:
-          locale === "en"
+          locale === "ro"
+            ? "ro-RO"
+            : locale === "en"
             ? "en-US"
             : locale === "es"
               ? "es-ES"
@@ -335,7 +351,9 @@ export function generateStructuredData({
           {
             "@type": "Syllabus",
             name:
-              locale === "en"
+              locale === "ro"
+                ? `${courseData.totalSessions} sesiuni de antrenament`
+                : locale === "en"
                 ? `${courseData.totalSessions} workout sessions`
                 : locale === "es"
                   ? `${courseData.totalSessions} sesiones de entrenamiento`
@@ -347,7 +365,9 @@ export function generateStructuredData({
                         ? `${courseData.totalSessions} 训练课程`
                         : `${courseData.totalSessions} séances d'entraînement`,
             description:
-              locale === "en"
+              locale === "ro"
+                ? `Program complet de ${courseData.durationWeeks} săptămâni, cu ${courseData.sessionsPerWeek} sesiuni pe săptămână`
+                : locale === "en"
                 ? `Complete ${courseData.durationWeeks}-week program with ${courseData.sessionsPerWeek} sessions per week`
                 : locale === "es"
                   ? `Programa completo de ${courseData.durationWeeks} semanas con ${courseData.sessionsPerWeek} sesiones por semana`
@@ -393,7 +413,9 @@ export function generateStructuredData({
         },
         genre: "Fitness",
         keywords: [
-          locale === "en"
+          locale === "ro"
+            ? "sesiune de antrenament"
+            : locale === "en"
             ? "workout session"
             : locale === "es"
               ? "sesión de entrenamiento"
@@ -409,7 +431,9 @@ export function generateStructuredData({
           "training",
         ].join(", "),
         inLanguage:
-          locale === "en"
+          locale === "ro"
+            ? "ro-RO"
+            : locale === "en"
             ? "en-US"
             : locale === "es"
               ? "es-ES"
@@ -590,7 +614,9 @@ export function generateStructuredData({
         featureList: calculatorData.inputFields.concat(calculatorData.outputFields),
         keywords: currentKeywords.join(", "),
         inLanguage:
-          locale === "en"
+          locale === "ro"
+            ? "ro-RO"
+            : locale === "en"
             ? "en-US"
             : locale === "es"
               ? "es-ES"
@@ -672,7 +698,9 @@ export function generateStructuredData({
         potentialAction: {
           "@type": "Action",
           name:
-            locale === "en"
+            locale === "ro"
+              ? "Calculează caloriile"
+              : locale === "en"
               ? "Calculate Calories"
               : locale === "fr"
                 ? "Calculer les Calories"

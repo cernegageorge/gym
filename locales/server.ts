@@ -3,6 +3,7 @@ import { createI18nServer } from "next-international/server";
 import type { TypedLocales } from "./types";
 
 const serverLocales = {
+  ro: () => import("./ro"),
   en: () => import("./en"),
   fr: () => import("./fr"),
   es: () => import("./es"),

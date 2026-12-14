@@ -10,7 +10,7 @@ import { cn } from "@/shared/lib/utils";
 import { generateStructuredData, StructuredDataScript } from "@/shared/lib/structured-data";
 import { getServerUrl } from "@/shared/lib/server-url";
 import { SiteConfig } from "@/shared/config/site-config";
-import { getLocalizedMetadata } from "@/shared/config/localized-metadata";
+import { getLocalizedMetadata, ogLocaleOf } from "@/shared/config/localized-metadata";
 import { AdScripts } from "@/modules/ads/ui/AdScripts";
 import { AdBlockerForPremium } from "@/modules/ads/ui";
 import { WorkoutSessionsSynchronizer } from "@/features/workout-session/ui/workout-sessions-synchronizer";
@@ -27,6 +27,7 @@ import "@/shared/styles/globals.css";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const localizedData = getLocalizedMetadata(locale);
+  const ogImageSuffix = locale === "zh-CN" ? "zh" : locale;
 
   return {
     title: {
@@ -57,92 +58,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     openGraph: {
       title: localizedData.title,
       description: localizedData.description,
-      url: getServerUrl(),
+      url: `${SiteConfig.prodUrl}/${locale}`,
       siteName: SiteConfig.title,
-      locale:
-        locale === "en"
-          ? "en_US"
-          : locale === "es"
-            ? "es_ES"
-            : locale === "pt"
-              ? "pt_PT"
-              : locale === "ru"
-                ? "ru_RU"
-                : locale === "zh-CN"
-                  ? "zh_CN"
-                  : "fr_FR",
-      alternateLocale: [
-        "fr_FR",
-        "fr_CA",
-        "fr_CH",
-        "fr_BE",
-        "en_US",
-        "en_GB",
-        "en_CA",
-        "en_AU",
-        "es_ES",
-        "es_MX",
-        "es_AR",
-        "es_CL",
-        "pt_PT",
-        "pt_BR",
-        "ru_RU",
-        "ru_BY",
-        "ru_KZ",
-        "zh_CN",
-        "zh_TW",
-        "zh_HK",
-      ].filter(
-        (alt) =>
-          alt !==
-          (locale === "en"
-            ? "en_US"
-            : locale === "es"
-              ? "es_ES"
-              : locale === "pt"
-                ? "pt_PT"
-                : locale === "ru"
-                  ? "ru_RU"
-                  : locale === "zh-CN"
-                    ? "zh_CN"
-                    : "fr_FR"),
-      ),
+      locale: ogLocaleOf(locale),
       images: [
         {
-          url: `${getServerUrl()}/images/default-og-image_fr.jpg`,
+          url: `${getServerUrl()}/images/default-og-image_${ogImageSuffix}.jpg`,
           width: SiteConfig.seo.ogImage.width,
           height: SiteConfig.seo.ogImage.height,
-          alt: `${SiteConfig.title} - Plateforme de fitness moderne`,
-        },
-        {
-          url: `${getServerUrl()}/images/default-og-image_en.jpg`,
-          width: SiteConfig.seo.ogImage.width,
-          height: SiteConfig.seo.ogImage.height,
-          alt: `${SiteConfig.title} - Modern fitness platform`,
-        },
-        {
-          url: `${getServerUrl()}/images/default-og-image_es.jpg`,
-          width: SiteConfig.seo.ogImage.width,
-          height: SiteConfig.seo.ogImage.height,
-          alt: `${SiteConfig.title} - Plataforma de fitness moderna`,
-        },
-        {
-          url: `${getServerUrl()}/images/default-og-image_pt.jpg`,
-          width: SiteConfig.seo.ogImage.width,
-          height: SiteConfig.seo.ogImage.height,
-          alt: `${SiteConfig.title} - Plataforma de fitness moderna`,
-        },
-        {
-          url: `${getServerUrl()}/images/default-og-image_ru.jpg`,
-          width: SiteConfig.seo.ogImage.width,
-          height: SiteConfig.seo.ogImage.height,
-          alt: `${SiteConfig.title} - Современная фитнес платформа`,
-        },
-        {
-          url: `${getServerUrl()}/images/default-og-image_zh.jpg`,
-          width: SiteConfig.seo.ogImage.width,
-          height: SiteConfig.seo.ogImage.height,
-          alt: `${SiteConfig.title} - 现代健身平台`,
+          alt: localizedData.ogAlt,
         },
       ],
       type: "website",
@@ -155,23 +79,19 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       description: localizedData.description,
       images: [
         {
-          url: `${getServerUrl()}/images/default-og-image_${locale === "zh-CN" ? "zh" : locale}.jpg`,
+          url: `${getServerUrl()}/images/default-og-image_${ogImageSuffix}.jpg`,
           width: SiteConfig.seo.ogImage.width,
           height: SiteConfig.seo.ogImage.height,
           alt: localizedData.ogAlt,
         },
       ],
     },
+    // The site serves one language: no hreflang alternates pointing at addresses that only redirect.
     alternates: {
-      canonical: SiteConfig.prodUrl,
+      canonical: `${SiteConfig.prodUrl}/${locale}`,
       languages: {
-        "fr-FR": `${SiteConfig.prodUrl}/fr`,
-        "en-US": `${SiteConfig.prodUrl}/en`,
-        "es-ES": `${SiteConfig.prodUrl}/es`,
-        "pt-PT": `${SiteConfig.prodUrl}/pt`,
-        "ru-RU": `${SiteConfig.prodUrl}/ru`,
-        "zh-CN": `${SiteConfig.prodUrl}/zh-CN`,
-        "x-default": SiteConfig.prodUrl,
+        "ro-RO": `${SiteConfig.prodUrl}/ro`,
+        "x-default": `${SiteConfig.prodUrl}/ro`,
       },
     },
     authors: [{ name: SiteConfig.company.name, url: getServerUrl() }],
@@ -263,13 +183,8 @@ export default async function RootLayout({ params, children }: RootLayoutProps) 
           <link as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="preload" />
 
           {/* Alternate hreflang for i18n */}
-          <link href={`${SiteConfig.prodUrl}/fr`} hrefLang="fr" rel="alternate" />
-          <link href={`${SiteConfig.prodUrl}/en`} hrefLang="en" rel="alternate" />
-          <link href={`${SiteConfig.prodUrl}/es`} hrefLang="es" rel="alternate" />
-          <link href={`${SiteConfig.prodUrl}/pt`} hrefLang="pt" rel="alternate" />
-          <link href={`${SiteConfig.prodUrl}/ru`} hrefLang="ru" rel="alternate" />
-          <link href={`${SiteConfig.prodUrl}/zh-CN`} hrefLang="zh-CN" rel="alternate" />
-          <link href={SiteConfig.prodUrl} hrefLang="x-default" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/ro`} hrefLang="ro-RO" rel="alternate" />
+          <link href={`${SiteConfig.prodUrl}/ro`} hrefLang="x-default" rel="alternate" />
 
           {/* Theme color for PWA */}
           <meta content="#FF5722" name="theme-color" />

@@ -16,6 +16,7 @@ interface SlugData {
  */
 export function getSlugForLocale(slugData: SlugData, locale: string): string {
   switch (locale) {
+    case "ro":
     case "en":
       return slugData.slugEn;
     case "es":
@@ -45,6 +46,7 @@ interface TitleData {
 
 export function getTitleForLocale(titleData: TitleData, locale: string): string {
   switch (locale) {
+    case "ro":
     case "en":
       return titleData.titleEn;
     case "es":

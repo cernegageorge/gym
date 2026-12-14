@@ -25,6 +25,19 @@ export type DownloadCopy = {
 };
 
 export const downloadCopy: Record<Locale, DownloadCopy> = {
+  ro: {
+    metaTitle: `Descarcă ${SiteConfig.title} pentru iPhone și Android`,
+    metaDescription:
+      "Aplicația de antrenament gratuită, pe App Store și Google Play. Alegi echipamentul și mușchii, primești antrenamentul și notezi fiecare set.",
+    title: `${SiteConfig.title} pe telefonul tău`,
+    subtitle: "Alegi echipamentul, alegi mușchii, te antrenezi. Descărcare gratuită.",
+    appStore: "Descarcă din App Store",
+    googlePlay: "Descarcă din Google Play",
+    qrTitle: "Ești pe calculator?",
+    qrHint: "Scanează codul cu camera telefonului: te duce direct în magazinul potrivit.",
+    webHint: "Sau antrenează-te chiar aici, în browser:",
+    webLink: "deschide versiunea web",
+  },
   en: {
     metaTitle: `Download ${SiteConfig.title} for iPhone and Android`,
     metaDescription:
