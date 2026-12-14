@@ -4,6 +4,7 @@ import type { PremiumStatus, UserSubscription } from "@/shared/types/premium.typ
 
 import { revenueCatApi } from "@/shared/lib/revenuecat";
 import { prisma } from "@/shared/lib/prisma";
+import { SiteConfig } from "@/shared/config/site-config";
 
 
 /**
@@ -18,6 +19,11 @@ export class PremiumService {
    * Check if user has premium access
    */
   static async checkUserPremiumStatus(userId: string): Promise<PremiumStatus> {
+    // With premium switched off (SiteConfig.features.premium), every user has full access.
+    if (!SiteConfig.features.premium) {
+      return { isPremium: true };
+    }
+
     const user = await prisma.user.findUnique({
       where: { id: userId },
       // select: {

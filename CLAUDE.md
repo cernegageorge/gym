@@ -2,59 +2,58 @@
 
 ## Project Overview
 
-Workout.cool is a fitness app with two main components:
+Cernega (`gym.cernega.ro`) is a gym tracker forked from the open-source workout.cool project. This repository is the Next.js
+web app only (App Router, Server Actions, REST/JSON API). There is no Cernega mobile app yet.
 
-- **Website** Next.js (App Router) web client with Server Actions Location: `/Users/mathiasbradiceanu/dev/perso/workout-cool-web`
+Code style, import order and naming rules are in `AGENTS.md`.
 
-- **Mobile App** React Native app for iOS and Android Consumes the Workout.cool Next.js API Location:
-  `/Users/mathiasbradiceanu/dev/perso/workout-cool-mobile`
+## Where things are
 
-## Architecture
+- `app/` — routes and API handlers (`app/api/**`)
+- `src/` — Feature-Sliced Design: `shared/`, `entities/`, `features/`, `widgets/`, plus `components/ui/`
+- `prisma/schema.prisma` — database schema (PostgreSQL via Prisma). `prisma/migrations_backup/` is history, not applied.
+- `locales/` — UI text per language (`en`, `es`, `fr`, `pt`, `ru`, `zh-CN`); the i18n middleware in `proxy.ts` currently serves `en` only
+- `src/shared/config/site-config.ts` — brand name, domain, emails, store links and feature switches
+- `cernega-brand/` — brand assets, `about.mdx`, the full exercise CSV and the old `rebrand.mjs` text-replacement script
 
-### System Components
+## Feature switches
 
-1. **Web Client (Next.js)**
+`SiteConfig.features` in `src/shared/config/site-config.ts` decides what the build ships:
 
-   - Uses App Router and Server Actions for data mutations
-   - Provides REST/JSON API endpoints consumed by the mobile app
-   - TailwindCSS for styling
-   - Contain the schema of the prisma database in `/Users/mathiasbradiceanu/dev/perso/workout-cool-web/prisma/schema.prisma`
+- `premium: false` — no paid plans: every signed-in user is treated as premium (session in `better-auth.ts`,
+  `PremiumService.checkUserPremiumStatus`, `/api/premium/status`), the premium tab, menu item and `/premium` page are hidden
+- `ads: false` — forces `NEXT_PUBLIC_SHOW_ADS` to false in `src/env.ts`, so no ad script or banner renders
+- `mobileApp: false` — `/download` returns 404 and `proxy.ts` never redirects phones to a store; `stores` is empty until
+  the Cernega app is published
 
-2. **Mobile App (React Native / Expo)**
-
-   - Communicates with the Next.js API for workouts
-   - Push notifications and offline support for session data
-
-3. **Both projects are using the FSD design system**.
-
-### Data Flow
-
-1. Mobile app and browser make API requests to the Next.js server
-2. Next.js Server Actions handle form submissions, data mutations, and fetches
-3. Data is stored/retrieved from the database via Next.js backend logic
-4. Web client renders pages and exposes JSON endpoints
-5. Mobile app syncs progress and displays workout sessions
+Check these switches before touching premium, ads or download code.
 
 ## Key Features
 
-- **3-Step Session Builder**: Equipment → Target Muscles → Generated Exercises
-- **Embedded Videos**: Guide users through each exercise
-- **In-Session Tracking**: Add sets with Reps, Weight, Time, or Bodyweight
-- **Session History**: “Commit-style” log of past workouts on user profile
-- **Repeat & Share**: Re-run past sessions or share summaries with others
+- 3-step session builder: equipment → target muscles → generated exercises
+- Embedded exercise videos (YouTube)
+- In-session tracking: sets with reps, weight, time or bodyweight
+- Session history on the profile, repeat and share past sessions
+- Programs, statistics, leaderboard, fitness calculators (`app/[locale]/(app)/tools/`)
 
-## External Integrations
+## Integrations
 
-- **Database**: PostgreSQL via Next.js data layer
-- **ORM**: Prisma, the schema is under `/Users/mathiasbradiceanu/dev/perso/workout-cool-web/prisma/schema.prisma`
-- **Authentication**: BetterAuth (email/password, OAuth)
-- **Video Hosting**: YouTube
+- Database: PostgreSQL with Prisma
+- Authentication: BetterAuth (email/password, Google OAuth)
+- Billing (off by default): Stripe and RevenueCat
 
-## Linting
+## Commands
 
-- ESLint and Prettier configured in both web and mobile workspaces
+- `pnpm dev`, `pnpm build`, `pnpm lint`
+- `pnpm test` — Vitest (`app/**/*.test.ts`, `src/**/*.test.{ts,tsx}`)
+- `pnpm db:seed` — import sample exercises; `pnpm import:exercises-full <csv>` for a full CSV
 
 ## Deployment
 
-- **Website**: Vercel (Next.js)
-- **Mobile App**: Expo EAS Build & Updates
+- Hosting: Vercel. The build runs `vercel-build` = `next build`; `postinstall` runs `prisma generate`.
+- Database: Neon (serverless PostgreSQL), reached through `DATABASE_URL` set in the Vercel project settings.
+- Migrations are **not** applied on deploy. Apply them to Neon by hand before deploying code that needs them:
+  `pnpm migrate:prod` (reads `.env.production`). Try schema changes on a Neon branch first.
+- Production env on Vercel needs at least `DATABASE_URL`, `BETTER_AUTH_URL`, `BETTER_AUTH_SECRET`, `GOOGLE_CLIENT_ID`,
+  `GOOGLE_CLIENT_SECRET`, `NEXT_PUBLIC_APP_URL` (both URLs = `https://gym.cernega.ro`). Stripe and RevenueCat keys are only
+  needed if `SiteConfig.features.premium` is turned on: their clients read the keys on first use, not at build time.

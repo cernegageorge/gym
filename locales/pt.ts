@@ -922,57 +922,6 @@ export default {
       medical_warning_content:
         "Esta calculadora fornece estimativas baseadas em fórmulas gerais. Os resultados podem variar conforme seu condicionamento, medicamentos e estado de saúde. Consulte sempre um profissional de saúde antes de iniciar um novo programa de exercícios, especialmente se tiver condições médicas prévias ou sentir sintomas incomuns durante o exercício.",
     },
-    "peptide-calculator": {
-      title: "Calculadora de Peptídeos",
-      description: "Converta uma dose de peptídeo em mililitros e unidades de seringa de insulina U-100",
-      how_it_works: "Como funciona?",
-      settings: "Suas configurações",
-      step_1_title: "Qual seringa você tem?",
-      step_1_hint: "veja a escala impressa nela",
-      step_2_title: "Quanto peptídeo tem no seu frasco?",
-      step_2_hint: "a quantidade de pó indicada no rótulo",
-      step_3_title: "Quanta água bacteriostática você colocou no frasco?",
-      step_3_hint: "a água bacteriostática — a água estéril que dissolve o pó",
-      step_4_title: "Qual dose você quer injetar?",
-      step_4_hint: "por injeção",
-      step_4_reverse_title: "Quantas unidades você quer puxar?",
-      step_4_reverse_hint: "a graduação que você lê na seringa",
-      other: "Outro…",
-      units: "unidades",
-      dose_unit: "Unidade da dose",
-      mode_legend: "Direção do cálculo",
-      mode_forward: "Dose → unidades",
-      mode_reverse: "Unidades → dose",
-      overflow:
-        "{units} unidades ultrapassam a seringa de {syringe} ({capacity} u). Use uma seringa maior ou dilua com mais água.",
-      disclaimer_summary: "Apenas ferramenta de conversão — leia o aviso",
-      vial_summary: "{conc} mg/mL · {doses} doses",
-      recap: {
-        mix: "{mg} mg + {ml} mL",
-        concentration: "Concentração {value} mg/mL",
-        doses: "{count} doses por frasco",
-        syringe: "Seringa de {value}",
-        sentence:
-          "{mg} mg + {ml} mL → concentração {conc} mg/mL. Depois de {doses} injeções de {dose}, o frasco acaba.",
-      },
-      result: {
-        eyebrow_forward: "Puxe",
-        eyebrow_reverse: "Essa dose equivale a",
-        concentration: "Concentração",
-        volume_per_dose: "Volume / dose",
-        doses_per_vial: "Doses / frasco",
-        invalid: "Insira a quantidade no frasco, o volume de água e a dose para ver seu resultado.",
-        vial_caption: "Seu frasco",
-        toggle: "Mostrar os detalhes do resultado",
-        sticky_hint: "o resultado continua visível enquanto você ajusta",
-      },
-      warnings: {
-        exceeds_syringe: "Essa dose é maior que a seringa selecionada. Escolha uma seringa maior ou adicione menos água.",
-        too_small: "Abaixo de 2 graduações, fica difícil medir com precisão. Adicione menos água para aumentar o volume.",
-        water_excess: "Essa é uma quantidade de água incomumente grande para um único frasco. Confira o valor novamente.",
-        not_whole_graduation: "Isso cai entre graduações. Leia a marca mais próxima na sua seringa.",
-      },
-    },
     related_title: "Outras calculadoras gratuitas",
     "one-rep-max": {
       title: "Calculadora 1RM",
@@ -1457,7 +1406,7 @@ export default {
       note_2026_12_10: {
         title: "❄️ Está a nevar no Cernega!",
         content:
-          "<li>Até 6 de janeiro, a app veste-se de <strong>Natal</strong>: flocos de neve, gorro e logótipo festivo 🎄</li><li><strong>Partilha o teu treino</strong>: no fim de uma sessão, «Partilhar o meu sucesso» cria uma imagem pronta para as redes sociais</li><li><strong>Pesos decimais</strong>: regista 2,5 ou 7,5 kg nas tuas séries</li><li><strong>Interface mais limpa</strong>: séries alinhadas, temporizador de descanso fixo em baixo, botões do criador sempre à mão</li><li>Nova ferramenta: a <a href='/tools/peptide-calculator' class='text-blue-500 hover:underline'>calculadora de péptidos</a></li><li><strong>Estatísticas mais rigorosas</strong>: kg e lbs convertidos, séries por tempo contabilizadas, classificação semanal corrigida ao domingo</li>",
+          "<li>Até 6 de janeiro, a app veste-se de <strong>Natal</strong>: flocos de neve, gorro e logótipo festivo 🎄</li><li><strong>Partilha o teu treino</strong>: no fim de uma sessão, «Partilhar o meu sucesso» cria uma imagem pronta para as redes sociais</li><li><strong>Pesos decimais</strong>: regista 2,5 ou 7,5 kg nas tuas séries</li><li><strong>Interface mais limpa</strong>: séries alinhadas, temporizador de descanso fixo em baixo, botões do criador sempre à mão</li><li><strong>Estatísticas mais rigorosas</strong>: kg e lbs convertidos, séries por tempo contabilizadas, classificação semanal corrigida ao domingo</li>",
       },
       note_2026_03_23: {
         title: "🚀 Patrocinadores, Anúncios & Next.js 16!",

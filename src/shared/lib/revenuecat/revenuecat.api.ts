@@ -72,11 +72,15 @@ export interface RevenueCatApiError {
 
 export class RevenueCatApiClient {
   private baseUrl: string;
-  private headers: Record<string, string>;
 
   constructor() {
     this.baseUrl = RevenueCatConfig.getApiBaseUrl();
-    this.headers = RevenueCatConfig.getApiHeaders();
+  }
+
+  // Read the secret key on first use, not at import: the build (and every page importing this
+  // module) must not need REVENUECAT_SECRET_KEY when premium is switched off.
+  private get headers(): Record<string, string> {
+    return RevenueCatConfig.getApiHeaders();
   }
 
   /**

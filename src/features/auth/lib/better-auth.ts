@@ -8,6 +8,7 @@ import { ResetPasswordEmail } from "@emails/ResetPasswordEmail";
 
 import { prisma } from "@/shared/lib/prisma";
 import { sendEmail } from "@/shared/lib/mail/sendEmail";
+import { SiteConfig } from "@/shared/config/site-config";
 import { hashStringWithSalt } from "@/features/update-password/lib/hash";
 import { env } from "@/env";
 
@@ -42,8 +43,11 @@ export const auth = betterAuth({
         },
       });
 
+      // With premium switched off (SiteConfig.features.premium), every signed-in user has full access.
+      const sessionUser = userFromDB && !SiteConfig.features.premium ? { ...userFromDB, isPremium: true } : userFromDB;
+
       return {
-        user: userFromDB,
+        user: sessionUser,
         session,
       };
     }),

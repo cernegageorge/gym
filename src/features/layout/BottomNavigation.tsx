@@ -7,6 +7,7 @@ import { useCurrentLocale, useI18n } from "locales/client";
 
 import { cn } from "@/shared/lib/utils";
 import { paths } from "@/shared/constants/paths";
+import { SiteConfig } from "@/shared/config/site-config";
 
 export function BottomNavigation() {
   const pathname = usePathname();
@@ -67,17 +68,22 @@ export function BottomNavigation() {
       description: t("bottom_navigation.leaderboard_tooltip"),
       isActive: pathname.includes(paths.leaderboard),
     },
-    {
-      id: "premium",
-      label: t("bottom_navigation.premium"),
-      shortLabel: t("bottom_navigation.premium"),
-      mobileLabel: t("bottom_navigation.premium"),
-      href: `/${locale}/premium`,
-      icon: Crown,
-      emoji: "WorkoutCoolRich.png",
-      description: t("bottom_navigation.premium_tooltip"),
-      isActive: pathname.includes("/premium"),
-    },
+    // The premium tab only exists while paid plans are on.
+    ...(SiteConfig.features.premium
+      ? [
+          {
+            id: "premium",
+            label: t("bottom_navigation.premium"),
+            shortLabel: t("bottom_navigation.premium"),
+            mobileLabel: t("bottom_navigation.premium"),
+            href: `/${locale}/premium`,
+            icon: Crown,
+            emoji: "WorkoutCoolRich.png",
+            description: t("bottom_navigation.premium_tooltip"),
+            isActive: pathname.includes("/premium"),
+          },
+        ]
+      : []),
   ];
 
   return (

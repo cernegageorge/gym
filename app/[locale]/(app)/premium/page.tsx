@@ -1,5 +1,7 @@
+import { notFound } from "next/navigation";
 import { Metadata } from "next";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { PremiumUpgradeCard } from "@/features/premium/ui/premium-upgrade-card";
 
 export const metadata: Metadata = {
@@ -20,6 +22,9 @@ export const metadata: Metadata = {
 };
 
 export default function PremiumPage() {
+  // No paid plans while premium is switched off: everything is already free.
+  if (!SiteConfig.features.premium) notFound();
+
   return (
     <div className="bg-white dark:bg-gray-950">
       {/* Main Content */}

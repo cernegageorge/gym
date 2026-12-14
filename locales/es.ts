@@ -531,7 +531,7 @@ export default {
       note_2026_12_10: {
         title: "❄️ ¡Nieva en Cernega!",
         content:
-          "<li>Hasta el 6 de enero, la app se viste de <strong>Navidad</strong>: copos de nieve, gorro y logo festivo 🎄</li><li><strong>Comparte tu entrenamiento</strong>: al terminar una sesión, «Compartir mi éxito» crea una imagen lista para redes sociales</li><li><strong>Pesos decimales</strong>: registra 2,5 o 7,5 kg en tus series</li><li><strong>Interfaz más clara</strong>: series alineadas, temporizador de descanso fijo abajo, botones del creador siempre a mano</li><li>Nueva herramienta: la <a href='/tools/peptide-calculator' class='text-blue-500 hover:underline'>calculadora de péptidos</a></li><li><strong>Estadísticas más precisas</strong>: kg y lbs convertidos, series por tiempo contadas, clasificación semanal corregida los domingos</li>",
+          "<li>Hasta el 6 de enero, la app se viste de <strong>Navidad</strong>: copos de nieve, gorro y logo festivo 🎄</li><li><strong>Comparte tu entrenamiento</strong>: al terminar una sesión, «Compartir mi éxito» crea una imagen lista para redes sociales</li><li><strong>Pesos decimales</strong>: registra 2,5 o 7,5 kg en tus series</li><li><strong>Interfaz más clara</strong>: series alineadas, temporizador de descanso fijo abajo, botones del creador siempre a mano</li><li><strong>Estadísticas más precisas</strong>: kg y lbs convertidos, series por tiempo contadas, clasificación semanal corregida los domingos</li>",
       },
       note_2026_03_23: {
         title: "🚀 Patrocinadores, Anuncios y Next.js 16!",
@@ -1457,57 +1457,6 @@ export default {
       medical_warning_title: "Advertencia Médica Importante",
       medical_warning_content:
         "Esta calculadora proporciona estimaciones basadas en fórmulas generales. Los resultados pueden variar según tu condición física, medicamentos y estado de salud. Siempre consulta a un profesional de salud antes de comenzar un nuevo programa de ejercicio, particularmente si tienes condiciones médicas preexistentes o si experimentas síntomas inusuales durante el ejercicio.",
-    },
-    "peptide-calculator": {
-      title: "Calculadora de Péptidos",
-      description: "Convierte una dosis de péptido en mililitros y unidades de jeringa de insulina U-100",
-      how_it_works: "¿Cómo funciona?",
-      settings: "Tus ajustes",
-      step_1_title: "¿Qué jeringa tienes?",
-      step_1_hint: "mira la escala impresa en ella",
-      step_2_title: "¿Cuánto péptido hay en tu vial?",
-      step_2_hint: "la cantidad de polvo indicada en la etiqueta",
-      step_3_title: "¿Cuánta agua bacteriostática pusiste en el vial?",
-      step_3_hint: "el agua bacteriostática — el agua estéril que disuelve el polvo",
-      step_4_title: "¿Qué dosis quieres inyectarte?",
-      step_4_hint: "por inyección",
-      step_4_reverse_title: "¿Cuántas unidades quieres cargar?",
-      step_4_reverse_hint: "la graduación que lees en tu jeringa",
-      other: "Otro…",
-      units: "unidades",
-      dose_unit: "Unidad de la dosis",
-      mode_legend: "Dirección del cálculo",
-      mode_forward: "Dosis → unidades",
-      mode_reverse: "Unidades → dosis",
-      overflow:
-        "{units} unidades superan la jeringa de {syringe} ({capacity} u). Usa una jeringa más grande o diluye con más agua.",
-      disclaimer_summary: "Solo herramienta de conversión — lee el aviso",
-      vial_summary: "{conc} mg/mL · {doses} dosis",
-      recap: {
-        mix: "{mg} mg + {ml} mL",
-        concentration: "Concentración {value} mg/mL",
-        doses: "{count} dosis por vial",
-        syringe: "Jeringa de {value}",
-        sentence:
-          "{mg} mg + {ml} mL → concentración {conc} mg/mL. Tras {doses} inyecciones de {dose}, el vial se acaba.",
-      },
-      result: {
-        eyebrow_forward: "Carga",
-        eyebrow_reverse: "Esa dosis equivale a",
-        concentration: "Concentración",
-        volume_per_dose: "Volumen / dosis",
-        doses_per_vial: "Dosis / vial",
-        invalid: "Introduce una cantidad de vial, un volumen de agua y una dosis para ver tu resultado.",
-        vial_caption: "Tu vial",
-        toggle: "Mostrar el detalle del resultado",
-        sticky_hint: "el resultado sigue visible mientras ajustas",
-      },
-      warnings: {
-        exceeds_syringe: "Esta dosis es mayor que la jeringa seleccionada. Elige una jeringa más grande o añade menos agua.",
-        too_small: "Por debajo de 2 graduaciones, la carga es difícil de medir con precisión. Añade menos agua para aumentar el volumen.",
-        water_excess: "Esa es una cantidad de agua inusualmente grande para un solo vial. Verifica la cifra.",
-        not_whole_graduation: "Esto cae entre graduaciones. Lee la marca más cercana en tu jeringa.",
-      },
     },
     related_title: "Otras calculadoras gratuitas",
     "one-rep-max": {

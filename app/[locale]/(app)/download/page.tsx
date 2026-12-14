@@ -1,8 +1,10 @@
+import { notFound } from "next/navigation";
 import { Locale } from "locales/types";
 
 import type { Metadata } from "next";
 
 import { buildStoreUrl, normalizeDownloadSource } from "@/shared/lib/stores/store-links";
+import { SiteConfig } from "@/shared/config/site-config";
 import { DownloadHero } from "@/features/download/ui/download-hero";
 import { getDownloadCopy } from "@/features/download/copy";
 import { env } from "@/env";
@@ -30,6 +32,9 @@ export async function generateMetadata({ params }: Pick<PageProps, "params">): P
  * Everyone else gets both official badges and a QR code.
  */
 export default async function DownloadPage({ params, searchParams }: PageProps) {
+  // No Cernega mobile app yet: the page must not send anyone to another app's store listing.
+  if (!SiteConfig.features.mobileApp) notFound();
+
   const [{ locale }, query] = await Promise.all([params, searchParams]);
 
   const source = normalizeDownloadSource(first(query.src));

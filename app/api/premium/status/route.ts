@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 import { prisma } from "@/shared/lib/prisma";
+import { SiteConfig } from "@/shared/config/site-config";
 import { getMobileCompatibleSession } from "@/shared/api/mobile-auth";
 
 /**
@@ -57,7 +58,8 @@ export async function GET(request: NextRequest) {
     // Determine premium status and source
     const hasRevenueCatSub = activeSubscriptions.some((sub) => sub.revenueCatUserId);
     const hasStripeSub = activeSubscriptions.some((sub) => !sub.revenueCatUserId && sub.platform === "WEB");
-    const isPremium = dbUser?.isPremium || activeSubscriptions.length > 0;
+    // With premium switched off (SiteConfig.features.premium), every signed-in user has full access.
+    const isPremium = !SiteConfig.features.premium || dbUser?.isPremium || activeSubscriptions.length > 0;
 
     // Find the most relevant subscription to display
     const primarySubscription = activeSubscriptions.find((sub) => sub.revenueCatUserId) || activeSubscriptions[0];

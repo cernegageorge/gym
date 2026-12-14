@@ -14,9 +14,9 @@ export const SiteConfig = {
     "exercise database",
   ],
   prodUrl: "https://gym.cernega.ro",
-  logo: "/images/logo.png",
+  logo: "/logo.png",
   domain: "gym.cernega.ro",
-  appIcon: "/images/logo4.jpg",
+  appIcon: "/logo.png",
   company: {
     name: "Cernega",
     address: "Romania",
@@ -29,16 +29,27 @@ export const SiteConfig = {
     contact: "george@cernega.ro",
   },
   maker: {
-    image: "https://gym.cernega.ro/images/me/twitter-en.jpg",
+    image: "https://gym.cernega.ro/logo.png",
     website: "https://gym.cernega.ro",
     twitter: "https://gym.cernega.ro",
     name: "Cernega",
   },
+  // Feature switches for the Cernega build. Turn one on only when it is really set up.
+  features: {
+    // Premium plans and billing. Off: every signed-in user gets full access and no upgrade UI is shown.
+    premium: false,
+    // Ads (AdSense, Ezoic, sponsor banners). Off: no ad script or banner is rendered, whatever the env says.
+    ads: false,
+    // Our own iOS/Android app. Off: /download returns 404 and phones are never sent to a store.
+    mobileApp: false,
+  },
+  // Fill these in once the Cernega app is published, then set features.mobileApp to true.
+  // They used to point to the original app this project was forked from.
   stores: {
-    appStoreId: "6749820499",
-    appStoreUrl: "https://apps.apple.com/app/id6749820499",
-    androidPackage: "com.workout.cool",
-    playStoreUrl: "https://play.google.com/store/apps/details?id=com.workout.cool",
+    appStoreId: "",
+    appStoreUrl: "",
+    androidPackage: "",
+    playStoreUrl: "",
   },
   auth: {
     password: false,

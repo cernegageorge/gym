@@ -16,16 +16,22 @@ import { env } from "@/env";
  */
 export class StripeProvider implements PaymentProvider {
   name = "stripe";
-  private stripe: Stripe;
+  private client: Stripe | null = null;
 
-  constructor() {
-    if (!env.STRIPE_SECRET_KEY) {
-      throw new Error("STRIPE_SECRET_KEY is required");
+  // Created on first use, not at import: the build (and every page importing the premium manager)
+  // must not need STRIPE_SECRET_KEY when premium is switched off.
+  private get stripe(): Stripe {
+    if (!this.client) {
+      if (!env.STRIPE_SECRET_KEY) {
+        throw new Error("STRIPE_SECRET_KEY is required");
+      }
+
+      this.client = new Stripe(env.STRIPE_SECRET_KEY, {
+        apiVersion: "2025-05-28.basil",
+      });
     }
 
-    this.stripe = new Stripe(env.STRIPE_SECRET_KEY, {
-      apiVersion: "2025-05-28.basil",
-    });
+    return this.client;
   }
 
   /**

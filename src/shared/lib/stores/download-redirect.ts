@@ -1,5 +1,8 @@
 import { buildStoreUrl, detectStorePlatform, normalizeDownloadSource, parseStorePlatform, type StorePlatform } from "./store-links";
 
+import { SiteConfig } from "@/shared/config/site-config";
+
+
 // /download with or without a locale prefix (the i18n proxy would strip the prefix right after us anyway).
 const DOWNLOAD_PATH = /^(?:\/[a-z]{2}(?:-[A-Z]{2})?)?\/download\/?$/;
 
@@ -21,6 +24,7 @@ type ResolveInput = {
 /** Decides, from the request alone, whether /download must send this visitor straight to a store. */
 export function resolveDownloadRedirect(input: ResolveInput): DownloadRedirect | null {
   const { pathname, searchParams, userAgent, appStoreProviderToken } = input;
+  if (!SiteConfig.features.mobileApp) return null;
   if (!DOWNLOAD_PATH.test(pathname)) return null;
 
   const forcedPlatform = parseStorePlatform(searchParams.get("store"));

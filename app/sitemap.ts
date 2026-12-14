@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next/types";
 
+import { SiteConfig } from "@/shared/config/site-config";
 import { getSitemapData } from "@/features/programs/actions/get-sitemap-data.action";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -24,13 +25,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "daily" as const,
       priority: 1.0,
     })),
-    // Download page (smart link to the stores); the locale comes from the cookie, so one URL
-    {
-      url: `${baseUrl}/download`,
-      lastModified: currentDate,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    },
+    // Download page (smart link to the stores); only listed once the Cernega app exists
+    ...(SiteConfig.features.mobileApp
+      ? [
+          {
+            url: `${baseUrl}/download`,
+            lastModified: currentDate,
+            changeFrequency: "monthly" as const,
+            priority: 0.8,
+          },
+        ]
+      : []),
     // Tools pages for all locales
     ...locales.map((locale) => ({
       url: `${baseUrl}/${locale}/tools`,
@@ -76,16 +81,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // BMI calculator
     ...locales.flatMap((locale) =>
       [`${baseUrl}/${locale}/tools/bmi-calculator`].map((url) => ({
-        url,
-        lastModified: currentDate,
-        changeFrequency: "monthly" as const,
-        priority: 0.85,
-      })),
-    ),
-
-    // Peptide calculator
-    ...locales.flatMap((locale) =>
-      [`${baseUrl}/${locale}/tools/peptide-calculator`].map((url) => ({
         url,
         lastModified: currentDate,
         changeFrequency: "monthly" as const,

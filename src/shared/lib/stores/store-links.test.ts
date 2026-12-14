@@ -1,4 +1,16 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
+
+// The real config ships with the mobile app off and no store links. These tests check the
+// link logic itself, so they run against a config where the app is published.
+vi.mock("@/shared/config/site-config", () => ({
+  SiteConfig: {
+    features: { mobileApp: true },
+    stores: {
+      appStoreUrl: "https://apps.apple.com/app/id6749820499",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.workout.cool",
+    },
+  },
+}));
 
 import {
   buildAppStoreUrl,
