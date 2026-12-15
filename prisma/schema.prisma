@@ -130,10 +130,12 @@ model Exercise {
   nameRo            String?
   description       String?  @db.Text
   descriptionEn     String?  @db.Text
+  descriptionRo     String?  @db.Text
   fullVideoUrl      String?  @db.Text
   fullVideoImageUrl String?  @db.Text
   introduction      String?  @db.Text
   introductionEn    String?  @db.Text
+  introductionRo    String?  @db.Text
   slug              String?  @unique
   slugEn            String?  @unique
   // Where an imported exercise comes from, kept for the licence attribution (e.g. wger, CC-BY-SA)

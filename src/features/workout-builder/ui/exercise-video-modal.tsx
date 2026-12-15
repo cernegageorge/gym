@@ -13,7 +13,7 @@ import { useIsPremium } from "@/modules/premium/lib/use-premium";
 import { ExerciseCharts } from "@/features/statistics/components/ExerciseStatisticsTab";
 import { TimeframeSelector } from "@/features/statistics/components";
 import { getExerciseAttributesValueOf } from "@/entities/exercise/shared/muscles";
-import { getExerciseName } from "@/entities/exercise/shared/exercise-name";
+import { getExerciseName, getExerciseText } from "@/entities/exercise/shared/exercise-name";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 
@@ -36,8 +36,8 @@ export function ExerciseVideoModal({ open, onOpenChange, exercise, defaultTab = 
   }, [open, defaultTab]);
 
   const title = getExerciseName(exercise, locale);
-  const introduction = locale === "fr" ? exercise.introduction : exercise.introductionEn || exercise.introduction;
-  const description = locale === "fr" ? exercise.description : exercise.descriptionEn || exercise.description;
+  const introduction = getExerciseText(exercise.introductionRo, exercise.introductionEn, exercise.introduction, locale);
+  const description = getExerciseText(exercise.descriptionRo, exercise.descriptionEn, exercise.description, locale);
   const videoUrl = exercise.fullVideoUrl;
   const youTubeEmbedUrl = getYouTubeEmbedUrl(videoUrl ?? "");
 
