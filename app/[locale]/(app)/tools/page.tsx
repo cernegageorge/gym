@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Metadata } from "next";
-import { CalculatorIcon, ScaleIcon, HeartIcon, DumbbellIcon, RepeatIcon } from "lucide-react";
+import { CalculatorIcon, ScaleIcon, HeartIcon, DumbbellIcon, RepeatIcon, UtensilsIcon } from "lucide-react";
 import { getI18n } from "locales/server";
 
 import { SiteConfig } from "@/shared/config/site-config";
@@ -27,6 +27,14 @@ const fitnessTools: FitnessTool[] = [
     gradientFrom: "from-[#4F8EF7]",
     gradientTo: "to-[#238BE6]",
     href: "/tools/calorie-calculator",
+  },
+  {
+    id: "food-calculator",
+    icon: <UtensilsIcon className="w-8 h-8" />,
+    emoji: "WorkoutCoolHappy.png",
+    gradientFrom: "from-[#25CB78]",
+    gradientTo: "to-[#4F8EF7]",
+    href: "/tools/food-calculator",
   },
   {
     id: "bmi-calculator",

@@ -30,12 +30,13 @@ model User {
   accounts      Account[]
   feedbacks     Feedbacks[]
 
-  role           UserRole?        @default(user)
-  banned         Boolean?         @default(false)
-  banReason      String?
-  banExpires     DateTime?
-  WorkoutSession WorkoutSession[]
+  role              UserRole?              @default(user)
+  banned            Boolean?               @default(false)
+  banReason         String?
+  banExpires        DateTime?
+  WorkoutSession    WorkoutSession[]
   FavoriteExercises UserFavoriteExercise[]
+  Recipes           Recipe[]
 
   // Subscription fields
   subscriptions Subscription[]
@@ -61,6 +62,34 @@ model UserFavoriteExercise {
 
   @@unique([userId, exerciseId])
   @@map("user_favorite_exercises")
+}
+
+// A user's own recipe for the food and recipe calorie calculator.
+// Ingredients point to foods of the static catalog brand/data/foods-ro.json by id, not to a table.
+model Recipe {
+  id          String             @id @default(cuid())
+  userId      String
+  user        User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name        String
+  servings    Int                @default(1)
+  ingredients RecipeIngredient[]
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+
+  @@index([userId])
+  @@map("recipes")
+}
+
+model RecipeIngredient {
+  id       String @id @default(cuid())
+  recipeId String
+  recipe   Recipe @relation(fields: [recipeId], references: [id], onDelete: Cascade)
+  foodId   String
+  grams    Float
+  order    Int
+
+  @@index([recipeId])
+  @@map("recipe_ingredients")
 }
 
 model Session {
@@ -476,25 +505,25 @@ model RevenueCatWebhookEvent {
   id String @id @default(cuid())
 
   // Event metadata
-  eventType        String  // INITIAL_PURCHASE, RENEWAL, CANCELLATION, etc.
-  eventTimestamp   DateTime
-  appUserId        String
-  environment      String  // SANDBOX or PRODUCTION
-  
+  eventType      String // INITIAL_PURCHASE, RENEWAL, CANCELLATION, etc.
+  eventTimestamp DateTime
+  appUserId      String
+  environment    String // SANDBOX or PRODUCTION
+
   // Transaction details
-  productId        String?
-  transactionId    String?
+  productId             String?
+  transactionId         String?
   originalTransactionId String?
-  entitlementIds   String? // JSON array as string
-  
+  entitlementIds        String? // JSON array as string
+
   // Processing metadata
-  processed        Boolean @default(false)
-  processingError  String? @db.Text
-  retryCount       Int @default(0)
-  
+  processed       Boolean @default(false)
+  processingError String? @db.Text
+  retryCount      Int     @default(0)
+
   // Raw event data for debugging
-  rawEventData     Json
-  
+  rawEventData Json
+
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
 
