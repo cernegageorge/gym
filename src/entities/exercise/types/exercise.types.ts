@@ -11,6 +11,7 @@ export interface BaseExercise {
   introductionEn: string | null;
   name: string;
   nameEn: string | null;
+  nameRo?: string | null;
   description: string;
   descriptionEn: string | null;
   createdAt: Date;

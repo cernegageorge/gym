@@ -1,5 +1,7 @@
 import { MetadataRoute } from "next/types";
+import { servedLocales } from "locales/types";
 
+import { getSlugForLocale } from "@/shared/lib/locale-slug";
 import { SiteConfig } from "@/shared/config/site-config";
 import { getSitemapData } from "@/server/programs/program-catalog.service";
 
@@ -8,7 +10,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const currentDate = new Date().toISOString();
 
   // Static routes with locale support
-  const locales = ["fr", "en", "es", "pt", "ru", "zh-CN"];
+  // Only the served language: retired locale URLs redirect to it (see proxy.ts).
+  const locales: string[] = [...servedLocales];
 
   const staticRoutes = [
     // Home page (root)
@@ -182,14 +185,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // Add program detail pages and their sessions
   programsData.forEach((program) => {
     // Program detail pages for each locale
-    const programSlugs = {
-      fr: program.slug,
-      en: program.slugEn,
-      es: program.slugEs,
-      pt: program.slugPt,
-      ru: program.slugRu,
-      "zh-CN": program.slugZhCn,
-    };
+    const programSlugs: Record<string, string> = Object.fromEntries(
+      locales.map((locale) => [locale, getSlugForLocale(program, locale)]),
+    );
 
     Object.entries(programSlugs).forEach(([locale, slug]) => {
       if (slug) {
@@ -204,16 +202,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         // Program weeks and sessions
         program.weeks.forEach((week) => {
           week.sessions.forEach((session) => {
-            const sessionSlugs = {
-              fr: session.slug,
-              en: session.slugEn,
-              es: session.slugEs,
-              pt: session.slugPt,
-              ru: session.slugRu,
-              "zh-CN": session.slugZhCn,
-            };
-
-            const sessionSlug = sessionSlugs[locale as keyof typeof sessionSlugs];
+            const sessionSlug = getSlugForLocale(session, locale);
             if (sessionSlug) {
               dynamicRoutes.push({
                 url: `${baseUrl}/${locale}/programs/${slug}/session/${sessionSlug}`,

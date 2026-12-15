@@ -4,7 +4,11 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   resolve: {
-    alias: { "@": path.resolve(__dirname, "src"), "@brand": path.resolve(__dirname, "brand") },
+    alias: {
+      "@": path.resolve(__dirname, "src"),
+      "@brand": path.resolve(__dirname, "brand"),
+      locales: path.resolve(__dirname, "locales"),
+    },
   },
   test: {
     environment: "node",

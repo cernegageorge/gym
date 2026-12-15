@@ -328,7 +328,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
                     <div className="flex items-center gap-4">
                       <Clock className="text-[#4F8EF7] flex-shrink-0" size={20} />
                       <span className="text-base font-medium text-gray-900 dark:text-white">
-                        {program.durationWeeks} {t("programs.weeks")}
+                        {t("programs.weeks_count", { count: program.durationWeeks })}
                       </span>
                     </div>
 
@@ -519,7 +519,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
                               <p className="text-sm text-gray-600 dark:text-gray-400 flex items-center gap-1">{sessionDescription}</p>
                             )}
                             <p className="text-xs text-gray-600 mt-1">
-                              {session.totalExercises} {t("programs.exercises")} • {session.estimatedMinutes} {t("programs.min_short")}
+                              {t("programs.exercises_count", { count: session.totalExercises })} • {session.estimatedMinutes} {t("programs.min_short")}
                             </p>
                           </div>
 
@@ -580,7 +580,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
         isOpen={showWelcomeModal}
         onClose={() => setShowWelcomeModal(false)}
         onJoin={handleJoinProgram}
-        programDuration={`${program.durationWeeks} ${t("programs.weeks")}`}
+        programDuration={t("programs.weeks_count", { count: program.durationWeeks })}
         programFrequency={`${program.sessionsPerWeek} ${t("programs.sessions_per_week")}`}
         programLevel={t(`levels.${program.level}` as keyof typeof t)}
         programTitle={programTitle}

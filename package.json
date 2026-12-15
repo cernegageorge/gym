@@ -20,6 +20,8 @@
     "lint:fix": "next lint --fix",
     "db:seed-leaderboard": "tsx scripts/seed-leaderboard-data.ts",
     "migrate:prod": "env-cmd -f .env.production prisma migrate deploy",
+    "import:exercise-names-ro": "tsx scripts/import-exercise-names-ro.ts",
+    "import:exercise-names-ro:prod": "env-cmd -f .env.production tsx scripts/import-exercise-names-ro.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },

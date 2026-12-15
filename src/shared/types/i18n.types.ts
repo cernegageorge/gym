@@ -23,7 +23,7 @@ export type I18nName = I18nField<"name">;
 // Utility type to extract a specific locale field
 export type ExtractLocaleField<T extends Record<string, any>, Field extends keyof T, L extends Locale> = L extends "fr"
   ? T[Field]
-  : L extends "en"
+  : L extends "en" | "ro"
     ? T[`${string & Field}En`]
     : L extends "es"
       ? T[`${string & Field}Es`]
@@ -38,6 +38,7 @@ export type ExtractLocaleField<T extends Record<string, any>, Field extends keyo
 // Helper to get field suffix for a locale
 export function getLocaleSuffix(locale: Locale): "En" | "Es" | "Pt" | "Ru" | "ZhCn" | "" {
   switch (locale) {
+    case "ro":
     case "en":
       return "En";
     case "es":

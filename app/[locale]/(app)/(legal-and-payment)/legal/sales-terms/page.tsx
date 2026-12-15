@@ -16,12 +16,10 @@ export default async function SalesTermsPage({ params }: PageProps) {
       <div className="container mx-auto max-w-4xl px-4">
         <header className="mb-10 text-center">
           <Typography className="mb-2 text-3xl md:text-4xl" variant="h1">
-            {locale === "fr" ? "Conditions Générales de Vente" : "General Terms of Sale"}
+            Condiții generale de vânzare
           </Typography>
           <p className="text-muted-foreground text-base md:text-lg">
-            {locale === "fr"
-              ? `Les conditions qui régissent l’achat d’un abonnement ${SiteConfig.title}.`
-              : `The terms governing the purchase of a ${SiteConfig.title} subscription.`}
+            Condițiile care se aplică la cumpărarea unui abonament {SiteConfig.title}.
           </p>
         </header>
 

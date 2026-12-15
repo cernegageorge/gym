@@ -14,6 +14,7 @@ import { getExercisesByMuscleAction } from "../actions/get-exercises-by-muscle.a
 import { SiteConfig } from "@/shared/config/site-config";
 import { FavoriteButton } from "@/features/workout-builder/ui/favorite-button";
 import { useFavoritesModal } from "@/features/workout-builder/hooks/use-favorites-modal";
+import { getExerciseName } from "@/entities/exercise/shared/exercise-name";
 
 interface AddExerciseModalProps {
   isOpen: boolean;
@@ -174,7 +175,7 @@ export const AddExerciseModal = ({ isOpen, onClose, selectedEquipment }: AddExer
                     <div className="divide-y divide-gray-100 dark:divide-gray-800" id="favorites-section">
                       {favoriteExercises.map((exercise) => (
                         <div
-                          aria-label={`Ajouter ${locale === "en" ? exercise.nameEn || exercise.name : exercise.name}`}
+                          aria-label={`${t("commons.add")} ${getExerciseName(exercise, locale)}`}
                           className="p-4 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-200 ease-in-out cursor-pointer group"
                           key={exercise.id}
                           onClick={() => {
@@ -198,7 +199,7 @@ export const AddExerciseModal = ({ isOpen, onClose, selectedEquipment }: AddExer
                                 {exercise.fullVideoImageUrl && (
                                   <div className="relative h-16 w-16 rounded-xl overflow-hidden shrink-0 bg-gray-100 dark:bg-gray-700 border-2 border-yellow-200 dark:border-yellow-600 group-hover:border-yellow-400 group-hover:shadow-lg transition-all duration-200">
                                     <Image
-                                      alt={exercise.nameEn || ""}
+                                      alt={getExerciseName(exercise, locale)}
                                       className="w-full h-full object-cover scale-[1.5]"
                                       height={64}
                                       loading="lazy"
@@ -223,13 +224,13 @@ export const AddExerciseModal = ({ isOpen, onClose, selectedEquipment }: AddExer
                               {/* Nom de l'exercice */}
                               <div className="flex-1">
                                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-yellow-600 dark:group-hover:text-yellow-400 transition-colors leading-tight">
-                                  {locale === "fr" ? exercise.name : exercise.nameEn || exercise.name}
+                                  {getExerciseName(exercise, locale)}
                                 </h3>
                               </div>
 
                               {/* Bouton d'ajout moderne */}
                               <button
-                                aria-label={`Ajouter ${locale === "en" ? exercise.nameEn || exercise.name : exercise.name}`}
+                                aria-label={`${t("commons.add")} ${getExerciseName(exercise, locale)}`}
                                 className="btn btn-sm sm:btn-md bg-green-500 hover:bg-green-600 text-white border-0 transition-all duration-200 ease-in-out group-hover:scale-105 shadow-sm hover:shadow-md"
                                 onClick={(e) => {
                                   e.stopPropagation();
@@ -283,7 +284,7 @@ export const AddExerciseModal = ({ isOpen, onClose, selectedEquipment }: AddExer
                     <div className="divide-y divide-gray-100 dark:divide-gray-800" id={`muscle-${group.muscle}`}>
                       {group.exercises.map((exercise) => (
                         <div
-                          aria-label={`Ajouter ${locale === "en" ? exercise.nameEn || exercise.name : exercise.name}`}
+                          aria-label={`${t("commons.add")} ${getExerciseName(exercise, locale)}`}
                           className="p-4 hover:bg-gray-50 dark:hover:bg-gray-800 transition-all duration-200 ease-in-out cursor-pointer group"
                           key={exercise.id}
                           onClick={() => handleAddExercise(exercise, group.muscle)}
@@ -303,7 +304,7 @@ export const AddExerciseModal = ({ isOpen, onClose, selectedEquipment }: AddExer
                                 {exercise.fullVideoImageUrl && (
                                   <div className="relative h-16 w-16 rounded-xl overflow-hidden shrink-0 bg-gray-100 dark:bg-gray-700 border-2 border-gray-400 dark:border-gray-600 group-hover:border-green-400 group-hover:shadow-lg transition-all duration-200">
                                     <Image
-                                      alt={exercise.nameEn}
+                                      alt={getExerciseName(exercise, locale)}
                                       className="w-full h-full object-cover scale-[1.5]"
                                       height={64}
                                       loading="lazy"
@@ -332,13 +333,13 @@ export const AddExerciseModal = ({ isOpen, onClose, selectedEquipment }: AddExer
                               {/* Nom de l'exercice */}
                               <div className="flex-1">
                                 <h3 className="text-lg font-semibold text-gray-900 dark:text-white group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors leading-tight">
-                                  {locale === "fr" ? exercise.name : exercise.nameEn || exercise.name}
+                                  {getExerciseName(exercise, locale)}
                                 </h3>
                               </div>
 
                               {/* Bouton d'ajout moderne */}
                               <button
-                                aria-label={`Ajouter ${locale === "en" ? exercise.nameEn || exercise.name : exercise.name}`}
+                                aria-label={`${t("commons.add")} ${getExerciseName(exercise, locale)}`}
                                 className="btn btn-sm sm:btn-md bg-green-500 hover:bg-green-600 text-white border-0 transition-all duration-200 ease-in-out group-hover:scale-105 shadow-sm hover:shadow-md"
                                 onClick={(e) => {
                                   e.stopPropagation();

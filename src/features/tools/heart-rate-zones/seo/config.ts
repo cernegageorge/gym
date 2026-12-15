@@ -9,6 +9,28 @@ export const HEART_RATE_ZONES_SEO: Record<
     keywords: string[];
   }
 > = {
+  ro: {
+    title: "Află zonele de puls ideale pentru antrenamentele tale",
+    description:
+      "Calculează-ți gratuit zonele de puls pentru antrenament. Formula de bază și formula Karvonen, tabel pe vârste și un ghid complet ca să-ți optimizezi antrenamentele cardio.",
+    keywords: [
+      "calculator zone de puls",
+      "zone de puls",
+      "puls țintă",
+      "frecvența cardiacă maximă",
+      "zone de antrenament",
+      "zona VO2 max",
+      "zona anaerobă",
+      "zona aerobă",
+      "zona de ardere a grăsimilor",
+      "formula Karvonen",
+      "antrenament după puls",
+      "calculator puls maxim",
+      "zone cardio",
+      "calculator fitness",
+      "puls în funcție de vârstă",
+    ],
+  },
   en: {
     title: "Discover your ideal heart rate training zones for optimal workouts",
     description:

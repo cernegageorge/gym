@@ -92,7 +92,7 @@ export default function LeaderboardPage() {
                 </div>
               </div>
               <h3 className="font-medium text-sm mt-4">{topThree[1].userName}</h3>
-              <p className="text-xs text-base-content/60">{topThree[1].totalWorkouts} {t("leaderboard.workouts")}</p>
+              <p className="text-xs text-base-content/60">{t("leaderboard.workouts_count", { count: topThree[1].totalWorkouts })}</p>
             </div>
 
             {/* 1st Place */}
@@ -114,7 +114,7 @@ export default function LeaderboardPage() {
                 </div>
               </div>
               <h3 className="font-medium text-base mt-4">{topThree[0].userName}</h3>
-              <p className="text-sm text-base-content/60">{topThree[0].totalWorkouts} {t("leaderboard.workouts")}</p>
+              <p className="text-sm text-base-content/60">{t("leaderboard.workouts_count", { count: topThree[0].totalWorkouts })}</p>
             </div>
 
             {/* 3rd Place */}
@@ -135,7 +135,7 @@ export default function LeaderboardPage() {
                 </div>
               </div>
               <h3 className="font-medium text-sm mt-4">{topThree[2].userName}</h3>
-              <p className="text-xs text-base-content/60">{topThree[2].totalWorkouts} {t("leaderboard.workouts")}</p>
+              <p className="text-xs text-base-content/60">{t("leaderboard.workouts_count", { count: topThree[2].totalWorkouts })}</p>
             </div>
           </div>
         )}

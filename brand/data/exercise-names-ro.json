@@ -1,0 +1,4452 @@
+[
+  {
+    "slugEn": "3-4-sit-up",
+    "en": "3/4 Sit-Up",
+    "ro": "Ridicări de trunchi 3/4"
+  },
+  {
+    "slugEn": "90-90-hamstring",
+    "en": "90/90 Hamstring",
+    "ro": "Stretching pentru femurali 90/90"
+  },
+  {
+    "slugEn": "ab-crunch-machine",
+    "en": "Ab Crunch Machine",
+    "ro": "Abdomene la aparat"
+  },
+  {
+    "slugEn": "ab-roller",
+    "en": "Ab Roller",
+    "ro": "Roata pentru abdomen (ab roller)"
+  },
+  {
+    "slugEn": "adductor",
+    "en": "Adductor",
+    "ro": "Masaj cu rola pentru adductori"
+  },
+  {
+    "slugEn": "adductor-groin",
+    "en": "Adductor/Groin",
+    "ro": "Stretching pentru adductori și zona inghinală"
+  },
+  {
+    "slugEn": "advanced-kettlebell-windmill",
+    "en": "Advanced Kettlebell Windmill",
+    "ro": "Moara de vânt avansată cu kettlebell"
+  },
+  {
+    "slugEn": "air-bike",
+    "en": "Air Bike",
+    "ro": "Abdomene bicicletă"
+  },
+  {
+    "slugEn": "all-fours-quad-stretch",
+    "en": "All Fours Quad Stretch",
+    "ro": "Stretching pentru cvadricepși din patru labe"
+  },
+  {
+    "slugEn": "alternate-hammer-curl",
+    "en": "Alternate Hammer Curl",
+    "ro": "Flexii ciocan alternative cu gantere"
+  },
+  {
+    "slugEn": "alternate-heel-touchers",
+    "en": "Alternate Heel Touchers",
+    "ro": "Atingeri alternative ale călcâielor"
+  },
+  {
+    "slugEn": "alternate-incline-dumbbell-curl",
+    "en": "Alternate Incline Dumbbell Curl",
+    "ro": "Flexii alternative cu gantere pe banca înclinată"
+  },
+  {
+    "slugEn": "alternate-leg-diagonal-bound",
+    "en": "Alternate Leg Diagonal Bound",
+    "ro": "Salturi în diagonală, alternând picioarele"
+  },
+  {
+    "slugEn": "alternating-cable-shoulder-press",
+    "en": "Alternating Cable Shoulder Press",
+    "ro": "Împins pentru umeri alternativ la scripete"
+  },
+  {
+    "slugEn": "alternating-deltoid-raise",
+    "en": "Alternating Deltoid Raise",
+    "ro": "Ridicări alternative pentru deltoizi cu gantere"
+  },
+  {
+    "slugEn": "alternating-floor-press",
+    "en": "Alternating Floor Press",
+    "ro": "Împins alternativ de la sol cu kettlebell"
+  },
+  {
+    "slugEn": "alternating-hang-clean",
+    "en": "Alternating Hang Clean",
+    "ro": "Clean alternativ din atârnare cu kettlebell"
+  },
+  {
+    "slugEn": "alternating-kettlebell-press",
+    "en": "Alternating Kettlebell Press",
+    "ro": "Împins alternativ deasupra capului cu kettlebell"
+  },
+  {
+    "slugEn": "alternating-kettlebell-row",
+    "en": "Alternating Kettlebell Row",
+    "ro": "Ramat alternativ cu kettlebell"
+  },
+  {
+    "slugEn": "alternating-renegade-row",
+    "en": "Alternating Renegade Row",
+    "ro": "Ramat din planșă alternativ cu kettlebell (renegade row)"
+  },
+  {
+    "slugEn": "ankle-circles",
+    "en": "Ankle Circles",
+    "ro": "Rotații ale gleznelor"
+  },
+  {
+    "slugEn": "ankle-on-the-knee",
+    "en": "Ankle On The Knee",
+    "ro": "Stretching pentru fesieri cu glezna pe genunchi"
+  },
+  {
+    "slugEn": "anterior-tibialis-smr",
+    "en": "Anterior Tibialis-SMR",
+    "ro": "Automasaj pentru tibialul anterior (SMR)"
+  },
+  {
+    "slugEn": "anti-gravity-press",
+    "en": "Anti-Gravity Press",
+    "ro": "Împins antigravitațional cu bara"
+  },
+  {
+    "slugEn": "aqua-jogging",
+    "en": "Aqua Jogging",
+    "ro": "Alergare în apă (aqua jogging)"
+  },
+  {
+    "slugEn": "arm-circles",
+    "en": "Arm Circles",
+    "ro": "Rotații ale brațelor"
+  },
+  {
+    "slugEn": "arnold-dumbbell-press",
+    "en": "Arnold Dumbbell Press",
+    "ro": "Împins Arnold cu gantere"
+  },
+  {
+    "slugEn": "around-the-worlds",
+    "en": "Around The Worlds",
+    "ro": "Cercuri cu gantere din culcat (around the world)"
+  },
+  {
+    "slugEn": "atlas-stone-trainer",
+    "en": "Atlas Stone Trainer",
+    "ro": "Ridicarea pietrei Atlas la simulator"
+  },
+  {
+    "slugEn": "atlas-stones",
+    "en": "Atlas Stones",
+    "ro": "Ridicarea pietrelor Atlas"
+  },
+  {
+    "slugEn": "axle-deadlift",
+    "en": "Axle Deadlift",
+    "ro": "Îndreptări cu bara groasă (axle)"
+  },
+  {
+    "slugEn": "back-flyes-with-bands",
+    "en": "Back Flyes - With Bands",
+    "ro": "Fluturări inverse cu bandă elastică"
+  },
+  {
+    "slugEn": "backward-drag",
+    "en": "Backward Drag",
+    "ro": "Tras sania înapoi"
+  },
+  {
+    "slugEn": "backward-medicine-ball-throw",
+    "en": "Backward Medicine Ball Throw",
+    "ro": "Aruncare înapoi cu mingea medicinală"
+  },
+  {
+    "slugEn": "balance-board",
+    "en": "Balance Board",
+    "ro": "Echilibru pe placa de balans"
+  },
+  {
+    "slugEn": "ball-leg-curl",
+    "en": "Ball Leg Curl",
+    "ro": "Flexii pentru femurali pe minge de fitness"
+  },
+  {
+    "slugEn": "band-assisted-pull-up",
+    "en": "Band Assisted Pull-Up",
+    "ro": "Tracțiuni asistate cu bandă elastică"
+  },
+  {
+    "slugEn": "band-good-morning",
+    "en": "Band Good Morning",
+    "ro": "Good morning cu bandă elastică"
+  },
+  {
+    "slugEn": "band-good-morning-pull-through",
+    "en": "Band Good Morning (Pull Through)",
+    "ro": "Good morning cu bandă elastică (pull through)"
+  },
+  {
+    "slugEn": "band-hip-adductions",
+    "en": "Band Hip Adductions",
+    "ro": "Adducții de șold cu bandă elastică"
+  },
+  {
+    "slugEn": "band-pull-apart",
+    "en": "Band Pull Apart",
+    "ro": "Depărtări cu bandă elastică (pull apart)"
+  },
+  {
+    "slugEn": "band-skull-crusher",
+    "en": "Band Skull Crusher",
+    "ro": "Extensii franceze cu bandă elastică"
+  },
+  {
+    "slugEn": "barbell-ab-rollout",
+    "en": "Barbell Ab Rollout",
+    "ro": "Rulări pentru abdomen cu bara (rollout)"
+  },
+  {
+    "slugEn": "barbell-ab-rollout-on-knees",
+    "en": "Barbell Ab Rollout - On Knees",
+    "ro": "Rulări pentru abdomen cu bara, din genunchi"
+  },
+  {
+    "slugEn": "barbell-bench-press-medium-grip",
+    "en": "Barbell Bench Press - Medium Grip",
+    "ro": "Împins la piept cu bara (bench press), priză medie"
+  },
+  {
+    "slugEn": "barbell-curl",
+    "en": "Barbell Curl",
+    "ro": "Flexii cu bara (curl)"
+  },
+  {
+    "slugEn": "barbell-curls-lying-against-an-incline",
+    "en": "Barbell Curls Lying Against An Incline",
+    "ro": "Flexii cu bara culcat pe banca înclinată"
+  },
+  {
+    "slugEn": "barbell-deadlift",
+    "en": "Barbell Deadlift",
+    "ro": "Îndreptări cu bara (deadlift)"
+  },
+  {
+    "slugEn": "barbell-full-squat",
+    "en": "Barbell Full Squat",
+    "ro": "Genuflexiuni complete cu bara (squat)"
+  },
+  {
+    "slugEn": "barbell-glute-bridge",
+    "en": "Barbell Glute Bridge",
+    "ro": "Pod pentru fesieri cu bara"
+  },
+  {
+    "slugEn": "barbell-guillotine-bench-press",
+    "en": "Barbell Guillotine Bench Press",
+    "ro": "Împins la piept cu bara la gât (ghilotină)"
+  },
+  {
+    "slugEn": "barbell-hack-squat",
+    "en": "Barbell Hack Squat",
+    "ro": "Genuflexiuni hack cu bara în spatele picioarelor"
+  },
+  {
+    "slugEn": "barbell-hip-thrust",
+    "en": "Barbell Hip Thrust",
+    "ro": "Împins din șold cu bara (hip thrust)"
+  },
+  {
+    "slugEn": "barbell-incline-bench-press-medium-grip",
+    "en": "Barbell Incline Bench Press - Medium Grip",
+    "ro": "Împins înclinat cu bara, priză medie"
+  },
+  {
+    "slugEn": "barbell-incline-shoulder-raise",
+    "en": "Barbell Incline Shoulder Raise",
+    "ro": "Ridicări ale umerilor cu bara pe banca înclinată"
+  },
+  {
+    "slugEn": "barbell-lunge",
+    "en": "Barbell Lunge",
+    "ro": "Fandări cu bara"
+  },
+  {
+    "slugEn": "barbell-rear-delt-row",
+    "en": "Barbell Rear Delt Row",
+    "ro": "Ramat cu bara pentru deltoidul posterior"
+  },
+  {
+    "slugEn": "barbell-rollout-from-bench",
+    "en": "Barbell Rollout from Bench",
+    "ro": "Rulări pentru abdomen cu bara, de pe bancă"
+  },
+  {
+    "slugEn": "barbell-seated-calf-raise",
+    "en": "Barbell Seated Calf Raise",
+    "ro": "Ridicări pe vârfuri așezat cu bara"
+  },
+  {
+    "slugEn": "barbell-shoulder-press",
+    "en": "Barbell Shoulder Press",
+    "ro": "Împins pentru umeri cu bara"
+  },
+  {
+    "slugEn": "barbell-shrug",
+    "en": "Barbell Shrug",
+    "ro": "Ridicări de umeri cu bara (shrugs)"
+  },
+  {
+    "slugEn": "barbell-shrug-behind-the-back",
+    "en": "Barbell Shrug Behind The Back",
+    "ro": "Ridicări de umeri cu bara la spate"
+  },
+  {
+    "slugEn": "barbell-side-bend",
+    "en": "Barbell Side Bend",
+    "ro": "Aplecări laterale cu bara"
+  },
+  {
+    "slugEn": "barbell-side-split-squat",
+    "en": "Barbell Side Split Squat",
+    "ro": "Genuflexiuni laterale cu bara"
+  },
+  {
+    "slugEn": "barbell-squat",
+    "en": "Barbell Squat",
+    "ro": "Genuflexiuni cu bara (squat)"
+  },
+  {
+    "slugEn": "barbell-squat-to-a-bench",
+    "en": "Barbell Squat To A Bench",
+    "ro": "Genuflexiuni cu bara până la bancă"
+  },
+  {
+    "slugEn": "barbell-step-ups",
+    "en": "Barbell Step Ups",
+    "ro": "Urcări pe bancă cu bara (step-up)"
+  },
+  {
+    "slugEn": "barbell-walking-lunge",
+    "en": "Barbell Walking Lunge",
+    "ro": "Fandări din mers cu bara"
+  },
+  {
+    "slugEn": "battling-ropes",
+    "en": "Battling Ropes",
+    "ro": "Frânghii ondulatorii (battle ropes)"
+  },
+  {
+    "slugEn": "bear-crawl-sled-drags",
+    "en": "Bear Crawl Sled Drags",
+    "ro": "Tras sania în mers de urs"
+  },
+  {
+    "slugEn": "behind-head-chest-stretch",
+    "en": "Behind Head Chest Stretch",
+    "ro": "Stretching pentru piept cu mâinile la ceafă"
+  },
+  {
+    "slugEn": "bench-dips",
+    "en": "Bench Dips",
+    "ro": "Flotări la bancă pentru triceps (dips)"
+  },
+  {
+    "slugEn": "bench-jump",
+    "en": "Bench Jump",
+    "ro": "Sărituri peste bancă"
+  },
+  {
+    "slugEn": "bench-press-powerlifting",
+    "en": "Bench Press - Powerlifting",
+    "ro": "Împins la piept cu bara, stil powerlifting"
+  },
+  {
+    "slugEn": "bench-press-with-bands",
+    "en": "Bench Press - With Bands",
+    "ro": "Împins la piept cu benzi elastice"
+  },
+  {
+    "slugEn": "bench-press-with-chains",
+    "en": "Bench Press with Chains",
+    "ro": "Împins la piept cu bara și lanțuri"
+  },
+  {
+    "slugEn": "bench-sprint",
+    "en": "Bench Sprint",
+    "ro": "Urcări rapide pe bancă (bench sprint)"
+  },
+  {
+    "slugEn": "bent-arm-barbell-pullover",
+    "en": "Bent-Arm Barbell Pullover",
+    "ro": "Pullover cu bara, cu brațele îndoite"
+  },
+  {
+    "slugEn": "bent-arm-dumbbell-pullover",
+    "en": "Bent-Arm Dumbbell Pullover",
+    "ro": "Pullover cu ganteră, cu brațele îndoite"
+  },
+  {
+    "slugEn": "bent-knee-hip-raise",
+    "en": "Bent-Knee Hip Raise",
+    "ro": "Ridicări de bazin cu genunchii îndoiți"
+  },
+  {
+    "slugEn": "bent-over-barbell-row",
+    "en": "Bent Over Barbell Row",
+    "ro": "Ramat aplecat cu bara"
+  },
+  {
+    "slugEn": "bent-over-dumbbell-rear-delt-raise-with-head-on-bench",
+    "en": "Bent Over Dumbbell Rear Delt Raise With Head On Bench",
+    "ro": "Ridicări pentru deltoidul posterior cu gantere, fruntea pe bancă"
+  },
+  {
+    "slugEn": "bent-over-low-pulley-side-lateral",
+    "en": "Bent Over Low-Pulley Side Lateral",
+    "ro": "Ridicări laterale aplecat la scripetele de jos"
+  },
+  {
+    "slugEn": "bent-over-one-arm-long-bar-row",
+    "en": "Bent Over One-Arm Long Bar Row",
+    "ro": "Ramat aplecat cu o mână la landmine"
+  },
+  {
+    "slugEn": "bent-over-two-arm-long-bar-row",
+    "en": "Bent Over Two-Arm Long Bar Row",
+    "ro": "Ramat aplecat cu ambele mâini la landmine"
+  },
+  {
+    "slugEn": "bent-over-two-dumbbell-row",
+    "en": "Bent Over Two-Dumbbell Row",
+    "ro": "Ramat aplecat cu două gantere"
+  },
+  {
+    "slugEn": "bent-over-two-dumbbell-row-with-palms-in",
+    "en": "Bent Over Two-Dumbbell Row With Palms In",
+    "ro": "Ramat aplecat cu două gantere, priză neutră"
+  },
+  {
+    "slugEn": "bent-press",
+    "en": "Bent Press",
+    "ro": "Bent press cu kettlebell"
+  },
+  {
+    "slugEn": "bicycling",
+    "en": "Bicycling",
+    "ro": "Ciclism"
+  },
+  {
+    "slugEn": "bicycling-stationary",
+    "en": "Bicycling, Stationary",
+    "ro": "Bicicletă staționară"
+  },
+  {
+    "slugEn": "board-press",
+    "en": "Board Press",
+    "ro": "Împins la piept pe placă (board press)"
+  },
+  {
+    "slugEn": "body-up",
+    "en": "Body-Up",
+    "ro": "Ridicări din antebrațe în palme (body-up)"
+  },
+  {
+    "slugEn": "body-tricep-press",
+    "en": "Body Tricep Press",
+    "ro": "Împins pentru triceps cu greutatea corpului"
+  },
+  {
+    "slugEn": "bodyweight-flyes",
+    "en": "Bodyweight Flyes",
+    "ro": "Fluturări cu greutatea corpului"
+  },
+  {
+    "slugEn": "bodyweight-mid-row",
+    "en": "Bodyweight Mid Row",
+    "ro": "Ramat cu greutatea corpului"
+  },
+  {
+    "slugEn": "bodyweight-squat",
+    "en": "Bodyweight Squat",
+    "ro": "Genuflexiuni cu greutatea corpului"
+  },
+  {
+    "slugEn": "bodyweight-walking-lunge",
+    "en": "Bodyweight Walking Lunge",
+    "ro": "Fandări din mers cu greutatea corpului"
+  },
+  {
+    "slugEn": "bosu-ball-cable-crunch-with-side-bends",
+    "en": "Bosu Ball Cable Crunch With Side Bends",
+    "ro": "Abdomene la scripete pe Bosu, cu aplecări laterale"
+  },
+  {
+    "slugEn": "bottoms-up-clean-from-the-hang-position",
+    "en": "Bottoms-Up Clean From The Hang Position",
+    "ro": "Clean bottoms-up cu kettlebell din atârnare"
+  },
+  {
+    "slugEn": "bottoms-up",
+    "en": "Bottoms Up",
+    "ro": "Abdomene inverse (bottoms up)"
+  },
+  {
+    "slugEn": "box-jump-multiple-response",
+    "en": "Box Jump (Multiple Response)",
+    "ro": "Sărituri pe ladă (box jump), repetate"
+  },
+  {
+    "slugEn": "box-skip",
+    "en": "Box Skip",
+    "ro": "Sărituri alternative pe ladă (box skip)"
+  },
+  {
+    "slugEn": "box-squat",
+    "en": "Box Squat",
+    "ro": "Genuflexiuni pe ladă (box squat)"
+  },
+  {
+    "slugEn": "box-squat-with-bands",
+    "en": "Box Squat with Bands",
+    "ro": "Genuflexiuni pe ladă cu benzi elastice"
+  },
+  {
+    "slugEn": "box-squat-with-chains",
+    "en": "Box Squat with Chains",
+    "ro": "Genuflexiuni pe ladă cu lanțuri"
+  },
+  {
+    "slugEn": "brachialis-smr",
+    "en": "Brachialis-SMR",
+    "ro": "Masaj cu rola pentru brahial"
+  },
+  {
+    "slugEn": "bradford-rocky-presses",
+    "en": "Bradford/Rocky Presses",
+    "ro": "Împins Bradford (Rocky)"
+  },
+  {
+    "slugEn": "burpees",
+    "en": "Burpees",
+    "ro": "Burpees"
+  },
+  {
+    "slugEn": "butt-ups",
+    "en": "Butt-Ups",
+    "ro": "Ridicări de bazin din planșă (butt-ups)"
+  },
+  {
+    "slugEn": "butt-lift-bridge",
+    "en": "Butt Lift (Bridge)",
+    "ro": "Pod pentru fesieri (ridicări de bazin)"
+  },
+  {
+    "slugEn": "butterfly",
+    "en": "Butterfly",
+    "ro": "Fluturări la aparat (pec deck)"
+  },
+  {
+    "slugEn": "cable-chest-press",
+    "en": "Cable Chest Press",
+    "ro": "Împins la piept la scripete"
+  },
+  {
+    "slugEn": "cable-crossover",
+    "en": "Cable Crossover",
+    "ro": "Fluturări la scripete (crossover)"
+  },
+  {
+    "slugEn": "cable-crunch",
+    "en": "Cable Crunch",
+    "ro": "Abdomene la scripete"
+  },
+  {
+    "slugEn": "cable-deadlifts",
+    "en": "Cable Deadlifts",
+    "ro": "Îndreptări la scripete"
+  },
+  {
+    "slugEn": "cable-hammer-curls-rope-attachment",
+    "en": "Cable Hammer Curls - Rope Attachment",
+    "ro": "Flexii ciocan la scripete cu frânghie"
+  },
+  {
+    "slugEn": "cable-hip-adduction",
+    "en": "Cable Hip Adduction",
+    "ro": "Adducții de șold la scripete"
+  },
+  {
+    "slugEn": "cable-incline-pushdown",
+    "en": "Cable Incline Pushdown",
+    "ro": "Tras cu brațele întinse la scripete, pe banca înclinată"
+  },
+  {
+    "slugEn": "cable-incline-triceps-extension",
+    "en": "Cable Incline Triceps Extension",
+    "ro": "Extensii pentru triceps la scripete pe banca înclinată"
+  },
+  {
+    "slugEn": "cable-internal-rotation",
+    "en": "Cable Internal Rotation",
+    "ro": "Rotații interne la scripete"
+  },
+  {
+    "slugEn": "cable-iron-cross",
+    "en": "Cable Iron Cross",
+    "ro": "Cruce de fier la scripete"
+  },
+  {
+    "slugEn": "cable-judo-flip",
+    "en": "Cable Judo Flip",
+    "ro": "Răsucire tip judo la scripete"
+  },
+  {
+    "slugEn": "cable-lying-triceps-extension",
+    "en": "Cable Lying Triceps Extension",
+    "ro": "Extensii pentru triceps culcat la scripete"
+  },
+  {
+    "slugEn": "cable-one-arm-tricep-extension",
+    "en": "Cable One Arm Tricep Extension",
+    "ro": "Extensii pentru triceps la scripete, cu o mână"
+  },
+  {
+    "slugEn": "cable-preacher-curl",
+    "en": "Cable Preacher Curl",
+    "ro": "Flexii la banca Scott la scripete"
+  },
+  {
+    "slugEn": "cable-rear-delt-fly",
+    "en": "Cable Rear Delt Fly",
+    "ro": "Fluturări inverse la scripete"
+  },
+  {
+    "slugEn": "cable-reverse-crunch",
+    "en": "Cable Reverse Crunch",
+    "ro": "Abdomene inverse la scripete"
+  },
+  {
+    "slugEn": "cable-rope-overhead-triceps-extension",
+    "en": "Cable Rope Overhead Triceps Extension",
+    "ro": "Extensii pentru triceps deasupra capului la scripete cu frânghie"
+  },
+  {
+    "slugEn": "cable-rope-rear-delt-rows",
+    "en": "Cable Rope Rear-Delt Rows",
+    "ro": "Ramat pentru deltoidul posterior la scripete cu frânghie"
+  },
+  {
+    "slugEn": "cable-russian-twists",
+    "en": "Cable Russian Twists",
+    "ro": "Răsuciri rusești la scripete"
+  },
+  {
+    "slugEn": "cable-seated-crunch",
+    "en": "Cable Seated Crunch",
+    "ro": "Abdomene așezat la scripete"
+  },
+  {
+    "slugEn": "cable-seated-lateral-raise",
+    "en": "Cable Seated Lateral Raise",
+    "ro": "Ridicări laterale așezat la scripete"
+  },
+  {
+    "slugEn": "cable-shoulder-press",
+    "en": "Cable Shoulder Press",
+    "ro": "Împins pentru umeri la scripete"
+  },
+  {
+    "slugEn": "cable-shrugs",
+    "en": "Cable Shrugs",
+    "ro": "Ridicări de umeri la scripete"
+  },
+  {
+    "slugEn": "cable-wrist-curl",
+    "en": "Cable Wrist Curl",
+    "ro": "Flexii din încheietură la scripete"
+  },
+  {
+    "slugEn": "calf-machine-shoulder-shrug",
+    "en": "Calf-Machine Shoulder Shrug",
+    "ro": "Ridicări de umeri la aparatul pentru gambe"
+  },
+  {
+    "slugEn": "calf-press",
+    "en": "Calf Press",
+    "ro": "Împins pe vârfuri la aparat"
+  },
+  {
+    "slugEn": "calf-press-on-the-leg-press-machine",
+    "en": "Calf Press On The Leg Press Machine",
+    "ro": "Împins pe vârfuri la presa pentru picioare"
+  },
+  {
+    "slugEn": "calf-raise-on-a-dumbbell",
+    "en": "Calf Raise On A Dumbbell",
+    "ro": "Ridicări pe vârfuri pe o ganteră"
+  },
+  {
+    "slugEn": "calf-raises-with-bands",
+    "en": "Calf Raises - With Bands",
+    "ro": "Ridicări pe vârfuri cu bandă elastică"
+  },
+  {
+    "slugEn": "calf-stretch-elbows-against-wall",
+    "en": "Calf Stretch Elbows Against Wall",
+    "ro": "Stretching pentru gambe cu coatele pe perete"
+  },
+  {
+    "slugEn": "calf-stretch-hands-against-wall",
+    "en": "Calf Stretch Hands Against Wall",
+    "ro": "Stretching pentru gambe cu palmele pe perete"
+  },
+  {
+    "slugEn": "calves-smr",
+    "en": "Calves-SMR",
+    "ro": "Masaj cu rola pentru gambe"
+  },
+  {
+    "slugEn": "car-deadlift",
+    "en": "Car Deadlift",
+    "ro": "Îndreptări cu mașina (strongman)"
+  },
+  {
+    "slugEn": "car-drivers",
+    "en": "Car Drivers",
+    "ro": "Rotiri tip volan cu discul"
+  },
+  {
+    "slugEn": "carioca-quick-step",
+    "en": "Carioca Quick Step",
+    "ro": "Pași încrucișați rapizi (carioca)"
+  },
+  {
+    "slugEn": "cat-stretch",
+    "en": "Cat Stretch",
+    "ro": "Întindere pisica"
+  },
+  {
+    "slugEn": "catch-and-overhead-throw",
+    "en": "Catch and Overhead Throw",
+    "ro": "Prindere și aruncare deasupra capului cu mingea medicinală"
+  },
+  {
+    "slugEn": "chain-handle-extension",
+    "en": "Chain Handle Extension",
+    "ro": "Extensii pentru triceps cu lanțuri"
+  },
+  {
+    "slugEn": "chain-press",
+    "en": "Chain Press",
+    "ro": "Împins la piept cu lanțuri"
+  },
+  {
+    "slugEn": "chair-leg-extended-stretch",
+    "en": "Chair Leg Extended Stretch",
+    "ro": "Întindere pe scaun cu piciorul întins"
+  },
+  {
+    "slugEn": "chair-lower-back-stretch",
+    "en": "Chair Lower Back Stretch",
+    "ro": "Stretching pentru zona lombară pe scaun"
+  },
+  {
+    "slugEn": "chair-squat",
+    "en": "Chair Squat",
+    "ro": "Genuflexiuni până la scaun"
+  },
+  {
+    "slugEn": "chair-upper-body-stretch",
+    "en": "Chair Upper Body Stretch",
+    "ro": "Întinderea trunchiului pe scaun"
+  },
+  {
+    "slugEn": "chest-and-front-of-shoulder-stretch",
+    "en": "Chest And Front Of Shoulder Stretch",
+    "ro": "Stretching pentru piept și umeri"
+  },
+  {
+    "slugEn": "chest-push-from-3-point-stance",
+    "en": "Chest Push from 3 point stance",
+    "ro": "Împins de la piept cu mingea medicinală din 3 sprijinuri"
+  },
+  {
+    "slugEn": "chest-push-multiple-response",
+    "en": "Chest Push (multiple response)",
+    "ro": "Împins de la piept cu mingea medicinală, repetat"
+  },
+  {
+    "slugEn": "chest-push-single-response",
+    "en": "Chest Push (single response)",
+    "ro": "Împins de la piept cu mingea medicinală, o repetare"
+  },
+  {
+    "slugEn": "chest-push-with-run-release",
+    "en": "Chest Push with Run Release",
+    "ro": "Împins de la piept cu mingea medicinală și sprint"
+  },
+  {
+    "slugEn": "chest-stretch-on-stability-ball",
+    "en": "Chest Stretch on Stability Ball",
+    "ro": "Stretching pentru piept pe minge de fitness"
+  },
+  {
+    "slugEn": "child-s-pose",
+    "en": "Child's Pose",
+    "ro": "Poziția copilului"
+  },
+  {
+    "slugEn": "chin-up",
+    "en": "Chin-Up",
+    "ro": "Tracțiuni cu priză inversă (chin-up)"
+  },
+  {
+    "slugEn": "chin-to-chest-stretch",
+    "en": "Chin To Chest Stretch",
+    "ro": "Întindere cu bărbia în piept"
+  },
+  {
+    "slugEn": "circus-bell",
+    "en": "Circus Bell",
+    "ro": "Ridicarea ganterei de circ (circus bell)"
+  },
+  {
+    "slugEn": "clean",
+    "en": "Clean",
+    "ro": "Clean (ridicare la piept)"
+  },
+  {
+    "slugEn": "clean-deadlift",
+    "en": "Clean Deadlift",
+    "ro": "Îndreptări de clean"
+  },
+  {
+    "slugEn": "clean-pull",
+    "en": "Clean Pull",
+    "ro": "Tracțiune de clean (clean pull)"
+  },
+  {
+    "slugEn": "clean-shrug",
+    "en": "Clean Shrug",
+    "ro": "Ridicări de umeri de clean"
+  },
+  {
+    "slugEn": "clean-and-jerk",
+    "en": "Clean and Jerk",
+    "ro": "Aruncat (clean and jerk)"
+  },
+  {
+    "slugEn": "clean-and-press",
+    "en": "Clean and Press",
+    "ro": "Clean și împins deasupra capului"
+  },
+  {
+    "slugEn": "clean-from-blocks",
+    "en": "Clean from Blocks",
+    "ro": "Clean din blocuri"
+  },
+  {
+    "slugEn": "clock-push-up",
+    "en": "Clock Push-Up",
+    "ro": "Flotări ceas"
+  },
+  {
+    "slugEn": "close-grip-barbell-bench-press",
+    "en": "Close-Grip Barbell Bench Press",
+    "ro": "Împins la piept cu bara, priză îngustă"
+  },
+  {
+    "slugEn": "close-grip-dumbbell-press",
+    "en": "Close-Grip Dumbbell Press",
+    "ro": "Împins cu gantere, priză îngustă"
+  },
+  {
+    "slugEn": "close-grip-ez-bar-curl-with-band",
+    "en": "Close-Grip EZ-Bar Curl with Band",
+    "ro": "Flexii cu bara EZ și bandă elastică, priză îngustă"
+  },
+  {
+    "slugEn": "close-grip-ez-bar-press",
+    "en": "Close-Grip EZ-Bar Press",
+    "ro": "Împins la piept cu bara EZ, priză îngustă"
+  },
+  {
+    "slugEn": "close-grip-ez-bar-curl",
+    "en": "Close-Grip EZ Bar Curl",
+    "ro": "Flexii cu bara EZ, priză îngustă"
+  },
+  {
+    "slugEn": "close-grip-front-lat-pulldown",
+    "en": "Close-Grip Front Lat Pulldown",
+    "ro": "Tras la helcometru la piept, priză îngustă"
+  },
+  {
+    "slugEn": "close-grip-push-up-off-of-a-dumbbell",
+    "en": "Close-Grip Push-Up off of a Dumbbell",
+    "ro": "Flotări pe o ganteră, priză îngustă"
+  },
+  {
+    "slugEn": "close-grip-standing-barbell-curl",
+    "en": "Close-Grip Standing Barbell Curl",
+    "ro": "Flexii cu bara din picioare, priză îngustă"
+  },
+  {
+    "slugEn": "cocoons",
+    "en": "Cocoons",
+    "ro": "Abdomene cocon"
+  },
+  {
+    "slugEn": "conan-s-wheel",
+    "en": "Conan's Wheel",
+    "ro": "Roata lui Conan (strongman)"
+  },
+  {
+    "slugEn": "concentration-curls",
+    "en": "Concentration Curls",
+    "ro": "Flexii concentrate cu ganteră"
+  },
+  {
+    "slugEn": "cross-body-crunch",
+    "en": "Cross-Body Crunch",
+    "ro": "Abdomene încrucișate"
+  },
+  {
+    "slugEn": "cross-body-hammer-curl",
+    "en": "Cross Body Hammer Curl",
+    "ro": "Flexii ciocan peste piept cu gantere"
+  },
+  {
+    "slugEn": "cross-over-with-bands",
+    "en": "Cross Over - With Bands",
+    "ro": "Fluturări cu bandă elastică (crossover)"
+  },
+  {
+    "slugEn": "crossover-reverse-lunge",
+    "en": "Crossover Reverse Lunge",
+    "ro": "Fandări înapoi încrucișate"
+  },
+  {
+    "slugEn": "crucifix",
+    "en": "Crucifix",
+    "ro": "Crucifix cu brațele întinse lateral"
+  },
+  {
+    "slugEn": "crunch-hands-overhead",
+    "en": "Crunch - Hands Overhead",
+    "ro": "Abdomene cu brațele deasupra capului"
+  },
+  {
+    "slugEn": "crunch-legs-on-exercise-ball",
+    "en": "Crunch - Legs On Exercise Ball",
+    "ro": "Abdomene cu picioarele pe minge de fitness"
+  },
+  {
+    "slugEn": "crunches",
+    "en": "Crunches",
+    "ro": "Abdomene (crunch)"
+  },
+  {
+    "slugEn": "cuban-press",
+    "en": "Cuban Press",
+    "ro": "Împins cubanez cu gantere"
+  },
+  {
+    "slugEn": "dancer-s-stretch",
+    "en": "Dancer's Stretch",
+    "ro": "Întinderea dansatorului"
+  },
+  {
+    "slugEn": "dead-bug",
+    "en": "Dead Bug",
+    "ro": "Dead bug (gândacul)"
+  },
+  {
+    "slugEn": "deadlift-with-bands",
+    "en": "Deadlift with Bands",
+    "ro": "Îndreptări cu benzi elastice"
+  },
+  {
+    "slugEn": "deadlift-with-chains",
+    "en": "Deadlift with Chains",
+    "ro": "Îndreptări cu lanțuri"
+  },
+  {
+    "slugEn": "decline-barbell-bench-press",
+    "en": "Decline Barbell Bench Press",
+    "ro": "Împins declinat cu bara"
+  },
+  {
+    "slugEn": "decline-close-grip-bench-to-skull-crusher",
+    "en": "Decline Close-Grip Bench To Skull Crusher",
+    "ro": "Împins declinat priză îngustă și extensii franceze"
+  },
+  {
+    "slugEn": "decline-crunch",
+    "en": "Decline Crunch",
+    "ro": "Abdomene pe banca declinată"
+  },
+  {
+    "slugEn": "decline-dumbbell-bench-press",
+    "en": "Decline Dumbbell Bench Press",
+    "ro": "Împins declinat cu gantere"
+  },
+  {
+    "slugEn": "decline-dumbbell-flyes",
+    "en": "Decline Dumbbell Flyes",
+    "ro": "Fluturări cu gantere pe banca declinată"
+  },
+  {
+    "slugEn": "decline-dumbbell-triceps-extension",
+    "en": "Decline Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu gantere pe banca declinată"
+  },
+  {
+    "slugEn": "decline-ez-bar-triceps-extension",
+    "en": "Decline EZ Bar Triceps Extension",
+    "ro": "Extensii pentru triceps cu bara EZ pe banca declinată"
+  },
+  {
+    "slugEn": "decline-oblique-crunch",
+    "en": "Decline Oblique Crunch",
+    "ro": "Abdomene oblice pe banca declinată"
+  },
+  {
+    "slugEn": "decline-push-up",
+    "en": "Decline Push-Up",
+    "ro": "Flotări declinate"
+  },
+  {
+    "slugEn": "decline-reverse-crunch",
+    "en": "Decline Reverse Crunch",
+    "ro": "Abdomene inverse pe banca declinată"
+  },
+  {
+    "slugEn": "decline-smith-press",
+    "en": "Decline Smith Press",
+    "ro": "Împins declinat la aparatul Smith"
+  },
+  {
+    "slugEn": "deficit-deadlift",
+    "en": "Deficit Deadlift",
+    "ro": "Îndreptări din deficit"
+  },
+  {
+    "slugEn": "depth-jump-leap",
+    "en": "Depth Jump Leap",
+    "ro": "Săritură în adâncime cu salt"
+  },
+  {
+    "slugEn": "dip-machine",
+    "en": "Dip Machine",
+    "ro": "Flotări la paralele la aparat"
+  },
+  {
+    "slugEn": "dips-chest-version",
+    "en": "Dips - Chest Version",
+    "ro": "Flotări la paralele (dips) pentru piept"
+  },
+  {
+    "slugEn": "dips-triceps-version",
+    "en": "Dips - Triceps Version",
+    "ro": "Flotări la paralele (dips) pentru triceps"
+  },
+  {
+    "slugEn": "donkey-calf-raises",
+    "en": "Donkey Calf Raises",
+    "ro": "Ridicări pe vârfuri tip măgar (donkey)"
+  },
+  {
+    "slugEn": "double-kettlebell-alternating-hang-clean",
+    "en": "Double Kettlebell Alternating Hang Clean",
+    "ro": "Clean alternativ din atârnare cu două kettlebell-uri"
+  },
+  {
+    "slugEn": "double-kettlebell-jerk",
+    "en": "Double Kettlebell Jerk",
+    "ro": "Jerk cu două kettlebell-uri"
+  },
+  {
+    "slugEn": "double-kettlebell-push-press",
+    "en": "Double Kettlebell Push Press",
+    "ro": "Push press cu două kettlebell-uri"
+  },
+  {
+    "slugEn": "double-kettlebell-snatch",
+    "en": "Double Kettlebell Snatch",
+    "ro": "Smuls cu două kettlebell-uri"
+  },
+  {
+    "slugEn": "double-kettlebell-windmill",
+    "en": "Double Kettlebell Windmill",
+    "ro": "Moara de vânt cu două kettlebell-uri"
+  },
+  {
+    "slugEn": "double-leg-butt-kick",
+    "en": "Double Leg Butt Kick",
+    "ro": "Călcâie la fesieri cu ambele picioare"
+  },
+  {
+    "slugEn": "downward-facing-balance",
+    "en": "Downward Facing Balance",
+    "ro": "Echilibru cu fața în jos pe minge de fitness"
+  },
+  {
+    "slugEn": "drag-curl",
+    "en": "Drag Curl",
+    "ro": "Flexii trase pe corp cu bara (drag curl)"
+  },
+  {
+    "slugEn": "drop-push",
+    "en": "Drop Push",
+    "ro": "Flotări din cădere (drop push)"
+  },
+  {
+    "slugEn": "dumbbell-alternate-bicep-curl",
+    "en": "Dumbbell Alternate Bicep Curl",
+    "ro": "Flexii alternative cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-bench-press",
+    "en": "Dumbbell Bench Press",
+    "ro": "Împins la piept cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-bench-press-with-neutral-grip",
+    "en": "Dumbbell Bench Press with Neutral Grip",
+    "ro": "Împins la piept cu gantere, priză neutră"
+  },
+  {
+    "slugEn": "dumbbell-bicep-curl",
+    "en": "Dumbbell Bicep Curl",
+    "ro": "Flexii cu gantere pentru biceps"
+  },
+  {
+    "slugEn": "dumbbell-clean",
+    "en": "Dumbbell Clean",
+    "ro": "Clean cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-floor-press",
+    "en": "Dumbbell Floor Press",
+    "ro": "Împins de la sol cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-flyes",
+    "en": "Dumbbell Flyes",
+    "ro": "Fluturări cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-incline-row",
+    "en": "Dumbbell Incline Row",
+    "ro": "Ramat cu gantere pe banca înclinată"
+  },
+  {
+    "slugEn": "dumbbell-incline-shoulder-raise",
+    "en": "Dumbbell Incline Shoulder Raise",
+    "ro": "Ridicări ale umerilor cu gantere pe banca înclinată"
+  },
+  {
+    "slugEn": "dumbbell-lunges",
+    "en": "Dumbbell Lunges",
+    "ro": "Fandări cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-lying-one-arm-rear-lateral-raise",
+    "en": "Dumbbell Lying One-Arm Rear Lateral Raise",
+    "ro": "Ridicări pentru deltoidul posterior cu ganteră, culcat, cu o mână"
+  },
+  {
+    "slugEn": "dumbbell-lying-pronation",
+    "en": "Dumbbell Lying Pronation",
+    "ro": "Pronații cu ganteră, culcat"
+  },
+  {
+    "slugEn": "dumbbell-lying-rear-lateral-raise",
+    "en": "Dumbbell Lying Rear Lateral Raise",
+    "ro": "Ridicări pentru deltoidul posterior culcat, cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-lying-supination",
+    "en": "Dumbbell Lying Supination",
+    "ro": "Supinații cu ganteră, culcat"
+  },
+  {
+    "slugEn": "dumbbell-one-arm-shoulder-press",
+    "en": "Dumbbell One-Arm Shoulder Press",
+    "ro": "Împins pentru umeri cu ganteră, cu o mână"
+  },
+  {
+    "slugEn": "dumbbell-one-arm-triceps-extension",
+    "en": "Dumbbell One-Arm Triceps Extension",
+    "ro": "Extensii pentru triceps cu ganteră, cu o mână"
+  },
+  {
+    "slugEn": "dumbbell-one-arm-upright-row",
+    "en": "Dumbbell One-Arm Upright Row",
+    "ro": "Ramat vertical cu ganteră, cu o mână"
+  },
+  {
+    "slugEn": "dumbbell-prone-incline-curl",
+    "en": "Dumbbell Prone Incline Curl",
+    "ro": "Flexii cu gantere culcat pe burtă pe banca înclinată"
+  },
+  {
+    "slugEn": "dumbbell-raise",
+    "en": "Dumbbell Raise",
+    "ro": "Ridicări cu gantere pentru umeri"
+  },
+  {
+    "slugEn": "dumbbell-rear-lunge",
+    "en": "Dumbbell Rear Lunge",
+    "ro": "Fandări înapoi cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-scaption",
+    "en": "Dumbbell Scaption",
+    "ro": "Ridicări în plan scapular cu gantere (scaption)"
+  },
+  {
+    "slugEn": "dumbbell-seated-box-jump",
+    "en": "Dumbbell Seated Box Jump",
+    "ro": "Sărituri pe ladă din așezat cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-seated-one-leg-calf-raise",
+    "en": "Dumbbell Seated One-Leg Calf Raise",
+    "ro": "Ridicări pe vârfuri așezat pe un picior, cu ganteră"
+  },
+  {
+    "slugEn": "dumbbell-shoulder-press",
+    "en": "Dumbbell Shoulder Press",
+    "ro": "Împins pentru umeri cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-shrug",
+    "en": "Dumbbell Shrug",
+    "ro": "Ridicări de umeri cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-side-bend",
+    "en": "Dumbbell Side Bend",
+    "ro": "Aplecări laterale cu ganteră"
+  },
+  {
+    "slugEn": "dumbbell-squat",
+    "en": "Dumbbell Squat",
+    "ro": "Genuflexiuni cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-squat-to-a-bench",
+    "en": "Dumbbell Squat To A Bench",
+    "ro": "Genuflexiuni cu gantere până la bancă"
+  },
+  {
+    "slugEn": "dumbbell-step-ups",
+    "en": "Dumbbell Step Ups",
+    "ro": "Urcări pe bancă cu gantere"
+  },
+  {
+    "slugEn": "dumbbell-tricep-extension-pronated-grip",
+    "en": "Dumbbell Tricep Extension -Pronated Grip",
+    "ro": "Extensii pentru triceps cu gantere, palmele în jos"
+  },
+  {
+    "slugEn": "dynamic-back-stretch",
+    "en": "Dynamic Back Stretch",
+    "ro": "Stretching dinamic pentru spate"
+  },
+  {
+    "slugEn": "dynamic-chest-stretch",
+    "en": "Dynamic Chest Stretch",
+    "ro": "Stretching dinamic pentru piept"
+  },
+  {
+    "slugEn": "ez-bar-curl",
+    "en": "EZ-Bar Curl",
+    "ro": "Flexii cu bara EZ"
+  },
+  {
+    "slugEn": "ez-bar-skullcrusher",
+    "en": "EZ-Bar Skullcrusher",
+    "ro": "Extensii franceze cu bara EZ (skull crusher)"
+  },
+  {
+    "slugEn": "elbow-circles",
+    "en": "Elbow Circles",
+    "ro": "Rotații ale coatelor"
+  },
+  {
+    "slugEn": "elbow-to-knee",
+    "en": "Elbow to Knee",
+    "ro": "Abdomene cot la genunchi"
+  },
+  {
+    "slugEn": "elbows-back",
+    "en": "Elbows Back",
+    "ro": "Întindere cu coatele înapoi"
+  },
+  {
+    "slugEn": "elevated-back-lunge",
+    "en": "Elevated Back Lunge",
+    "ro": "Fandări înapoi de pe platformă cu bara"
+  },
+  {
+    "slugEn": "elevated-cable-rows",
+    "en": "Elevated Cable Rows",
+    "ro": "Ramat la scripete, așezat pe platformă"
+  },
+  {
+    "slugEn": "elliptical-trainer",
+    "en": "Elliptical Trainer",
+    "ro": "Bicicletă eliptică"
+  },
+  {
+    "slugEn": "exercise-ball-crunch",
+    "en": "Exercise Ball Crunch",
+    "ro": "Abdomene pe minge de fitness"
+  },
+  {
+    "slugEn": "exercise-ball-pull-in",
+    "en": "Exercise Ball Pull-In",
+    "ro": "Tras genunchii la piept pe minge de fitness"
+  },
+  {
+    "slugEn": "extended-range-one-arm-kettlebell-floor-press",
+    "en": "Extended Range One-Arm Kettlebell Floor Press",
+    "ro": "Împins de la sol cu kettlebell, cu o mână, amplitudine mare"
+  },
+  {
+    "slugEn": "external-rotation",
+    "en": "External Rotation",
+    "ro": "Rotații externe cu ganteră"
+  },
+  {
+    "slugEn": "external-rotation-with-band",
+    "en": "External Rotation with Band",
+    "ro": "Rotații externe cu bandă elastică"
+  },
+  {
+    "slugEn": "external-rotation-with-cable",
+    "en": "External Rotation with Cable",
+    "ro": "Rotații externe la scripete"
+  },
+  {
+    "slugEn": "face-pull",
+    "en": "Face Pull",
+    "ro": "Tras la față la scripete (face pull)"
+  },
+  {
+    "slugEn": "fan-bike",
+    "en": "Fan Bike",
+    "ro": "Bicicletă cu ventilator (air bike)"
+  },
+  {
+    "slugEn": "farmer-s-walk",
+    "en": "Farmer's Walk",
+    "ro": "Mers de fermier (farmer's walk)"
+  },
+  {
+    "slugEn": "fast-skipping",
+    "en": "Fast Skipping",
+    "ro": "Skipping rapid"
+  },
+  {
+    "slugEn": "finger-curls",
+    "en": "Finger Curls",
+    "ro": "Flexii din degete cu bara"
+  },
+  {
+    "slugEn": "flat-bench-cable-flyes",
+    "en": "Flat Bench Cable Flyes",
+    "ro": "Fluturări la scripete pe banca orizontală"
+  },
+  {
+    "slugEn": "flat-bench-leg-pull-in",
+    "en": "Flat Bench Leg Pull-In",
+    "ro": "Tras genunchii la piept pe bancă"
+  },
+  {
+    "slugEn": "flat-bench-lying-leg-raise",
+    "en": "Flat Bench Lying Leg Raise",
+    "ro": "Ridicări de picioare culcat pe bancă"
+  },
+  {
+    "slugEn": "flexor-incline-dumbbell-curls",
+    "en": "Flexor Incline Dumbbell Curls",
+    "ro": "Flexii cu gantere pe banca înclinată, accent pe flexori"
+  },
+  {
+    "slugEn": "floor-glute-ham-raise",
+    "en": "Floor Glute-Ham Raise",
+    "ro": "Ridicări glute-ham de la sol"
+  },
+  {
+    "slugEn": "floor-press",
+    "en": "Floor Press",
+    "ro": "Împins de la sol cu bara (floor press)"
+  },
+  {
+    "slugEn": "floor-press-with-chains",
+    "en": "Floor Press with Chains",
+    "ro": "Împins de la sol cu bara și lanțuri"
+  },
+  {
+    "slugEn": "flutter-kicks",
+    "en": "Flutter Kicks",
+    "ro": "Bătăi alternative din picioare (flutter kicks)"
+  },
+  {
+    "slugEn": "foot-smr",
+    "en": "Foot-SMR",
+    "ro": "Automasaj pentru talpă (SMR)"
+  },
+  {
+    "slugEn": "forward-drag-with-press",
+    "en": "Forward Drag with Press",
+    "ro": "Tras sania înainte cu împins"
+  },
+  {
+    "slugEn": "frankenstein-squat",
+    "en": "Frankenstein Squat",
+    "ro": "Genuflexiuni Frankenstein"
+  },
+  {
+    "slugEn": "freehand-jump-squat",
+    "en": "Freehand Jump Squat",
+    "ro": "Genuflexiuni cu săritură, fără greutăți"
+  },
+  {
+    "slugEn": "frog-hops",
+    "en": "Frog Hops",
+    "ro": "Sărituri broască"
+  },
+  {
+    "slugEn": "frog-sit-ups",
+    "en": "Frog Sit-Ups",
+    "ro": "Ridicări de trunchi broască"
+  },
+  {
+    "slugEn": "front-barbell-squat",
+    "en": "Front Barbell Squat",
+    "ro": "Genuflexiuni cu bara în față (front squat)"
+  },
+  {
+    "slugEn": "front-barbell-squat-to-a-bench",
+    "en": "Front Barbell Squat To A Bench",
+    "ro": "Genuflexiuni cu bara în față până la bancă"
+  },
+  {
+    "slugEn": "front-box-jump",
+    "en": "Front Box Jump",
+    "ro": "Sărituri înainte pe ladă"
+  },
+  {
+    "slugEn": "front-cable-raise",
+    "en": "Front Cable Raise",
+    "ro": "Ridicări frontale la scripete"
+  },
+  {
+    "slugEn": "front-cone-hops-or-hurdle-hops",
+    "en": "Front Cone Hops (or hurdle hops)",
+    "ro": "Sărituri înainte peste conuri sau garduri"
+  },
+  {
+    "slugEn": "front-dumbbell-raise",
+    "en": "Front Dumbbell Raise",
+    "ro": "Ridicări frontale cu ganteră"
+  },
+  {
+    "slugEn": "front-incline-dumbbell-raise",
+    "en": "Front Incline Dumbbell Raise",
+    "ro": "Ridicări frontale cu gantere pe banca înclinată"
+  },
+  {
+    "slugEn": "front-leg-raises",
+    "en": "Front Leg Raises",
+    "ro": "Ridicări de picior înainte"
+  },
+  {
+    "slugEn": "front-plate-raise",
+    "en": "Front Plate Raise",
+    "ro": "Ridicări frontale cu discul"
+  },
+  {
+    "slugEn": "front-raise-and-pullover",
+    "en": "Front Raise And Pullover",
+    "ro": "Ridicări frontale și pullover cu bara"
+  },
+  {
+    "slugEn": "front-squat-clean-grip",
+    "en": "Front Squat (Clean Grip)",
+    "ro": "Genuflexiuni cu bara în față, priză de clean"
+  },
+  {
+    "slugEn": "front-squats-with-two-kettlebells",
+    "en": "Front Squats With Two Kettlebells",
+    "ro": "Genuflexiuni cu două kettlebell-uri în față"
+  },
+  {
+    "slugEn": "front-two-dumbbell-raise",
+    "en": "Front Two-Dumbbell Raise",
+    "ro": "Ridicări frontale cu două gantere"
+  },
+  {
+    "slugEn": "full-range-of-motion-lat-pulldown",
+    "en": "Full Range-Of-Motion Lat Pulldown",
+    "ro": "Tras la helcometru, amplitudine completă"
+  },
+  {
+    "slugEn": "gironda-sternum-chins",
+    "en": "Gironda Sternum Chins",
+    "ro": "Tracțiuni Gironda la stern"
+  },
+  {
+    "slugEn": "glute-ham-raise",
+    "en": "Glute Ham Raise",
+    "ro": "Ridicări glute-ham (GHR)"
+  },
+  {
+    "slugEn": "glute-kickback",
+    "en": "Glute Kickback",
+    "ro": "Extensii în spate pentru fesieri (kickback)"
+  },
+  {
+    "slugEn": "goblet-squat",
+    "en": "Goblet Squat",
+    "ro": "Genuflexiuni goblet cu kettlebell"
+  },
+  {
+    "slugEn": "good-morning",
+    "en": "Good Morning",
+    "ro": "Good morning (aplecări cu bara)"
+  },
+  {
+    "slugEn": "good-morning-off-pins",
+    "en": "Good Morning off Pins",
+    "ro": "Good morning de pe opritoarele din rack"
+  },
+  {
+    "slugEn": "gorilla-chin-crunch",
+    "en": "Gorilla Chin/Crunch",
+    "ro": "Tracțiuni gorilla cu abdomene"
+  },
+  {
+    "slugEn": "groin-and-back-stretch",
+    "en": "Groin and Back Stretch",
+    "ro": "Stretching pentru zona inghinală și spate"
+  },
+  {
+    "slugEn": "groiners",
+    "en": "Groiners",
+    "ro": "Groiners (mobilitate pentru zona inghinală)"
+  },
+  {
+    "slugEn": "hack-squat",
+    "en": "Hack Squat",
+    "ro": "Genuflexiuni la aparatul hack (hack squat)"
+  },
+  {
+    "slugEn": "hammer-curls",
+    "en": "Hammer Curls",
+    "ro": "Flexii ciocan cu gantere"
+  },
+  {
+    "slugEn": "hammer-grip-incline-db-bench-press",
+    "en": "Hammer Grip Incline DB Bench Press",
+    "ro": "Împins înclinat cu gantere, priză ciocan"
+  },
+  {
+    "slugEn": "hamstring-smr",
+    "en": "Hamstring-SMR",
+    "ro": "Masaj cu rola pentru femurali"
+  },
+  {
+    "slugEn": "hamstring-stretch",
+    "en": "Hamstring Stretch",
+    "ro": "Stretching pentru femurali"
+  },
+  {
+    "slugEn": "handstand-push-ups",
+    "en": "Handstand Push-Ups",
+    "ro": "Flotări în stând pe mâini"
+  },
+  {
+    "slugEn": "hang-clean",
+    "en": "Hang Clean",
+    "ro": "Clean din atârnare (hang clean)"
+  },
+  {
+    "slugEn": "hang-clean-below-the-knees",
+    "en": "Hang Clean - Below the Knees",
+    "ro": "Clean din atârnare, sub genunchi"
+  },
+  {
+    "slugEn": "hang-snatch",
+    "en": "Hang Snatch",
+    "ro": "Smuls din atârnare (hang snatch)"
+  },
+  {
+    "slugEn": "hang-snatch-below-knees",
+    "en": "Hang Snatch - Below Knees",
+    "ro": "Smuls din atârnare, sub genunchi"
+  },
+  {
+    "slugEn": "hanging-bar-good-morning",
+    "en": "Hanging Bar Good Morning",
+    "ro": "Good morning cu bara suspendată"
+  },
+  {
+    "slugEn": "hanging-leg-raise",
+    "en": "Hanging Leg Raise",
+    "ro": "Ridicări de picioare din atârnat la bară"
+  },
+  {
+    "slugEn": "hanging-pike",
+    "en": "Hanging Pike",
+    "ro": "Pike din atârnat la bară"
+  },
+  {
+    "slugEn": "heaving-snatch-balance",
+    "en": "Heaving Snatch Balance",
+    "ro": "Echilibrare la smuls cu impuls"
+  },
+  {
+    "slugEn": "heavy-bag-thrust",
+    "en": "Heavy Bag Thrust",
+    "ro": "Împins în sacul de box"
+  },
+  {
+    "slugEn": "high-cable-curls",
+    "en": "High Cable Curls",
+    "ro": "Flexii la scripetele de sus"
+  },
+  {
+    "slugEn": "hip-circles-prone",
+    "en": "Hip Circles (prone)",
+    "ro": "Rotații de șold, culcat pe burtă"
+  },
+  {
+    "slugEn": "hip-extension-with-bands",
+    "en": "Hip Extension with Bands",
+    "ro": "Extensii de șold cu bandă elastică"
+  },
+  {
+    "slugEn": "hip-flexion-with-band",
+    "en": "Hip Flexion with Band",
+    "ro": "Flexii de șold cu bandă elastică"
+  },
+  {
+    "slugEn": "hip-lift-with-band",
+    "en": "Hip Lift with Band",
+    "ro": "Ridicări de bazin cu bandă elastică"
+  },
+  {
+    "slugEn": "hug-a-ball",
+    "en": "Hug A Ball",
+    "ro": "Întindere cu îmbrățișarea mingii"
+  },
+  {
+    "slugEn": "hug-knees-to-chest",
+    "en": "Hug Knees To Chest",
+    "ro": "Întindere cu genunchii la piept"
+  },
+  {
+    "slugEn": "hurdle-hops",
+    "en": "Hurdle Hops",
+    "ro": "Sărituri peste garduri"
+  },
+  {
+    "slugEn": "hyperextensions-back-extensions",
+    "en": "Hyperextensions (Back Extensions)",
+    "ro": "Hiperextensii (extensii pentru spate)"
+  },
+  {
+    "slugEn": "hyperextensions-with-no-hyperextension-bench",
+    "en": "Hyperextensions With No Hyperextension Bench",
+    "ro": "Hiperextensii fără bancă de hiperextensii"
+  },
+  {
+    "slugEn": "it-band-and-glute-stretch",
+    "en": "IT Band and Glute Stretch",
+    "ro": "Stretching pentru banda iliotibială și fesieri"
+  },
+  {
+    "slugEn": "iliotibial-tract-smr",
+    "en": "Iliotibial Tract-SMR",
+    "ro": "Masaj cu rola pentru banda iliotibială"
+  },
+  {
+    "slugEn": "inchworm",
+    "en": "Inchworm",
+    "ro": "Omida (inchworm)"
+  },
+  {
+    "slugEn": "incline-barbell-triceps-extension",
+    "en": "Incline Barbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu bara pe banca înclinată"
+  },
+  {
+    "slugEn": "incline-bench-pull",
+    "en": "Incline Bench Pull",
+    "ro": "Ramat cu bara culcat pe banca înclinată"
+  },
+  {
+    "slugEn": "incline-cable-chest-press",
+    "en": "Incline Cable Chest Press",
+    "ro": "Împins înclinat la scripete"
+  },
+  {
+    "slugEn": "incline-cable-flye",
+    "en": "Incline Cable Flye",
+    "ro": "Fluturări la scripete pe banca înclinată"
+  },
+  {
+    "slugEn": "incline-dumbbell-bench-with-palms-facing-in",
+    "en": "Incline Dumbbell Bench With Palms Facing In",
+    "ro": "Împins înclinat cu gantere, priză neutră"
+  },
+  {
+    "slugEn": "incline-dumbbell-curl",
+    "en": "Incline Dumbbell Curl",
+    "ro": "Flexii cu gantere pe banca înclinată"
+  },
+  {
+    "slugEn": "incline-dumbbell-flyes",
+    "en": "Incline Dumbbell Flyes",
+    "ro": "Fluturări cu gantere pe banca înclinată"
+  },
+  {
+    "slugEn": "incline-dumbbell-flyes-with-a-twist",
+    "en": "Incline Dumbbell Flyes - With A Twist",
+    "ro": "Fluturări cu gantere pe banca înclinată, cu rotație"
+  },
+  {
+    "slugEn": "incline-dumbbell-press",
+    "en": "Incline Dumbbell Press",
+    "ro": "Împins înclinat cu gantere"
+  },
+  {
+    "slugEn": "incline-hammer-curls",
+    "en": "Incline Hammer Curls",
+    "ro": "Flexii ciocan cu gantere pe banca înclinată"
+  },
+  {
+    "slugEn": "incline-inner-biceps-curl",
+    "en": "Incline Inner Biceps Curl",
+    "ro": "Flexii pentru biceps interior pe banca înclinată"
+  },
+  {
+    "slugEn": "incline-push-up",
+    "en": "Incline Push-Up",
+    "ro": "Flotări înclinate"
+  },
+  {
+    "slugEn": "incline-push-up-close-grip",
+    "en": "Incline Push-Up Close-Grip",
+    "ro": "Flotări înclinate, priză îngustă"
+  },
+  {
+    "slugEn": "incline-push-up-depth-jump",
+    "en": "Incline Push-Up Depth Jump",
+    "ro": "Flotări înclinate cu săritură în adâncime"
+  },
+  {
+    "slugEn": "incline-push-up-medium",
+    "en": "Incline Push-Up Medium",
+    "ro": "Flotări înclinate, priză medie"
+  },
+  {
+    "slugEn": "incline-push-up-reverse-grip",
+    "en": "Incline Push-Up Reverse Grip",
+    "ro": "Flotări înclinate, priză inversă"
+  },
+  {
+    "slugEn": "incline-push-up-wide",
+    "en": "Incline Push-Up Wide",
+    "ro": "Flotări înclinate, priză largă"
+  },
+  {
+    "slugEn": "intermediate-groin-stretch",
+    "en": "Intermediate Groin Stretch",
+    "ro": "Stretching intermediar pentru zona inghinală"
+  },
+  {
+    "slugEn": "intermediate-hip-flexor-and-quad-stretch",
+    "en": "Intermediate Hip Flexor and Quad Stretch",
+    "ro": "Stretching intermediar pentru flexorii șoldului și cvadricepși"
+  },
+  {
+    "slugEn": "internal-rotation-with-band",
+    "en": "Internal Rotation with Band",
+    "ro": "Rotații interne cu bandă elastică"
+  },
+  {
+    "slugEn": "inverted-row",
+    "en": "Inverted Row",
+    "ro": "Ramat inversat la bară"
+  },
+  {
+    "slugEn": "inverted-row-with-straps",
+    "en": "Inverted Row with Straps",
+    "ro": "Ramat inversat cu chingi"
+  },
+  {
+    "slugEn": "iron-cross",
+    "en": "Iron Cross",
+    "ro": "Cruce de fier cu gantere"
+  },
+  {
+    "slugEn": "iron-crosses-stretch",
+    "en": "Iron Crosses (stretch)",
+    "ro": "Întindere cruce de fier"
+  },
+  {
+    "slugEn": "isometric-chest-squeezes",
+    "en": "Isometric Chest Squeezes",
+    "ro": "Contracții izometrice pentru piept"
+  },
+  {
+    "slugEn": "isometric-neck-exercise-front-and-back",
+    "en": "Isometric Neck Exercise - Front And Back",
+    "ro": "Exerciții izometrice pentru gât, față și spate"
+  },
+  {
+    "slugEn": "isometric-neck-exercise-sides",
+    "en": "Isometric Neck Exercise - Sides",
+    "ro": "Exerciții izometrice pentru gât, lateral"
+  },
+  {
+    "slugEn": "isometric-wipers",
+    "en": "Isometric Wipers",
+    "ro": "Ștergătoare izometrice din flotare"
+  },
+  {
+    "slugEn": "jm-press",
+    "en": "JM Press",
+    "ro": "Împins JM cu bara"
+  },
+  {
+    "slugEn": "jackknife-sit-up",
+    "en": "Jackknife Sit-Up",
+    "ro": "Abdomene briceag (jackknife)"
+  },
+  {
+    "slugEn": "janda-sit-up",
+    "en": "Janda Sit-Up",
+    "ro": "Ridicări de trunchi Janda"
+  },
+  {
+    "slugEn": "jefferson-squats",
+    "en": "Jefferson Squats",
+    "ro": "Genuflexiuni Jefferson"
+  },
+  {
+    "slugEn": "jerk-balance",
+    "en": "Jerk Balance",
+    "ro": "Echilibrare la jerk"
+  },
+  {
+    "slugEn": "jerk-dip-squat",
+    "en": "Jerk Dip Squat",
+    "ro": "Impuls de jerk cu bara (jerk dip)"
+  },
+  {
+    "slugEn": "jogging-treadmill",
+    "en": "Jogging, Treadmill",
+    "ro": "Alergare ușoară pe bandă"
+  },
+  {
+    "slugEn": "jumping-jacks",
+    "en": "Jumping Jacks",
+    "ro": "Jumping jacks"
+  },
+  {
+    "slugEn": "keg-load",
+    "en": "Keg Load",
+    "ro": "Încărcarea butoiului (strongman)"
+  },
+  {
+    "slugEn": "kettlebell-arnold-press",
+    "en": "Kettlebell Arnold Press",
+    "ro": "Împins Arnold cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-dead-clean",
+    "en": "Kettlebell Dead Clean",
+    "ro": "Clean de la sol cu kettlebell (dead clean)"
+  },
+  {
+    "slugEn": "kettlebell-figure-8",
+    "en": "Kettlebell Figure 8",
+    "ro": "Cifra 8 cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-halo",
+    "en": "Kettlebell Halo",
+    "ro": "Halo cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-halo-with-overhead-extension",
+    "en": "Kettlebell Halo with Overhead Extension",
+    "ro": "Halo cu kettlebell și extensie deasupra capului"
+  },
+  {
+    "slugEn": "kettlebell-hang-clean",
+    "en": "Kettlebell Hang Clean",
+    "ro": "Clean din atârnare cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-one-legged-deadlift",
+    "en": "Kettlebell One-Legged Deadlift",
+    "ro": "Îndreptări pe un picior cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-overhead-triceps-extension",
+    "en": "Kettlebell Overhead Triceps Extension",
+    "ro": "Extensii pentru triceps deasupra capului cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-pass-between-the-legs",
+    "en": "Kettlebell Pass Between The Legs",
+    "ro": "Treceri ale kettlebellului printre picioare"
+  },
+  {
+    "slugEn": "kettlebell-pirate-ships",
+    "en": "Kettlebell Pirate Ships",
+    "ro": "Pirate ships cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-pistol-squat",
+    "en": "Kettlebell Pistol Squat",
+    "ro": "Genuflexiuni pistol cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-seated-press",
+    "en": "Kettlebell Seated Press",
+    "ro": "Împins așezat cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-seesaw-press",
+    "en": "Kettlebell Seesaw Press",
+    "ro": "Împins balansoar cu kettlebell-uri"
+  },
+  {
+    "slugEn": "kettlebell-sumo-high-pull",
+    "en": "Kettlebell Sumo High Pull",
+    "ro": "Tras înalt sumo cu kettlebell (high pull)"
+  },
+  {
+    "slugEn": "kettlebell-thruster",
+    "en": "Kettlebell Thruster",
+    "ro": "Thruster cu kettlebell"
+  },
+  {
+    "slugEn": "kettlebell-turkish-get-up-lunge-style",
+    "en": "Kettlebell Turkish Get-Up (Lunge style)",
+    "ro": "Turkish get-up cu kettlebell, varianta fandare"
+  },
+  {
+    "slugEn": "kettlebell-turkish-get-up-squat-style",
+    "en": "Kettlebell Turkish Get-Up (Squat style)",
+    "ro": "Turkish get-up cu kettlebell, varianta genuflexiune"
+  },
+  {
+    "slugEn": "kettlebell-windmill",
+    "en": "Kettlebell Windmill",
+    "ro": "Moara de vânt cu kettlebell (windmill)"
+  },
+  {
+    "slugEn": "kickboard-swimming",
+    "en": "Kickboard Swimming",
+    "ro": "Înot cu placa"
+  },
+  {
+    "slugEn": "kipping-muscle-up",
+    "en": "Kipping Muscle Up",
+    "ro": "Muscle-up cu kipping"
+  },
+  {
+    "slugEn": "knee-across-the-body",
+    "en": "Knee Across The Body",
+    "ro": "Întindere cu genunchiul peste corp"
+  },
+  {
+    "slugEn": "knee-circles",
+    "en": "Knee Circles",
+    "ro": "Rotații ale genunchilor"
+  },
+  {
+    "slugEn": "knee-hip-raise-on-parallel-bars",
+    "en": "Knee/Hip Raise On Parallel Bars",
+    "ro": "Ridicări de genunchi la paralele"
+  },
+  {
+    "slugEn": "knee-tuck-jump",
+    "en": "Knee Tuck Jump",
+    "ro": "Sărituri cu genunchii la piept"
+  },
+  {
+    "slugEn": "kneeling-arm-drill",
+    "en": "Kneeling Arm Drill",
+    "ro": "Mișcarea brațelor din genunchi (tehnică de sprint)"
+  },
+  {
+    "slugEn": "kneeling-cable-crunch-with-alternating-oblique-twists",
+    "en": "Kneeling Cable Crunch With Alternating Oblique Twists",
+    "ro": "Abdomene la scripete din genunchi, cu răsuciri alternative"
+  },
+  {
+    "slugEn": "kneeling-cable-triceps-extension",
+    "en": "Kneeling Cable Triceps Extension",
+    "ro": "Extensii pentru triceps la scripete, din genunchi"
+  },
+  {
+    "slugEn": "kneeling-forearm-stretch",
+    "en": "Kneeling Forearm Stretch",
+    "ro": "Stretching pentru antebrațe din genunchi"
+  },
+  {
+    "slugEn": "kneeling-high-pulley-row",
+    "en": "Kneeling High Pulley Row",
+    "ro": "Ramat la scripetele de sus, din genunchi"
+  },
+  {
+    "slugEn": "kneeling-hip-flexor",
+    "en": "Kneeling Hip Flexor",
+    "ro": "Stretching pentru flexorii șoldului din genunchi"
+  },
+  {
+    "slugEn": "kneeling-jump-squat",
+    "en": "Kneeling Jump Squat",
+    "ro": "Săritură din genunchi în genuflexiune cu bara"
+  },
+  {
+    "slugEn": "kneeling-single-arm-high-pulley-row",
+    "en": "Kneeling Single-Arm High Pulley Row",
+    "ro": "Ramat la scripetele de sus, din genunchi, cu o mână"
+  },
+  {
+    "slugEn": "kneeling-squat",
+    "en": "Kneeling Squat",
+    "ro": "Genuflexiuni din genunchi cu bara"
+  },
+  {
+    "slugEn": "landmine-180-s",
+    "en": "Landmine 180's",
+    "ro": "Rotații 180° cu landmine"
+  },
+  {
+    "slugEn": "landmine-linear-jammer",
+    "en": "Landmine Linear Jammer",
+    "ro": "Împins exploziv la landmine (linear jammer)"
+  },
+  {
+    "slugEn": "lateral-bound",
+    "en": "Lateral Bound",
+    "ro": "Salturi laterale"
+  },
+  {
+    "slugEn": "lateral-box-jump",
+    "en": "Lateral Box Jump",
+    "ro": "Sărituri laterale pe ladă"
+  },
+  {
+    "slugEn": "lateral-cone-hops",
+    "en": "Lateral Cone Hops",
+    "ro": "Sărituri laterale peste conuri"
+  },
+  {
+    "slugEn": "lateral-raise-with-bands",
+    "en": "Lateral Raise - With Bands",
+    "ro": "Ridicări laterale cu bandă elastică"
+  },
+  {
+    "slugEn": "latissimus-dorsi-smr",
+    "en": "Latissimus Dorsi-SMR",
+    "ro": "Masaj cu rola pentru dorsali"
+  },
+  {
+    "slugEn": "leg-over-floor-press",
+    "en": "Leg-Over Floor Press",
+    "ro": "Împins de la sol cu kettlebell, cu piciorul peste"
+  },
+  {
+    "slugEn": "leg-up-hamstring-stretch",
+    "en": "Leg-Up Hamstring Stretch",
+    "ro": "Stretching pentru femurali cu piciorul sus"
+  },
+  {
+    "slugEn": "leg-extensions",
+    "en": "Leg Extensions",
+    "ro": "Extensii pentru cvadricepși la aparat"
+  },
+  {
+    "slugEn": "leg-lift",
+    "en": "Leg Lift",
+    "ro": "Ridicări de picior"
+  },
+  {
+    "slugEn": "leg-press",
+    "en": "Leg Press",
+    "ro": "Presă pentru picioare"
+  },
+  {
+    "slugEn": "leg-pull-in",
+    "en": "Leg Pull-In",
+    "ro": "Tras genunchii la piept"
+  },
+  {
+    "slugEn": "leverage-chest-press",
+    "en": "Leverage Chest Press",
+    "ro": "Împins la piept la aparat cu pârghie"
+  },
+  {
+    "slugEn": "leverage-deadlift",
+    "en": "Leverage Deadlift",
+    "ro": "Îndreptări la aparat cu pârghie"
+  },
+  {
+    "slugEn": "leverage-decline-chest-press",
+    "en": "Leverage Decline Chest Press",
+    "ro": "Împins declinat la aparat cu pârghie"
+  },
+  {
+    "slugEn": "leverage-high-row",
+    "en": "Leverage High Row",
+    "ro": "Ramat de sus la aparat cu pârghie"
+  },
+  {
+    "slugEn": "leverage-incline-chest-press",
+    "en": "Leverage Incline Chest Press",
+    "ro": "Împins înclinat la aparat cu pârghie"
+  },
+  {
+    "slugEn": "leverage-iso-row",
+    "en": "Leverage Iso Row",
+    "ro": "Ramat iso-lateral la aparat cu pârghie"
+  },
+  {
+    "slugEn": "leverage-shoulder-press",
+    "en": "Leverage Shoulder Press",
+    "ro": "Împins pentru umeri la aparat cu pârghie"
+  },
+  {
+    "slugEn": "leverage-shrug",
+    "en": "Leverage Shrug",
+    "ro": "Ridicări de umeri la aparat cu pârghie"
+  },
+  {
+    "slugEn": "linear-3-part-start-technique",
+    "en": "Linear 3-Part Start Technique",
+    "ro": "Tehnica startului în 3 timpi (sprint)"
+  },
+  {
+    "slugEn": "linear-acceleration-wall-drill",
+    "en": "Linear Acceleration Wall Drill",
+    "ro": "Exercițiu de accelerare la perete"
+  },
+  {
+    "slugEn": "linear-depth-jump",
+    "en": "Linear Depth Jump",
+    "ro": "Săritură în adâncime"
+  },
+  {
+    "slugEn": "log-lift",
+    "en": "Log Lift",
+    "ro": "Ridicarea buștenului (log lift)"
+  },
+  {
+    "slugEn": "london-bridges",
+    "en": "London Bridges",
+    "ro": "London bridges (tracțiuni pe frânghie)"
+  },
+  {
+    "slugEn": "looking-at-ceiling",
+    "en": "Looking At Ceiling",
+    "ro": "Întindere cu privirea în tavan"
+  },
+  {
+    "slugEn": "low-cable-crossover",
+    "en": "Low Cable Crossover",
+    "ro": "Fluturări la scripetele de jos"
+  },
+  {
+    "slugEn": "low-cable-triceps-extension",
+    "en": "Low Cable Triceps Extension",
+    "ro": "Extensii pentru triceps la scripetele de jos"
+  },
+  {
+    "slugEn": "low-pulley-row-to-neck",
+    "en": "Low Pulley Row To Neck",
+    "ro": "Ramat la gât de la scripetele de jos"
+  },
+  {
+    "slugEn": "lower-back-smr",
+    "en": "Lower Back-SMR",
+    "ro": "Masaj cu rola pentru zona lombară"
+  },
+  {
+    "slugEn": "lower-back-curl",
+    "en": "Lower Back Curl",
+    "ro": "Ridicări ale trunchiului pentru zona lombară"
+  },
+  {
+    "slugEn": "lunge-pass-through",
+    "en": "Lunge Pass Through",
+    "ro": "Fandări cu trecerea kettlebellului pe sub picior"
+  },
+  {
+    "slugEn": "lunge-sprint",
+    "en": "Lunge Sprint",
+    "ro": "Sprint din fandare"
+  },
+  {
+    "slugEn": "lying-bent-leg-groin",
+    "en": "Lying Bent Leg Groin",
+    "ro": "Stretching pentru zona inghinală culcat, cu genunchii îndoiți"
+  },
+  {
+    "slugEn": "lying-cable-curl",
+    "en": "Lying Cable Curl",
+    "ro": "Flexii culcat la scripete"
+  },
+  {
+    "slugEn": "lying-cambered-barbell-row",
+    "en": "Lying Cambered Barbell Row",
+    "ro": "Ramat culcat cu bara curbată"
+  },
+  {
+    "slugEn": "lying-close-grip-bar-curl-on-high-pulley",
+    "en": "Lying Close-Grip Bar Curl On High Pulley",
+    "ro": "Flexii culcat la scripetele de sus, priză îngustă"
+  },
+  {
+    "slugEn": "lying-close-grip-barbell-triceps-extension-behind-the-head",
+    "en": "Lying Close-Grip Barbell Triceps Extension Behind The Head",
+    "ro": "Extensii pentru triceps culcat cu bara după cap, priză îngustă"
+  },
+  {
+    "slugEn": "lying-close-grip-barbell-triceps-press-to-chin",
+    "en": "Lying Close-Grip Barbell Triceps Press To Chin",
+    "ro": "Extensii pentru triceps culcat cu bara la bărbie, priză îngustă"
+  },
+  {
+    "slugEn": "lying-crossover",
+    "en": "Lying Crossover",
+    "ro": "Întindere culcat cu piciorul încrucișat"
+  },
+  {
+    "slugEn": "lying-dumbbell-tricep-extension",
+    "en": "Lying Dumbbell Tricep Extension",
+    "ro": "Extensii pentru triceps culcat cu gantere"
+  },
+  {
+    "slugEn": "lying-face-down-plate-neck-resistance",
+    "en": "Lying Face Down Plate Neck Resistance",
+    "ro": "Exerciții pentru gât cu discul, culcat pe burtă"
+  },
+  {
+    "slugEn": "lying-face-up-plate-neck-resistance",
+    "en": "Lying Face Up Plate Neck Resistance",
+    "ro": "Exerciții pentru gât cu discul, culcat pe spate"
+  },
+  {
+    "slugEn": "lying-glute",
+    "en": "Lying Glute",
+    "ro": "Stretching pentru fesieri culcat"
+  },
+  {
+    "slugEn": "lying-hamstring",
+    "en": "Lying Hamstring",
+    "ro": "Stretching pentru femurali culcat"
+  },
+  {
+    "slugEn": "lying-high-bench-barbell-curl",
+    "en": "Lying High Bench Barbell Curl",
+    "ro": "Flexii cu bara culcat pe banca înaltă"
+  },
+  {
+    "slugEn": "lying-leg-curls",
+    "en": "Lying Leg Curls",
+    "ro": "Flexii pentru femurali culcat la aparat"
+  },
+  {
+    "slugEn": "lying-machine-squat",
+    "en": "Lying Machine Squat",
+    "ro": "Genuflexiuni culcat la aparat"
+  },
+  {
+    "slugEn": "lying-one-arm-lateral-raise",
+    "en": "Lying One-Arm Lateral Raise",
+    "ro": "Ridicări laterale culcat lateral, cu o mână"
+  },
+  {
+    "slugEn": "lying-prone-quadriceps",
+    "en": "Lying Prone Quadriceps",
+    "ro": "Stretching pentru cvadricepși culcat pe burtă"
+  },
+  {
+    "slugEn": "lying-rear-delt-raise",
+    "en": "Lying Rear Delt Raise",
+    "ro": "Ridicări pentru deltoidul posterior culcat"
+  },
+  {
+    "slugEn": "lying-supine-dumbbell-curl",
+    "en": "Lying Supine Dumbbell Curl",
+    "ro": "Flexii cu gantere culcat pe spate"
+  },
+  {
+    "slugEn": "lying-t-bar-row",
+    "en": "Lying T-Bar Row",
+    "ro": "Ramat la bara T culcat"
+  },
+  {
+    "slugEn": "lying-triceps-press",
+    "en": "Lying Triceps Press",
+    "ro": "Extensii franceze culcat cu bara EZ"
+  },
+  {
+    "slugEn": "machine-bench-press",
+    "en": "Machine Bench Press",
+    "ro": "Împins la piept la aparat"
+  },
+  {
+    "slugEn": "machine-bicep-curl",
+    "en": "Machine Bicep Curl",
+    "ro": "Flexii pentru biceps la aparat"
+  },
+  {
+    "slugEn": "machine-preacher-curls",
+    "en": "Machine Preacher Curls",
+    "ro": "Flexii la aparatul Scott"
+  },
+  {
+    "slugEn": "machine-shoulder-military-press",
+    "en": "Machine Shoulder (Military) Press",
+    "ro": "Împins pentru umeri la aparat"
+  },
+  {
+    "slugEn": "machine-triceps-extension",
+    "en": "Machine Triceps Extension",
+    "ro": "Extensii pentru triceps la aparat"
+  },
+  {
+    "slugEn": "medicine-ball-chest-pass",
+    "en": "Medicine Ball Chest Pass",
+    "ro": "Pase de la piept cu mingea medicinală"
+  },
+  {
+    "slugEn": "medicine-ball-full-twist",
+    "en": "Medicine Ball Full Twist",
+    "ro": "Răsuciri complete cu mingea medicinală"
+  },
+  {
+    "slugEn": "medicine-ball-scoop-throw",
+    "en": "Medicine Ball Scoop Throw",
+    "ro": "Aruncare de jos cu mingea medicinală"
+  },
+  {
+    "slugEn": "middle-back-shrug",
+    "en": "Middle Back Shrug",
+    "ro": "Ridicări de umeri pentru mijlocul spatelui"
+  },
+  {
+    "slugEn": "middle-back-stretch",
+    "en": "Middle Back Stretch",
+    "ro": "Stretching pentru mijlocul spatelui"
+  },
+  {
+    "slugEn": "mixed-grip-chin",
+    "en": "Mixed Grip Chin",
+    "ro": "Tracțiuni cu priză mixtă"
+  },
+  {
+    "slugEn": "monster-walk",
+    "en": "Monster Walk",
+    "ro": "Mers lateral cu bandă elastică (monster walk)"
+  },
+  {
+    "slugEn": "mountain-climbers",
+    "en": "Mountain Climbers",
+    "ro": "Alpinistul (mountain climbers)"
+  },
+  {
+    "slugEn": "moving-claw-series",
+    "en": "Moving Claw Series",
+    "ro": "Seria „gheara în mișcare” (tehnică de sprint)"
+  },
+  {
+    "slugEn": "muscle-snatch",
+    "en": "Muscle Snatch",
+    "ro": "Smuls din forța brațelor (muscle snatch)"
+  },
+  {
+    "slugEn": "muscle-up",
+    "en": "Muscle Up",
+    "ro": "Muscle-up"
+  },
+  {
+    "slugEn": "narrow-stance-hack-squats",
+    "en": "Narrow Stance Hack Squats",
+    "ro": "Genuflexiuni la aparatul hack, cu picioarele apropiate"
+  },
+  {
+    "slugEn": "narrow-stance-leg-press",
+    "en": "Narrow Stance Leg Press",
+    "ro": "Presă pentru picioare, cu picioarele apropiate"
+  },
+  {
+    "slugEn": "narrow-stance-squats",
+    "en": "Narrow Stance Squats",
+    "ro": "Genuflexiuni cu bara, cu picioarele apropiate"
+  },
+  {
+    "slugEn": "natural-glute-ham-raise",
+    "en": "Natural Glute Ham Raise",
+    "ro": "Ridicări glute-ham fără aparat"
+  },
+  {
+    "slugEn": "neck-smr",
+    "en": "Neck-SMR",
+    "ro": "Automasaj pentru gât (SMR)"
+  },
+  {
+    "slugEn": "neck-press",
+    "en": "Neck Press",
+    "ro": "Împins la piept cu bara la gât"
+  },
+  {
+    "slugEn": "oblique-crunches",
+    "en": "Oblique Crunches",
+    "ro": "Abdomene oblice"
+  },
+  {
+    "slugEn": "oblique-crunches-on-the-floor",
+    "en": "Oblique Crunches - On The Floor",
+    "ro": "Abdomene oblice pe sol"
+  },
+  {
+    "slugEn": "olympic-squat",
+    "en": "Olympic Squat",
+    "ro": "Genuflexiuni olimpice cu bara"
+  },
+  {
+    "slugEn": "on-your-back-quad-stretch",
+    "en": "On-Your-Back Quad Stretch",
+    "ro": "Stretching pentru cvadricepși culcat pe spate"
+  },
+  {
+    "slugEn": "on-your-side-quad-stretch",
+    "en": "On Your Side Quad Stretch",
+    "ro": "Stretching pentru cvadricepși culcat lateral"
+  },
+  {
+    "slugEn": "one-arm-dumbbell-row",
+    "en": "One-Arm Dumbbell Row",
+    "ro": "Ramat cu ganteră, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-flat-bench-dumbbell-flye",
+    "en": "One-Arm Flat Bench Dumbbell Flye",
+    "ro": "Fluturări cu ganteră pe banca orizontală, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-high-pulley-cable-side-bends",
+    "en": "One-Arm High-Pulley Cable Side Bends",
+    "ro": "Aplecări laterale la scripetele de sus, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-incline-lateral-raise",
+    "en": "One-Arm Incline Lateral Raise",
+    "ro": "Ridicări laterale pe banca înclinată, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-clean",
+    "en": "One-Arm Kettlebell Clean",
+    "ro": "Clean cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-clean-and-jerk",
+    "en": "One-Arm Kettlebell Clean and Jerk",
+    "ro": "Aruncat cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-floor-press",
+    "en": "One-Arm Kettlebell Floor Press",
+    "ro": "Împins de la sol cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-jerk",
+    "en": "One-Arm Kettlebell Jerk",
+    "ro": "Jerk cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-military-press-to-the-side",
+    "en": "One-Arm Kettlebell Military Press To The Side",
+    "ro": "Împins militar lateral cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-para-press",
+    "en": "One-Arm Kettlebell Para Press",
+    "ro": "Împins para cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-push-press",
+    "en": "One-Arm Kettlebell Push Press",
+    "ro": "Push press cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-row",
+    "en": "One-Arm Kettlebell Row",
+    "ro": "Ramat cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-snatch",
+    "en": "One-Arm Kettlebell Snatch",
+    "ro": "Smuls cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-split-jerk",
+    "en": "One-Arm Kettlebell Split Jerk",
+    "ro": "Jerk cu fandare cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-split-snatch",
+    "en": "One-Arm Kettlebell Split Snatch",
+    "ro": "Smuls cu fandare cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-kettlebell-swings",
+    "en": "One-Arm Kettlebell Swings",
+    "ro": "Balansări cu kettlebell, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-long-bar-row",
+    "en": "One-Arm Long Bar Row",
+    "ro": "Ramat cu o mână la landmine"
+  },
+  {
+    "slugEn": "one-arm-medicine-ball-slam",
+    "en": "One-Arm Medicine Ball Slam",
+    "ro": "Trântiri cu mingea medicinală, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-open-palm-kettlebell-clean",
+    "en": "One-Arm Open Palm Kettlebell Clean",
+    "ro": "Clean cu kettlebell cu palma deschisă, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-overhead-kettlebell-squats",
+    "en": "One-Arm Overhead Kettlebell Squats",
+    "ro": "Genuflexiuni cu kettlebell deasupra capului, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-side-deadlift",
+    "en": "One-Arm Side Deadlift",
+    "ro": "Îndreptări laterale cu bara, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-side-laterals",
+    "en": "One-Arm Side Laterals",
+    "ro": "Ridicări laterale cu ganteră, cu o mână"
+  },
+  {
+    "slugEn": "one-legged-cable-kickback",
+    "en": "One-Legged Cable Kickback",
+    "ro": "Extensii în spate pentru fesieri la scripete, pe un picior"
+  },
+  {
+    "slugEn": "one-arm-against-wall",
+    "en": "One Arm Against Wall",
+    "ro": "Stretching pentru dorsali cu o mână pe perete"
+  },
+  {
+    "slugEn": "one-arm-chin-up",
+    "en": "One Arm Chin-Up",
+    "ro": "Tracțiuni cu o mână, priză inversă"
+  },
+  {
+    "slugEn": "one-arm-dumbbell-bench-press",
+    "en": "One Arm Dumbbell Bench Press",
+    "ro": "Împins la piept cu ganteră, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-dumbbell-preacher-curl",
+    "en": "One Arm Dumbbell Preacher Curl",
+    "ro": "Flexii la banca Scott cu ganteră, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-floor-press",
+    "en": "One Arm Floor Press",
+    "ro": "Împins de la sol cu bara, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-lat-pulldown",
+    "en": "One Arm Lat Pulldown",
+    "ro": "Tras la helcometru cu o mână"
+  },
+  {
+    "slugEn": "one-arm-pronated-dumbbell-triceps-extension",
+    "en": "One Arm Pronated Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu ganteră, palma în jos, cu o mână"
+  },
+  {
+    "slugEn": "one-arm-supinated-dumbbell-triceps-extension",
+    "en": "One Arm Supinated Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu ganteră, palma în sus, cu o mână"
+  },
+  {
+    "slugEn": "one-half-locust",
+    "en": "One Half Locust",
+    "ro": "Jumătate de lăcustă"
+  },
+  {
+    "slugEn": "one-handed-hang",
+    "en": "One Handed Hang",
+    "ro": "Atârnare cu o mână la bară"
+  },
+  {
+    "slugEn": "one-knee-to-chest",
+    "en": "One Knee To Chest",
+    "ro": "Întindere cu un genunchi la piept"
+  },
+  {
+    "slugEn": "one-leg-barbell-squat",
+    "en": "One Leg Barbell Squat",
+    "ro": "Genuflexiuni pe un picior cu bara"
+  },
+  {
+    "slugEn": "open-palm-kettlebell-clean",
+    "en": "Open Palm Kettlebell Clean",
+    "ro": "Clean cu kettlebell cu palma deschisă"
+  },
+  {
+    "slugEn": "otis-up",
+    "en": "Otis-Up",
+    "ro": "Otis-up (ridicări de trunchi cu discul)"
+  },
+  {
+    "slugEn": "overhead-cable-curl",
+    "en": "Overhead Cable Curl",
+    "ro": "Flexii la scripete cu brațele deasupra capului"
+  },
+  {
+    "slugEn": "overhead-lat",
+    "en": "Overhead Lat",
+    "ro": "Stretching pentru dorsali deasupra capului"
+  },
+  {
+    "slugEn": "overhead-slam",
+    "en": "Overhead Slam",
+    "ro": "Trântiri cu mingea medicinală de deasupra capului (slam)"
+  },
+  {
+    "slugEn": "overhead-squat",
+    "en": "Overhead Squat",
+    "ro": "Genuflexiuni cu bara deasupra capului"
+  },
+  {
+    "slugEn": "overhead-stretch",
+    "en": "Overhead Stretch",
+    "ro": "Întindere cu brațele deasupra capului"
+  },
+  {
+    "slugEn": "overhead-triceps",
+    "en": "Overhead Triceps",
+    "ro": "Stretching pentru triceps deasupra capului"
+  },
+  {
+    "slugEn": "pallof-press",
+    "en": "Pallof Press",
+    "ro": "Împins Pallof la scripete"
+  },
+  {
+    "slugEn": "pallof-press-with-rotation",
+    "en": "Pallof Press With Rotation",
+    "ro": "Împins Pallof la scripete, cu rotație"
+  },
+  {
+    "slugEn": "palms-down-dumbbell-wrist-curl-over-a-bench",
+    "en": "Palms-Down Dumbbell Wrist Curl Over A Bench",
+    "ro": "Flexii din încheietură cu gantere pe bancă, palmele în jos"
+  },
+  {
+    "slugEn": "palms-down-wrist-curl-over-a-bench",
+    "en": "Palms-Down Wrist Curl Over A Bench",
+    "ro": "Flexii din încheietură cu bara pe bancă, palmele în jos"
+  },
+  {
+    "slugEn": "palms-up-barbell-wrist-curl-over-a-bench",
+    "en": "Palms-Up Barbell Wrist Curl Over A Bench",
+    "ro": "Flexii din încheietură cu bara pe bancă, palmele în sus"
+  },
+  {
+    "slugEn": "palms-up-dumbbell-wrist-curl-over-a-bench",
+    "en": "Palms-Up Dumbbell Wrist Curl Over A Bench",
+    "ro": "Flexii din încheietură cu gantere pe bancă, palmele în sus"
+  },
+  {
+    "slugEn": "parallel-bar-dip",
+    "en": "Parallel Bar Dip",
+    "ro": "Flotări la paralele (dips)"
+  },
+  {
+    "slugEn": "pelvic-tilt-into-bridge",
+    "en": "Pelvic Tilt Into Bridge",
+    "ro": "Bascularea bazinului cu ridicare în pod"
+  },
+  {
+    "slugEn": "peroneals-smr",
+    "en": "Peroneals-SMR",
+    "ro": "Masaj cu rola pentru peronieri"
+  },
+  {
+    "slugEn": "peroneals-stretch",
+    "en": "Peroneals Stretch",
+    "ro": "Stretching pentru peronieri"
+  },
+  {
+    "slugEn": "physioball-hip-bridge",
+    "en": "Physioball Hip Bridge",
+    "ro": "Pod pentru fesieri pe minge de fitness"
+  },
+  {
+    "slugEn": "pin-presses",
+    "en": "Pin Presses",
+    "ro": "Împins la piept de pe opritoare (pin press)"
+  },
+  {
+    "slugEn": "piriformis-smr",
+    "en": "Piriformis-SMR",
+    "ro": "Masaj cu rola pentru piriform"
+  },
+  {
+    "slugEn": "plank",
+    "en": "Plank",
+    "ro": "Planșă (plank)"
+  },
+  {
+    "slugEn": "plate-pinch",
+    "en": "Plate Pinch",
+    "ro": "Prindere de discuri între degete (plate pinch)"
+  },
+  {
+    "slugEn": "plate-twist",
+    "en": "Plate Twist",
+    "ro": "Răsuciri cu discul"
+  },
+  {
+    "slugEn": "platform-hamstring-slides",
+    "en": "Platform Hamstring Slides",
+    "ro": "Alunecări pentru femurali pe platformă"
+  },
+  {
+    "slugEn": "plie-dumbbell-squat",
+    "en": "Plie Dumbbell Squat",
+    "ro": "Genuflexiuni plié cu ganteră"
+  },
+  {
+    "slugEn": "plyo-kettlebell-pushups",
+    "en": "Plyo Kettlebell Pushups",
+    "ro": "Flotări pliometrice pe kettlebell-uri"
+  },
+  {
+    "slugEn": "plyo-push-up",
+    "en": "Plyo Push-up",
+    "ro": "Flotări pliometrice"
+  },
+  {
+    "slugEn": "posterior-tibialis-stretch",
+    "en": "Posterior Tibialis Stretch",
+    "ro": "Stretching pentru tibialul posterior"
+  },
+  {
+    "slugEn": "power-clean",
+    "en": "Power Clean",
+    "ro": "Power clean"
+  },
+  {
+    "slugEn": "power-clean-from-blocks",
+    "en": "Power Clean from Blocks",
+    "ro": "Power clean din blocuri"
+  },
+  {
+    "slugEn": "power-jerk",
+    "en": "Power Jerk",
+    "ro": "Power jerk"
+  },
+  {
+    "slugEn": "power-partials",
+    "en": "Power Partials",
+    "ro": "Ridicări laterale parțiale explozive (power partials)"
+  },
+  {
+    "slugEn": "power-snatch",
+    "en": "Power Snatch",
+    "ro": "Power snatch (smuls)"
+  },
+  {
+    "slugEn": "power-snatch-from-blocks",
+    "en": "Power Snatch from Blocks",
+    "ro": "Power snatch din blocuri"
+  },
+  {
+    "slugEn": "power-stairs",
+    "en": "Power Stairs",
+    "ro": "Urcări pe scări cu greutate (power stairs)"
+  },
+  {
+    "slugEn": "preacher-curl",
+    "en": "Preacher Curl",
+    "ro": "Flexii la banca Scott cu bara"
+  },
+  {
+    "slugEn": "preacher-hammer-dumbbell-curl",
+    "en": "Preacher Hammer Dumbbell Curl",
+    "ro": "Flexii ciocan la banca Scott cu ganteră"
+  },
+  {
+    "slugEn": "press-sit-up",
+    "en": "Press Sit-Up",
+    "ro": "Ridicări de trunchi cu împins cu bara"
+  },
+  {
+    "slugEn": "prone-manual-hamstring",
+    "en": "Prone Manual Hamstring",
+    "ro": "Flexii pentru femurali cu partener, culcat pe burtă"
+  },
+  {
+    "slugEn": "prowler-sprint",
+    "en": "Prowler Sprint",
+    "ro": "Sprint cu sania (prowler)"
+  },
+  {
+    "slugEn": "pull-through",
+    "en": "Pull Through",
+    "ro": "Tras printre picioare la scripete (pull-through)"
+  },
+  {
+    "slugEn": "pullups",
+    "en": "Pullups",
+    "ro": "Tracțiuni (pull-up)"
+  },
+  {
+    "slugEn": "push-up-wide",
+    "en": "Push-Up Wide",
+    "ro": "Flotări cu priză largă"
+  },
+  {
+    "slugEn": "push-ups-close-triceps-position",
+    "en": "Push-Ups - Close Triceps Position",
+    "ro": "Flotări cu priză îngustă pentru triceps"
+  },
+  {
+    "slugEn": "push-ups-with-feet-elevated",
+    "en": "Push-Ups With Feet Elevated",
+    "ro": "Flotări cu picioarele ridicate"
+  },
+  {
+    "slugEn": "push-ups-with-feet-on-an-exercise-ball",
+    "en": "Push-Ups With Feet On An Exercise Ball",
+    "ro": "Flotări cu picioarele pe minge de fitness"
+  },
+  {
+    "slugEn": "push-press",
+    "en": "Push Press",
+    "ro": "Push press (împins cu impuls)"
+  },
+  {
+    "slugEn": "push-press-behind-the-neck",
+    "en": "Push Press - Behind the Neck",
+    "ro": "Push press de la ceafă"
+  },
+  {
+    "slugEn": "push-up-to-side-plank",
+    "en": "Push Up to Side Plank",
+    "ro": "Flotare cu trecere în planșă laterală"
+  },
+  {
+    "slugEn": "pushups",
+    "en": "Pushups",
+    "ro": "Flotări"
+  },
+  {
+    "slugEn": "pushups-close-and-wide-hand-positions",
+    "en": "Pushups (Close and Wide Hand Positions)",
+    "ro": "Flotări cu priză îngustă și largă"
+  },
+  {
+    "slugEn": "pyramid",
+    "en": "Pyramid",
+    "ro": "Piramida pe minge de fitness"
+  },
+  {
+    "slugEn": "quad-stretch",
+    "en": "Quad Stretch",
+    "ro": "Stretching pentru cvadricepși"
+  },
+  {
+    "slugEn": "quadriceps-smr",
+    "en": "Quadriceps-SMR",
+    "ro": "Masaj cu rola pentru cvadricepși"
+  },
+  {
+    "slugEn": "quick-leap",
+    "en": "Quick Leap",
+    "ro": "Salt rapid"
+  },
+  {
+    "slugEn": "rack-delivery",
+    "en": "Rack Delivery",
+    "ro": "Primirea barei pe umeri (rack delivery)"
+  },
+  {
+    "slugEn": "rack-pull-with-bands",
+    "en": "Rack Pull with Bands",
+    "ro": "Îndreptări din rack cu benzi elastice"
+  },
+  {
+    "slugEn": "rack-pulls",
+    "en": "Rack Pulls",
+    "ro": "Îndreptări din rack (rack pull)"
+  },
+  {
+    "slugEn": "rear-leg-raises",
+    "en": "Rear Leg Raises",
+    "ro": "Ridicări de picior înapoi"
+  },
+  {
+    "slugEn": "recumbent-bike",
+    "en": "Recumbent Bike",
+    "ro": "Bicicletă orizontală (recumbent)"
+  },
+  {
+    "slugEn": "return-push-from-stance",
+    "en": "Return Push from Stance",
+    "ro": "Împins de întoarcere cu mingea medicinală"
+  },
+  {
+    "slugEn": "reverse-band-bench-press",
+    "en": "Reverse Band Bench Press",
+    "ro": "Împins la piept cu benzi inverse (reverse band)"
+  },
+  {
+    "slugEn": "reverse-band-box-squat",
+    "en": "Reverse Band Box Squat",
+    "ro": "Genuflexiuni pe ladă cu benzi inverse"
+  },
+  {
+    "slugEn": "reverse-band-deadlift",
+    "en": "Reverse Band Deadlift",
+    "ro": "Îndreptări cu benzi inverse"
+  },
+  {
+    "slugEn": "reverse-band-power-squat",
+    "en": "Reverse Band Power Squat",
+    "ro": "Genuflexiuni power cu benzi inverse"
+  },
+  {
+    "slugEn": "reverse-band-sumo-deadlift",
+    "en": "Reverse Band Sumo Deadlift",
+    "ro": "Îndreptări sumo cu benzi inverse"
+  },
+  {
+    "slugEn": "reverse-barbell-curl",
+    "en": "Reverse Barbell Curl",
+    "ro": "Flexii cu bara, priză pronată"
+  },
+  {
+    "slugEn": "reverse-barbell-preacher-curls",
+    "en": "Reverse Barbell Preacher Curls",
+    "ro": "Flexii la banca Scott cu bara EZ, priză pronată"
+  },
+  {
+    "slugEn": "reverse-cable-curl",
+    "en": "Reverse Cable Curl",
+    "ro": "Flexii la scripete, priză pronată"
+  },
+  {
+    "slugEn": "reverse-crunch",
+    "en": "Reverse Crunch",
+    "ro": "Abdomene inverse"
+  },
+  {
+    "slugEn": "reverse-flyes",
+    "en": "Reverse Flyes",
+    "ro": "Fluturări inverse cu gantere"
+  },
+  {
+    "slugEn": "reverse-flyes-with-external-rotation",
+    "en": "Reverse Flyes With External Rotation",
+    "ro": "Fluturări inverse cu gantere și rotație externă"
+  },
+  {
+    "slugEn": "reverse-grip-bent-over-rows",
+    "en": "Reverse Grip Bent-Over Rows",
+    "ro": "Ramat aplecat cu bara, priză inversă"
+  },
+  {
+    "slugEn": "reverse-grip-triceps-pushdown",
+    "en": "Reverse Grip Triceps Pushdown",
+    "ro": "Extensii pentru triceps la scripete, priză inversă"
+  },
+  {
+    "slugEn": "reverse-hyperextension",
+    "en": "Reverse Hyperextension",
+    "ro": "Hiperextensii inverse"
+  },
+  {
+    "slugEn": "reverse-machine-flyes",
+    "en": "Reverse Machine Flyes",
+    "ro": "Fluturări inverse la aparat"
+  },
+  {
+    "slugEn": "reverse-plate-curls",
+    "en": "Reverse Plate Curls",
+    "ro": "Flexii cu discul, priză pronată"
+  },
+  {
+    "slugEn": "reverse-triceps-bench-press",
+    "en": "Reverse Triceps Bench Press",
+    "ro": "Împins la piept pentru triceps, priză inversă"
+  },
+  {
+    "slugEn": "rhomboids-smr",
+    "en": "Rhomboids-SMR",
+    "ro": "Masaj cu rola pentru romboizi"
+  },
+  {
+    "slugEn": "rickshaw-carry",
+    "en": "Rickshaw Carry",
+    "ro": "Purtat cu ricșa (strongman)"
+  },
+  {
+    "slugEn": "rickshaw-deadlift",
+    "en": "Rickshaw Deadlift",
+    "ro": "Îndreptări cu ricșa (strongman)"
+  },
+  {
+    "slugEn": "ring-dips",
+    "en": "Ring Dips",
+    "ro": "Flotări la inele (dips)"
+  },
+  {
+    "slugEn": "rocket-jump",
+    "en": "Rocket Jump",
+    "ro": "Săritura rachetă"
+  },
+  {
+    "slugEn": "rocking-standing-calf-raise",
+    "en": "Rocking Standing Calf Raise",
+    "ro": "Ridicări pe vârfuri din picioare, cu balans pe călcâie"
+  },
+  {
+    "slugEn": "rocky-pull-ups-pulldowns",
+    "en": "Rocky Pull-Ups/Pulldowns",
+    "ro": "Tracțiuni Rocky (la piept și la ceafă)"
+  },
+  {
+    "slugEn": "romanian-deadlift",
+    "en": "Romanian Deadlift",
+    "ro": "Îndreptări românești (RDL)"
+  },
+  {
+    "slugEn": "romanian-deadlift-from-deficit",
+    "en": "Romanian Deadlift from Deficit",
+    "ro": "Îndreptări românești din deficit"
+  },
+  {
+    "slugEn": "rope-climb",
+    "en": "Rope Climb",
+    "ro": "Cățărare pe frânghie"
+  },
+  {
+    "slugEn": "rope-crunch",
+    "en": "Rope Crunch",
+    "ro": "Abdomene la scripete cu frânghie"
+  },
+  {
+    "slugEn": "rope-jumping",
+    "en": "Rope Jumping",
+    "ro": "Sărituri cu coarda"
+  },
+  {
+    "slugEn": "rope-straight-arm-pulldown",
+    "en": "Rope Straight-Arm Pulldown",
+    "ro": "Tras cu brațele întinse la scripete, cu frânghie"
+  },
+  {
+    "slugEn": "round-the-world-shoulder-stretch",
+    "en": "Round The World Shoulder Stretch",
+    "ro": "Stretching circular pentru umeri"
+  },
+  {
+    "slugEn": "rowing-on-water",
+    "en": "Rowing, On Water",
+    "ro": "Canotaj pe apă"
+  },
+  {
+    "slugEn": "rowing-stationary",
+    "en": "Rowing, Stationary",
+    "ro": "Canotaj la aparat"
+  },
+  {
+    "slugEn": "runner-s-stretch",
+    "en": "Runner's Stretch",
+    "ro": "Întinderea alergătorului"
+  },
+  {
+    "slugEn": "running-treadmill",
+    "en": "Running, Treadmill",
+    "ro": "Alergare pe bandă"
+  },
+  {
+    "slugEn": "russian-twist",
+    "en": "Russian Twist",
+    "ro": "Răsuciri rusești (russian twist)"
+  },
+  {
+    "slugEn": "sandbag-load",
+    "en": "Sandbag Load",
+    "ro": "Încărcarea sacului cu nisip (strongman)"
+  },
+  {
+    "slugEn": "scapular-pull-up",
+    "en": "Scapular Pull-Up",
+    "ro": "Tracțiuni scapulare"
+  },
+  {
+    "slugEn": "scissor-kick",
+    "en": "Scissor Kick",
+    "ro": "Foarfece cu picioarele"
+  },
+  {
+    "slugEn": "scissors-jump",
+    "en": "Scissors Jump",
+    "ro": "Sărituri foarfece"
+  },
+  {
+    "slugEn": "seated-band-hamstring-curl",
+    "en": "Seated Band Hamstring Curl",
+    "ro": "Flexii pentru femurali așezat, cu bandă elastică"
+  },
+  {
+    "slugEn": "seated-barbell-military-press",
+    "en": "Seated Barbell Military Press",
+    "ro": "Împins militar așezat cu bara"
+  },
+  {
+    "slugEn": "seated-barbell-twist",
+    "en": "Seated Barbell Twist",
+    "ro": "Răsuciri așezat cu bara"
+  },
+  {
+    "slugEn": "seated-bent-over-one-arm-dumbbell-triceps-extension",
+    "en": "Seated Bent-Over One-Arm Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu ganteră, așezat aplecat, cu o mână"
+  },
+  {
+    "slugEn": "seated-bent-over-rear-delt-raise",
+    "en": "Seated Bent-Over Rear Delt Raise",
+    "ro": "Ridicări pentru deltoidul posterior, așezat aplecat"
+  },
+  {
+    "slugEn": "seated-bent-over-two-arm-dumbbell-triceps-extension",
+    "en": "Seated Bent-Over Two-Arm Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu gantere, așezat aplecat"
+  },
+  {
+    "slugEn": "seated-biceps",
+    "en": "Seated Biceps",
+    "ro": "Stretching pentru biceps așezat"
+  },
+  {
+    "slugEn": "seated-cable-rows",
+    "en": "Seated Cable Rows",
+    "ro": "Ramat așezat la scripete"
+  },
+  {
+    "slugEn": "seated-cable-shoulder-press",
+    "en": "Seated Cable Shoulder Press",
+    "ro": "Împins pentru umeri așezat la scripete"
+  },
+  {
+    "slugEn": "seated-calf-raise",
+    "en": "Seated Calf Raise",
+    "ro": "Ridicări pe vârfuri așezat la aparat"
+  },
+  {
+    "slugEn": "seated-calf-stretch",
+    "en": "Seated Calf Stretch",
+    "ro": "Stretching pentru gambe așezat"
+  },
+  {
+    "slugEn": "seated-close-grip-concentration-barbell-curl",
+    "en": "Seated Close-Grip Concentration Barbell Curl",
+    "ro": "Flexii concentrate cu bara așezat, priză îngustă"
+  },
+  {
+    "slugEn": "seated-dumbbell-curl",
+    "en": "Seated Dumbbell Curl",
+    "ro": "Flexii cu gantere așezat"
+  },
+  {
+    "slugEn": "seated-dumbbell-inner-biceps-curl",
+    "en": "Seated Dumbbell Inner Biceps Curl",
+    "ro": "Flexii pentru biceps interior cu gantere, așezat"
+  },
+  {
+    "slugEn": "seated-dumbbell-palms-down-wrist-curl",
+    "en": "Seated Dumbbell Palms-Down Wrist Curl",
+    "ro": "Flexii din încheietură cu gantere așezat, palmele în jos"
+  },
+  {
+    "slugEn": "seated-dumbbell-palms-up-wrist-curl",
+    "en": "Seated Dumbbell Palms-Up Wrist Curl",
+    "ro": "Flexii din încheietură cu gantere așezat, palmele în sus"
+  },
+  {
+    "slugEn": "seated-dumbbell-press",
+    "en": "Seated Dumbbell Press",
+    "ro": "Împins pentru umeri așezat cu gantere"
+  },
+  {
+    "slugEn": "seated-flat-bench-leg-pull-in",
+    "en": "Seated Flat Bench Leg Pull-In",
+    "ro": "Tras genunchii la piept, așezat pe bancă"
+  },
+  {
+    "slugEn": "seated-floor-hamstring-stretch",
+    "en": "Seated Floor Hamstring Stretch",
+    "ro": "Stretching pentru femurali așezat pe sol"
+  },
+  {
+    "slugEn": "seated-front-deltoid",
+    "en": "Seated Front Deltoid",
+    "ro": "Stretching pentru deltoidul anterior, așezat"
+  },
+  {
+    "slugEn": "seated-glute",
+    "en": "Seated Glute",
+    "ro": "Stretching pentru fesieri așezat"
+  },
+  {
+    "slugEn": "seated-good-mornings",
+    "en": "Seated Good Mornings",
+    "ro": "Good morning așezat"
+  },
+  {
+    "slugEn": "seated-hamstring",
+    "en": "Seated Hamstring",
+    "ro": "Stretching pentru femurali așezat"
+  },
+  {
+    "slugEn": "seated-hamstring-and-calf-stretch",
+    "en": "Seated Hamstring and Calf Stretch",
+    "ro": "Stretching pentru femurali și gambe așezat"
+  },
+  {
+    "slugEn": "seated-head-harness-neck-resistance",
+    "en": "Seated Head Harness Neck Resistance",
+    "ro": "Exerciții pentru gât cu ham pentru cap, așezat"
+  },
+  {
+    "slugEn": "seated-leg-curl",
+    "en": "Seated Leg Curl",
+    "ro": "Flexii pentru femurali așezat la aparat"
+  },
+  {
+    "slugEn": "seated-leg-tucks",
+    "en": "Seated Leg Tucks",
+    "ro": "Tras genunchii la piept din așezat"
+  },
+  {
+    "slugEn": "seated-one-arm-dumbbell-palms-down-wrist-curl",
+    "en": "Seated One-Arm Dumbbell Palms-Down Wrist Curl",
+    "ro": "Flexii din încheietură cu ganteră, cu o mână, palma în jos"
+  },
+  {
+    "slugEn": "seated-one-arm-dumbbell-palms-up-wrist-curl",
+    "en": "Seated One-Arm Dumbbell Palms-Up Wrist Curl",
+    "ro": "Flexii din încheietură cu ganteră, cu o mână, palma în sus"
+  },
+  {
+    "slugEn": "seated-one-arm-cable-pulley-rows",
+    "en": "Seated One-arm Cable Pulley Rows",
+    "ro": "Ramat așezat la scripete, cu o mână"
+  },
+  {
+    "slugEn": "seated-overhead-stretch",
+    "en": "Seated Overhead Stretch",
+    "ro": "Întindere așezat cu brațele deasupra capului"
+  },
+  {
+    "slugEn": "seated-palm-up-barbell-wrist-curl",
+    "en": "Seated Palm-Up Barbell Wrist Curl",
+    "ro": "Flexii din încheietură cu bara așezat, palmele în sus"
+  },
+  {
+    "slugEn": "seated-palms-down-barbell-wrist-curl",
+    "en": "Seated Palms-Down Barbell Wrist Curl",
+    "ro": "Flexii din încheietură cu bara așezat, palmele în jos"
+  },
+  {
+    "slugEn": "seated-side-lateral-raise",
+    "en": "Seated Side Lateral Raise",
+    "ro": "Ridicări laterale așezat cu gantere"
+  },
+  {
+    "slugEn": "seated-triceps-press",
+    "en": "Seated Triceps Press",
+    "ro": "Extensii pentru triceps deasupra capului, așezat"
+  },
+  {
+    "slugEn": "seated-two-arm-palms-up-low-pulley-wrist-curl",
+    "en": "Seated Two-Arm Palms-Up Low-Pulley Wrist Curl",
+    "ro": "Flexii din încheietură la scripetele de jos, palmele în sus"
+  },
+  {
+    "slugEn": "see-saw-press-alternating-side-press",
+    "en": "See-Saw Press (Alternating Side Press)",
+    "ro": "Împins balansoar cu gantere (alternativ lateral)"
+  },
+  {
+    "slugEn": "shadow-boxing",
+    "en": "Shadow Boxing",
+    "ro": "Box cu umbra (shadow boxing)"
+  },
+  {
+    "slugEn": "shotgun-row",
+    "en": "Shotgun Row",
+    "ro": "Ramat cu o mână la scripete, cu rotație (shotgun row)"
+  },
+  {
+    "slugEn": "shoulder-circles",
+    "en": "Shoulder Circles",
+    "ro": "Rotații ale umerilor"
+  },
+  {
+    "slugEn": "shoulder-press-with-bands",
+    "en": "Shoulder Press - With Bands",
+    "ro": "Împins pentru umeri cu bandă elastică"
+  },
+  {
+    "slugEn": "shoulder-raise",
+    "en": "Shoulder Raise",
+    "ro": "Ridicări ale umerilor"
+  },
+  {
+    "slugEn": "shoulder-stretch",
+    "en": "Shoulder Stretch",
+    "ro": "Stretching pentru umeri"
+  },
+  {
+    "slugEn": "side-lying-floor-stretch",
+    "en": "Side-Lying Floor Stretch",
+    "ro": "Întindere culcat lateral pe sol"
+  },
+  {
+    "slugEn": "side-bridge",
+    "en": "Side Bridge",
+    "ro": "Planșă laterală"
+  },
+  {
+    "slugEn": "side-hop-sprint",
+    "en": "Side Hop-Sprint",
+    "ro": "Sărituri laterale și sprint"
+  },
+  {
+    "slugEn": "side-jackknife",
+    "en": "Side Jackknife",
+    "ro": "Abdomene briceag laterale"
+  },
+  {
+    "slugEn": "side-lateral-raise",
+    "en": "Side Lateral Raise",
+    "ro": "Ridicări laterale cu gantere"
+  },
+  {
+    "slugEn": "side-laterals-to-front-raise",
+    "en": "Side Laterals to Front Raise",
+    "ro": "Ridicări laterale și frontale cu gantere"
+  },
+  {
+    "slugEn": "side-leg-raises",
+    "en": "Side Leg Raises",
+    "ro": "Ridicări laterale de picior"
+  },
+  {
+    "slugEn": "side-lying-groin-stretch",
+    "en": "Side Lying Groin Stretch",
+    "ro": "Stretching pentru zona inghinală culcat lateral"
+  },
+  {
+    "slugEn": "side-neck-stretch",
+    "en": "Side Neck Stretch",
+    "ro": "Stretching lateral pentru gât"
+  },
+  {
+    "slugEn": "side-standing-long-jump",
+    "en": "Side Standing Long Jump",
+    "ro": "Săritură laterală în lungime de pe loc"
+  },
+  {
+    "slugEn": "side-to-side-chins",
+    "en": "Side To Side Chins",
+    "ro": "Tracțiuni dintr-o parte în alta"
+  },
+  {
+    "slugEn": "side-wrist-pull",
+    "en": "Side Wrist Pull",
+    "ro": "Întindere laterală trăgând de încheietură"
+  },
+  {
+    "slugEn": "side-to-side-box-shuffle",
+    "en": "Side to Side Box Shuffle",
+    "ro": "Pași laterali peste ladă"
+  },
+  {
+    "slugEn": "single-arm-cable-crossover",
+    "en": "Single-Arm Cable Crossover",
+    "ro": "Fluturări la scripete, cu o mână"
+  },
+  {
+    "slugEn": "single-arm-linear-jammer",
+    "en": "Single-Arm Linear Jammer",
+    "ro": "Împins exploziv la landmine, cu o mână"
+  },
+  {
+    "slugEn": "single-arm-push-up",
+    "en": "Single-Arm Push-Up",
+    "ro": "Flotări pe o mână"
+  },
+  {
+    "slugEn": "single-cone-sprint-drill",
+    "en": "Single-Cone Sprint Drill",
+    "ro": "Exercițiu de sprint cu un con"
+  },
+  {
+    "slugEn": "single-leg-high-box-squat",
+    "en": "Single-Leg High Box Squat",
+    "ro": "Genuflexiuni pe un picior pe ladă înaltă"
+  },
+  {
+    "slugEn": "single-leg-hop-progression",
+    "en": "Single-Leg Hop Progression",
+    "ro": "Progresie de sărituri pe un picior"
+  },
+  {
+    "slugEn": "single-leg-lateral-hop",
+    "en": "Single-Leg Lateral Hop",
+    "ro": "Sărituri laterale pe un picior"
+  },
+  {
+    "slugEn": "single-leg-leg-extension",
+    "en": "Single-Leg Leg Extension",
+    "ro": "Extensii pentru cvadricepși pe un picior"
+  },
+  {
+    "slugEn": "single-leg-stride-jump",
+    "en": "Single-Leg Stride Jump",
+    "ro": "Sărituri cu pas lung pe un picior"
+  },
+  {
+    "slugEn": "single-dumbbell-raise",
+    "en": "Single Dumbbell Raise",
+    "ro": "Ridicări frontale cu o ganteră"
+  },
+  {
+    "slugEn": "single-leg-butt-kick",
+    "en": "Single Leg Butt Kick",
+    "ro": "Călcâie la fesieri, pe un picior"
+  },
+  {
+    "slugEn": "single-leg-glute-bridge",
+    "en": "Single Leg Glute Bridge",
+    "ro": "Pod pentru fesieri pe un picior"
+  },
+  {
+    "slugEn": "single-leg-push-off",
+    "en": "Single Leg Push-off",
+    "ro": "Împingere pe un picior de pe ladă"
+  },
+  {
+    "slugEn": "sit-up",
+    "en": "Sit-Up",
+    "ro": "Ridicări de trunchi (sit-up)"
+  },
+  {
+    "slugEn": "sit-squats",
+    "en": "Sit Squats",
+    "ro": "Genuflexiuni până la așezare"
+  },
+  {
+    "slugEn": "skating",
+    "en": "Skating",
+    "ro": "Patinaj"
+  },
+  {
+    "slugEn": "sled-drag-harness",
+    "en": "Sled Drag - Harness",
+    "ro": "Tras sania cu hamul"
+  },
+  {
+    "slugEn": "sled-overhead-backward-walk",
+    "en": "Sled Overhead Backward Walk",
+    "ro": "Mers înapoi cu sania, brațele deasupra capului"
+  },
+  {
+    "slugEn": "sled-overhead-triceps-extension",
+    "en": "Sled Overhead Triceps Extension",
+    "ro": "Extensii pentru triceps deasupra capului cu sania"
+  },
+  {
+    "slugEn": "sled-push",
+    "en": "Sled Push",
+    "ro": "Împins sania"
+  },
+  {
+    "slugEn": "sled-reverse-flye",
+    "en": "Sled Reverse Flye",
+    "ro": "Fluturări inverse cu sania"
+  },
+  {
+    "slugEn": "sled-row",
+    "en": "Sled Row",
+    "ro": "Ramat cu sania"
+  },
+  {
+    "slugEn": "sledgehammer-swings",
+    "en": "Sledgehammer Swings",
+    "ro": "Lovituri cu barosul"
+  },
+  {
+    "slugEn": "smith-incline-shoulder-raise",
+    "en": "Smith Incline Shoulder Raise",
+    "ro": "Ridicări ale umerilor la aparatul Smith pe banca înclinată"
+  },
+  {
+    "slugEn": "smith-machine-behind-the-back-shrug",
+    "en": "Smith Machine Behind the Back Shrug",
+    "ro": "Ridicări de umeri la aparatul Smith, cu bara la spate"
+  },
+  {
+    "slugEn": "smith-machine-bench-press",
+    "en": "Smith Machine Bench Press",
+    "ro": "Împins la piept la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-bent-over-row",
+    "en": "Smith Machine Bent Over Row",
+    "ro": "Ramat aplecat la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-calf-raise",
+    "en": "Smith Machine Calf Raise",
+    "ro": "Ridicări pe vârfuri la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-close-grip-bench-press",
+    "en": "Smith Machine Close-Grip Bench Press",
+    "ro": "Împins la piept la aparatul Smith, priză îngustă"
+  },
+  {
+    "slugEn": "smith-machine-decline-press",
+    "en": "Smith Machine Decline Press",
+    "ro": "Împins la piept declinat la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-hang-power-clean",
+    "en": "Smith Machine Hang Power Clean",
+    "ro": "Power clean din atârnare la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-hip-raise",
+    "en": "Smith Machine Hip Raise",
+    "ro": "Ridicări de bazin la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-incline-bench-press",
+    "en": "Smith Machine Incline Bench Press",
+    "ro": "Împins înclinat la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-leg-press",
+    "en": "Smith Machine Leg Press",
+    "ro": "Presă pentru picioare la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-one-arm-upright-row",
+    "en": "Smith Machine One-Arm Upright Row",
+    "ro": "Ramat vertical la aparatul Smith, cu o mână"
+  },
+  {
+    "slugEn": "smith-machine-overhead-shoulder-press",
+    "en": "Smith Machine Overhead Shoulder Press",
+    "ro": "Împins pentru umeri la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-pistol-squat",
+    "en": "Smith Machine Pistol Squat",
+    "ro": "Genuflexiuni pistol la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-reverse-calf-raises",
+    "en": "Smith Machine Reverse Calf Raises",
+    "ro": "Ridicări pe călcâie la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-squat",
+    "en": "Smith Machine Squat",
+    "ro": "Genuflexiuni la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-stiff-legged-deadlift",
+    "en": "Smith Machine Stiff-Legged Deadlift",
+    "ro": "Îndreptări cu picioarele întinse la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-machine-upright-row",
+    "en": "Smith Machine Upright Row",
+    "ro": "Ramat vertical la aparatul Smith"
+  },
+  {
+    "slugEn": "smith-single-leg-split-squat",
+    "en": "Smith Single-Leg Split Squat",
+    "ro": "Genuflexiuni în fandare pe un picior la aparatul Smith"
+  },
+  {
+    "slugEn": "snatch",
+    "en": "Snatch",
+    "ro": "Smuls (snatch)"
+  },
+  {
+    "slugEn": "snatch-balance",
+    "en": "Snatch Balance",
+    "ro": "Echilibrare la smuls (snatch balance)"
+  },
+  {
+    "slugEn": "snatch-deadlift",
+    "en": "Snatch Deadlift",
+    "ro": "Îndreptări de smuls"
+  },
+  {
+    "slugEn": "snatch-pull",
+    "en": "Snatch Pull",
+    "ro": "Tracțiune de smuls (snatch pull)"
+  },
+  {
+    "slugEn": "snatch-shrug",
+    "en": "Snatch Shrug",
+    "ro": "Ridicări de umeri de smuls"
+  },
+  {
+    "slugEn": "snatch-from-blocks",
+    "en": "Snatch from Blocks",
+    "ro": "Smuls din blocuri"
+  },
+  {
+    "slugEn": "speed-band-overhead-triceps",
+    "en": "Speed Band Overhead Triceps",
+    "ro": "Extensii rapide pentru triceps deasupra capului cu bandă"
+  },
+  {
+    "slugEn": "speed-box-squat",
+    "en": "Speed Box Squat",
+    "ro": "Genuflexiuni rapide pe ladă"
+  },
+  {
+    "slugEn": "speed-squats",
+    "en": "Speed Squats",
+    "ro": "Genuflexiuni rapide cu bara"
+  },
+  {
+    "slugEn": "spell-caster",
+    "en": "Spell Caster",
+    "ro": "Vrăjitorul cu gantere (spell caster)"
+  },
+  {
+    "slugEn": "spider-crawl",
+    "en": "Spider Crawl",
+    "ro": "Târâre păianjen"
+  },
+  {
+    "slugEn": "spider-curl",
+    "en": "Spider Curl",
+    "ro": "Flexii păianjen cu bara EZ (spider curl)"
+  },
+  {
+    "slugEn": "spinal-stretch",
+    "en": "Spinal Stretch",
+    "ro": "Întindere pentru coloană"
+  },
+  {
+    "slugEn": "split-clean",
+    "en": "Split Clean",
+    "ro": "Clean cu fandare (split clean)"
+  },
+  {
+    "slugEn": "split-jerk",
+    "en": "Split Jerk",
+    "ro": "Jerk cu fandare (split jerk)"
+  },
+  {
+    "slugEn": "split-jump",
+    "en": "Split Jump",
+    "ro": "Sărituri în fandare"
+  },
+  {
+    "slugEn": "split-snatch",
+    "en": "Split Snatch",
+    "ro": "Smuls cu fandare"
+  },
+  {
+    "slugEn": "split-squat-with-dumbbells",
+    "en": "Split Squat with Dumbbells",
+    "ro": "Genuflexiuni în fandare cu gantere"
+  },
+  {
+    "slugEn": "split-squats",
+    "en": "Split Squats",
+    "ro": "Genuflexiuni în fandare (split squat)"
+  },
+  {
+    "slugEn": "squat-jerk",
+    "en": "Squat Jerk",
+    "ro": "Jerk cu genuflexiune"
+  },
+  {
+    "slugEn": "squat-with-bands",
+    "en": "Squat with Bands",
+    "ro": "Genuflexiuni cu bara și benzi elastice"
+  },
+  {
+    "slugEn": "squat-with-chains",
+    "en": "Squat with Chains",
+    "ro": "Genuflexiuni cu bara și lanțuri"
+  },
+  {
+    "slugEn": "squat-with-plate-movers",
+    "en": "Squat with Plate Movers",
+    "ro": "Genuflexiuni cu mutarea discurilor"
+  },
+  {
+    "slugEn": "squats-with-bands",
+    "en": "Squats - With Bands",
+    "ro": "Genuflexiuni cu bandă elastică"
+  },
+  {
+    "slugEn": "stairmaster",
+    "en": "Stairmaster",
+    "ro": "Stepper (Stairmaster)"
+  },
+  {
+    "slugEn": "standing-alternating-dumbbell-press",
+    "en": "Standing Alternating Dumbbell Press",
+    "ro": "Împins alternativ cu gantere din picioare"
+  },
+  {
+    "slugEn": "standing-barbell-calf-raise",
+    "en": "Standing Barbell Calf Raise",
+    "ro": "Ridicări pe vârfuri din picioare cu bara"
+  },
+  {
+    "slugEn": "standing-barbell-press-behind-neck",
+    "en": "Standing Barbell Press Behind Neck",
+    "ro": "Împins de la ceafă cu bara, din picioare"
+  },
+  {
+    "slugEn": "standing-bent-over-one-arm-dumbbell-triceps-extension",
+    "en": "Standing Bent-Over One-Arm Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu ganteră, aplecat, cu o mână"
+  },
+  {
+    "slugEn": "standing-bent-over-two-arm-dumbbell-triceps-extension",
+    "en": "Standing Bent-Over Two-Arm Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu gantere, aplecat"
+  },
+  {
+    "slugEn": "standing-biceps-cable-curl",
+    "en": "Standing Biceps Cable Curl",
+    "ro": "Flexii la scripete din picioare"
+  },
+  {
+    "slugEn": "standing-biceps-stretch",
+    "en": "Standing Biceps Stretch",
+    "ro": "Stretching pentru biceps din picioare"
+  },
+  {
+    "slugEn": "standing-bradford-press",
+    "en": "Standing Bradford Press",
+    "ro": "Împins Bradford din picioare"
+  },
+  {
+    "slugEn": "standing-cable-chest-press",
+    "en": "Standing Cable Chest Press",
+    "ro": "Împins la piept la scripete, din picioare"
+  },
+  {
+    "slugEn": "standing-cable-lift",
+    "en": "Standing Cable Lift",
+    "ro": "Ridicări diagonale la scripete, din picioare"
+  },
+  {
+    "slugEn": "standing-cable-wood-chop",
+    "en": "Standing Cable Wood Chop",
+    "ro": "Tăietorul de lemne la scripete (wood chop)"
+  },
+  {
+    "slugEn": "standing-calf-raises",
+    "en": "Standing Calf Raises",
+    "ro": "Ridicări pe vârfuri din picioare la aparat"
+  },
+  {
+    "slugEn": "standing-concentration-curl",
+    "en": "Standing Concentration Curl",
+    "ro": "Flexii concentrate din picioare"
+  },
+  {
+    "slugEn": "standing-dumbbell-calf-raise",
+    "en": "Standing Dumbbell Calf Raise",
+    "ro": "Ridicări pe vârfuri din picioare cu gantere"
+  },
+  {
+    "slugEn": "standing-dumbbell-press",
+    "en": "Standing Dumbbell Press",
+    "ro": "Împins pentru umeri din picioare cu gantere"
+  },
+  {
+    "slugEn": "standing-dumbbell-reverse-curl",
+    "en": "Standing Dumbbell Reverse Curl",
+    "ro": "Flexii cu gantere din picioare, priză pronată"
+  },
+  {
+    "slugEn": "standing-dumbbell-straight-arm-front-delt-raise-above-head",
+    "en": "Standing Dumbbell Straight-Arm Front Delt Raise Above Head",
+    "ro": "Ridicări frontale cu ganteră până deasupra capului"
+  },
+  {
+    "slugEn": "standing-dumbbell-triceps-extension",
+    "en": "Standing Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu ganteră, din picioare"
+  },
+  {
+    "slugEn": "standing-dumbbell-upright-row",
+    "en": "Standing Dumbbell Upright Row",
+    "ro": "Ramat vertical cu gantere"
+  },
+  {
+    "slugEn": "standing-elevated-quad-stretch",
+    "en": "Standing Elevated Quad Stretch",
+    "ro": "Stretching pentru cvadricepși cu piciorul sprijinit sus"
+  },
+  {
+    "slugEn": "standing-front-barbell-raise-over-head",
+    "en": "Standing Front Barbell Raise Over Head",
+    "ro": "Ridicări frontale cu bara până deasupra capului"
+  },
+  {
+    "slugEn": "standing-gastrocnemius-calf-stretch",
+    "en": "Standing Gastrocnemius Calf Stretch",
+    "ro": "Stretching pentru gastrocnemian din picioare"
+  },
+  {
+    "slugEn": "standing-hamstring-and-calf-stretch",
+    "en": "Standing Hamstring and Calf Stretch",
+    "ro": "Stretching pentru femurali și gambe din picioare"
+  },
+  {
+    "slugEn": "standing-hip-circles",
+    "en": "Standing Hip Circles",
+    "ro": "Rotații de șold din picioare"
+  },
+  {
+    "slugEn": "standing-hip-flexors",
+    "en": "Standing Hip Flexors",
+    "ro": "Stretching pentru flexorii șoldului din picioare"
+  },
+  {
+    "slugEn": "standing-inner-biceps-curl",
+    "en": "Standing Inner-Biceps Curl",
+    "ro": "Flexii pentru biceps interior din picioare"
+  },
+  {
+    "slugEn": "standing-lateral-stretch",
+    "en": "Standing Lateral Stretch",
+    "ro": "Întindere laterală din picioare"
+  },
+  {
+    "slugEn": "standing-leg-curl",
+    "en": "Standing Leg Curl",
+    "ro": "Flexii pentru femurali din picioare la aparat"
+  },
+  {
+    "slugEn": "standing-long-jump",
+    "en": "Standing Long Jump",
+    "ro": "Săritură în lungime de pe loc"
+  },
+  {
+    "slugEn": "standing-low-pulley-deltoid-raise",
+    "en": "Standing Low-Pulley Deltoid Raise",
+    "ro": "Ridicări laterale la scripetele de jos, din picioare"
+  },
+  {
+    "slugEn": "standing-low-pulley-one-arm-triceps-extension",
+    "en": "Standing Low-Pulley One-Arm Triceps Extension",
+    "ro": "Extensii pentru triceps la scripetele de jos, cu o mână"
+  },
+  {
+    "slugEn": "standing-military-press",
+    "en": "Standing Military Press",
+    "ro": "Împins militar din picioare (military press)"
+  },
+  {
+    "slugEn": "standing-olympic-plate-hand-squeeze",
+    "en": "Standing Olympic Plate Hand Squeeze",
+    "ro": "Strângere de discuri olimpice cu palma"
+  },
+  {
+    "slugEn": "standing-one-arm-cable-curl",
+    "en": "Standing One-Arm Cable Curl",
+    "ro": "Flexii la scripete cu o mână, din picioare"
+  },
+  {
+    "slugEn": "standing-one-arm-dumbbell-curl-over-incline-bench",
+    "en": "Standing One-Arm Dumbbell Curl Over Incline Bench",
+    "ro": "Flexii cu ganteră peste banca înclinată, cu o mână"
+  },
+  {
+    "slugEn": "standing-one-arm-dumbbell-triceps-extension",
+    "en": "Standing One-Arm Dumbbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu ganteră, cu o mână, din picioare"
+  },
+  {
+    "slugEn": "standing-overhead-barbell-triceps-extension",
+    "en": "Standing Overhead Barbell Triceps Extension",
+    "ro": "Extensii pentru triceps cu bara deasupra capului, din picioare"
+  },
+  {
+    "slugEn": "standing-palm-in-one-arm-dumbbell-press",
+    "en": "Standing Palm-In One-Arm Dumbbell Press",
+    "ro": "Împins pentru umeri cu ganteră, priză neutră, cu o mână"
+  },
+  {
+    "slugEn": "standing-palms-in-dumbbell-press",
+    "en": "Standing Palms-In Dumbbell Press",
+    "ro": "Împins pentru umeri cu gantere, priză neutră"
+  },
+  {
+    "slugEn": "standing-palms-up-barbell-behind-the-back-wrist-curl",
+    "en": "Standing Palms-Up Barbell Behind The Back Wrist Curl",
+    "ro": "Flexii din încheietură cu bara la spate, din picioare"
+  },
+  {
+    "slugEn": "standing-pelvic-tilt",
+    "en": "Standing Pelvic Tilt",
+    "ro": "Bascularea bazinului din picioare"
+  },
+  {
+    "slugEn": "standing-rope-crunch",
+    "en": "Standing Rope Crunch",
+    "ro": "Abdomene la scripete cu frânghie, din picioare"
+  },
+  {
+    "slugEn": "standing-soleus-and-achilles-stretch",
+    "en": "Standing Soleus And Achilles Stretch",
+    "ro": "Stretching pentru solear și tendonul lui Ahile"
+  },
+  {
+    "slugEn": "standing-toe-touches",
+    "en": "Standing Toe Touches",
+    "ro": "Atingerea vârfurilor din picioare"
+  },
+  {
+    "slugEn": "standing-towel-triceps-extension",
+    "en": "Standing Towel Triceps Extension",
+    "ro": "Extensii pentru triceps cu prosopul, din picioare"
+  },
+  {
+    "slugEn": "standing-two-arm-overhead-throw",
+    "en": "Standing Two-Arm Overhead Throw",
+    "ro": "Aruncare deasupra capului cu mingea medicinală, din picioare"
+  },
+  {
+    "slugEn": "star-jump",
+    "en": "Star Jump",
+    "ro": "Săritura stea"
+  },
+  {
+    "slugEn": "step-up-with-knee-raise",
+    "en": "Step-up with Knee Raise",
+    "ro": "Urcări pe bancă cu ridicarea genunchiului"
+  },
+  {
+    "slugEn": "step-mill",
+    "en": "Step Mill",
+    "ro": "Scări rulante (step mill)"
+  },
+  {
+    "slugEn": "stiff-legged-barbell-deadlift",
+    "en": "Stiff-Legged Barbell Deadlift",
+    "ro": "Îndreptări cu picioarele întinse cu bara"
+  },
+  {
+    "slugEn": "stiff-legged-dumbbell-deadlift",
+    "en": "Stiff-Legged Dumbbell Deadlift",
+    "ro": "Îndreptări cu picioarele întinse cu gantere"
+  },
+  {
+    "slugEn": "stiff-leg-barbell-good-morning",
+    "en": "Stiff Leg Barbell Good Morning",
+    "ro": "Good morning cu bara, cu picioarele întinse"
+  },
+  {
+    "slugEn": "stomach-vacuum",
+    "en": "Stomach Vacuum",
+    "ro": "Vacuum abdominal"
+  },
+  {
+    "slugEn": "straight-arm-dumbbell-pullover",
+    "en": "Straight-Arm Dumbbell Pullover",
+    "ro": "Pullover cu ganteră, cu brațele întinse"
+  },
+  {
+    "slugEn": "straight-arm-pulldown",
+    "en": "Straight-Arm Pulldown",
+    "ro": "Tras cu brațele întinse la scripete"
+  },
+  {
+    "slugEn": "straight-bar-bench-mid-rows",
+    "en": "Straight Bar Bench Mid Rows",
+    "ro": "Ramat cu bara dreaptă, așezat pe bancă"
+  },
+  {
+    "slugEn": "straight-raises-on-incline-bench",
+    "en": "Straight Raises on Incline Bench",
+    "ro": "Ridicări cu brațele întinse pe banca înclinată"
+  },
+  {
+    "slugEn": "stride-jump-crossover",
+    "en": "Stride Jump Crossover",
+    "ro": "Sărituri încrucișate cu pas lung"
+  },
+  {
+    "slugEn": "sumo-deadlift",
+    "en": "Sumo Deadlift",
+    "ro": "Îndreptări sumo"
+  },
+  {
+    "slugEn": "sumo-deadlift-with-bands",
+    "en": "Sumo Deadlift with Bands",
+    "ro": "Îndreptări sumo cu benzi elastice"
+  },
+  {
+    "slugEn": "sumo-deadlift-with-chains",
+    "en": "Sumo Deadlift with Chains",
+    "ro": "Îndreptări sumo cu lanțuri"
+  },
+  {
+    "slugEn": "superman",
+    "en": "Superman",
+    "ro": "Superman"
+  },
+  {
+    "slugEn": "supine-chest-throw",
+    "en": "Supine Chest Throw",
+    "ro": "Aruncare de la piept cu mingea medicinală, culcat pe spate"
+  },
+  {
+    "slugEn": "supine-one-arm-overhead-throw",
+    "en": "Supine One-Arm Overhead Throw",
+    "ro": "Aruncare deasupra capului cu o mână, culcat pe spate"
+  },
+  {
+    "slugEn": "supine-two-arm-overhead-throw",
+    "en": "Supine Two-Arm Overhead Throw",
+    "ro": "Aruncare deasupra capului cu ambele mâini, culcat pe spate"
+  },
+  {
+    "slugEn": "suspended-fallout",
+    "en": "Suspended Fallout",
+    "ro": "Rulare înainte cu chingi (fallout)"
+  },
+  {
+    "slugEn": "suspended-push-up",
+    "en": "Suspended Push-Up",
+    "ro": "Flotări cu chingi"
+  },
+  {
+    "slugEn": "suspended-reverse-crunch",
+    "en": "Suspended Reverse Crunch",
+    "ro": "Abdomene inverse cu chingi"
+  },
+  {
+    "slugEn": "suspended-row",
+    "en": "Suspended Row",
+    "ro": "Ramat cu chingi"
+  },
+  {
+    "slugEn": "suspended-split-squat",
+    "en": "Suspended Split Squat",
+    "ro": "Genuflexiuni în fandare cu chingi"
+  },
+  {
+    "slugEn": "svend-press",
+    "en": "Svend Press",
+    "ro": "Împins Svend cu discul"
+  },
+  {
+    "slugEn": "swimming-backstroke",
+    "en": "Swimming, Backstroke",
+    "ro": "Înot spate"
+  },
+  {
+    "slugEn": "swimming-breaststroke",
+    "en": "Swimming, Breaststroke",
+    "ro": "Înot bras"
+  },
+  {
+    "slugEn": "swimming-butterfly",
+    "en": "Swimming, Butterfly",
+    "ro": "Înot fluture"
+  },
+  {
+    "slugEn": "swimming-freestyle",
+    "en": "Swimming, Freestyle",
+    "ro": "Înot liber (craul)"
+  },
+  {
+    "slugEn": "t-bar-row-with-handle",
+    "en": "T-Bar Row with Handle",
+    "ro": "Ramat la bara T cu mâner"
+  },
+  {
+    "slugEn": "tate-press",
+    "en": "Tate Press",
+    "ro": "Împins Tate cu gantere"
+  },
+  {
+    "slugEn": "the-straddle",
+    "en": "The Straddle",
+    "ro": "Întindere cu picioarele depărtate"
+  },
+  {
+    "slugEn": "thigh-abductor",
+    "en": "Thigh Abductor",
+    "ro": "Abducții de șold la aparat"
+  },
+  {
+    "slugEn": "thigh-adductor",
+    "en": "Thigh Adductor",
+    "ro": "Adducții de șold la aparat"
+  },
+  {
+    "slugEn": "tire-flip",
+    "en": "Tire Flip",
+    "ro": "Răsturnarea anvelopei"
+  },
+  {
+    "slugEn": "toe-touchers",
+    "en": "Toe Touchers",
+    "ro": "Atingerea vârfurilor din culcat"
+  },
+  {
+    "slugEn": "torso-rotation",
+    "en": "Torso Rotation",
+    "ro": "Rotații ale trunchiului pe minge de fitness"
+  },
+  {
+    "slugEn": "trail-running-walking",
+    "en": "Trail Running/Walking",
+    "ro": "Alergare sau mers pe trasee"
+  },
+  {
+    "slugEn": "trap-bar-deadlift",
+    "en": "Trap Bar Deadlift",
+    "ro": "Îndreptări cu bara hexagonală (trap bar)"
+  },
+  {
+    "slugEn": "tricep-dumbbell-kickback",
+    "en": "Tricep Dumbbell Kickback",
+    "ro": "Extensii în spate pentru triceps cu ganteră (kickback)"
+  },
+  {
+    "slugEn": "tricep-side-stretch",
+    "en": "Tricep Side Stretch",
+    "ro": "Stretching lateral pentru triceps"
+  },
+  {
+    "slugEn": "triceps-overhead-extension-with-rope",
+    "en": "Triceps Overhead Extension with Rope",
+    "ro": "Extensii pentru triceps deasupra capului cu frânghie"
+  },
+  {
+    "slugEn": "triceps-pushdown",
+    "en": "Triceps Pushdown",
+    "ro": "Extensii pentru triceps la scripete (pushdown)"
+  },
+  {
+    "slugEn": "triceps-pushdown-rope-attachment",
+    "en": "Triceps Pushdown - Rope Attachment",
+    "ro": "Extensii pentru triceps la scripete cu frânghie"
+  },
+  {
+    "slugEn": "triceps-pushdown-v-bar-attachment",
+    "en": "Triceps Pushdown - V-Bar Attachment",
+    "ro": "Extensii pentru triceps la scripete cu bară V"
+  },
+  {
+    "slugEn": "triceps-stretch",
+    "en": "Triceps Stretch",
+    "ro": "Stretching pentru triceps"
+  },
+  {
+    "slugEn": "tuck-crunch",
+    "en": "Tuck Crunch",
+    "ro": "Abdomene cu genunchii strânși"
+  },
+  {
+    "slugEn": "two-arm-dumbbell-preacher-curl",
+    "en": "Two-Arm Dumbbell Preacher Curl",
+    "ro": "Flexii la banca Scott cu gantere"
+  },
+  {
+    "slugEn": "two-arm-kettlebell-clean",
+    "en": "Two-Arm Kettlebell Clean",
+    "ro": "Clean cu kettlebell, cu ambele mâini"
+  },
+  {
+    "slugEn": "two-arm-kettlebell-jerk",
+    "en": "Two-Arm Kettlebell Jerk",
+    "ro": "Jerk cu kettlebell, cu ambele mâini"
+  },
+  {
+    "slugEn": "two-arm-kettlebell-military-press",
+    "en": "Two-Arm Kettlebell Military Press",
+    "ro": "Împins militar cu kettlebell, cu ambele mâini"
+  },
+  {
+    "slugEn": "two-arm-kettlebell-row",
+    "en": "Two-Arm Kettlebell Row",
+    "ro": "Ramat cu kettlebell, cu ambele mâini"
+  },
+  {
+    "slugEn": "underhand-cable-pulldowns",
+    "en": "Underhand Cable Pulldowns",
+    "ro": "Tras la helcometru, priză inversă"
+  },
+  {
+    "slugEn": "upper-back-leg-grab",
+    "en": "Upper Back-Leg Grab",
+    "ro": "Întindere cu prinderea picioarelor"
+  },
+  {
+    "slugEn": "upper-back-stretch",
+    "en": "Upper Back Stretch",
+    "ro": "Stretching pentru partea superioară a spatelui"
+  },
+  {
+    "slugEn": "upright-barbell-row",
+    "en": "Upright Barbell Row",
+    "ro": "Ramat vertical cu bara (upright row)"
+  },
+  {
+    "slugEn": "upright-cable-row",
+    "en": "Upright Cable Row",
+    "ro": "Ramat vertical la scripete"
+  },
+  {
+    "slugEn": "upright-row-with-bands",
+    "en": "Upright Row - With Bands",
+    "ro": "Ramat vertical cu bandă elastică"
+  },
+  {
+    "slugEn": "upward-stretch",
+    "en": "Upward Stretch",
+    "ro": "Întindere în sus"
+  },
+  {
+    "slugEn": "v-bar-pulldown",
+    "en": "V-Bar Pulldown",
+    "ro": "Tras la helcometru cu bară V"
+  },
+  {
+    "slugEn": "v-bar-pullup",
+    "en": "V-Bar Pullup",
+    "ro": "Tracțiuni cu bară V"
+  },
+  {
+    "slugEn": "vertical-swing",
+    "en": "Vertical Swing",
+    "ro": "Balansări verticale cu ganteră"
+  },
+  {
+    "slugEn": "walking-treadmill",
+    "en": "Walking, Treadmill",
+    "ro": "Mers pe bandă"
+  },
+  {
+    "slugEn": "weighted-ball-hyperextension",
+    "en": "Weighted Ball Hyperextension",
+    "ro": "Hiperextensii cu greutate pe minge de fitness"
+  },
+  {
+    "slugEn": "weighted-ball-side-bend",
+    "en": "Weighted Ball Side Bend",
+    "ro": "Aplecări laterale cu greutate pe minge de fitness"
+  },
+  {
+    "slugEn": "weighted-bench-dip",
+    "en": "Weighted Bench Dip",
+    "ro": "Flotări la bancă cu greutate"
+  },
+  {
+    "slugEn": "weighted-crunches",
+    "en": "Weighted Crunches",
+    "ro": "Abdomene cu greutate"
+  },
+  {
+    "slugEn": "weighted-jump-squat",
+    "en": "Weighted Jump Squat",
+    "ro": "Genuflexiuni cu săritură, cu bara"
+  },
+  {
+    "slugEn": "weighted-pull-ups",
+    "en": "Weighted Pull Ups",
+    "ro": "Tracțiuni cu greutate"
+  },
+  {
+    "slugEn": "weighted-sissy-squat",
+    "en": "Weighted Sissy Squat",
+    "ro": "Genuflexiuni sissy cu greutate"
+  },
+  {
+    "slugEn": "weighted-sit-ups-with-bands",
+    "en": "Weighted Sit-Ups - With Bands",
+    "ro": "Ridicări de trunchi cu greutate și bandă elastică"
+  },
+  {
+    "slugEn": "weighted-squat",
+    "en": "Weighted Squat",
+    "ro": "Genuflexiuni cu greutate"
+  },
+  {
+    "slugEn": "wide-grip-barbell-bench-press",
+    "en": "Wide-Grip Barbell Bench Press",
+    "ro": "Împins la piept cu bara, priză largă"
+  },
+  {
+    "slugEn": "wide-grip-decline-barbell-bench-press",
+    "en": "Wide-Grip Decline Barbell Bench Press",
+    "ro": "Împins declinat cu bara, priză largă"
+  },
+  {
+    "slugEn": "wide-grip-decline-barbell-pullover",
+    "en": "Wide-Grip Decline Barbell Pullover",
+    "ro": "Pullover cu bara pe banca declinată, priză largă"
+  },
+  {
+    "slugEn": "wide-grip-lat-pulldown",
+    "en": "Wide-Grip Lat Pulldown",
+    "ro": "Tras la helcometru, priză largă (lat pulldown)"
+  },
+  {
+    "slugEn": "wide-grip-pulldown-behind-the-neck",
+    "en": "Wide-Grip Pulldown Behind The Neck",
+    "ro": "Tras la helcometru la ceafă, priză largă"
+  },
+  {
+    "slugEn": "wide-grip-rear-pull-up",
+    "en": "Wide-Grip Rear Pull-Up",
+    "ro": "Tracțiuni la ceafă, priză largă"
+  },
+  {
+    "slugEn": "wide-grip-standing-barbell-curl",
+    "en": "Wide-Grip Standing Barbell Curl",
+    "ro": "Flexii cu bara din picioare, priză largă"
+  },
+  {
+    "slugEn": "wide-stance-barbell-squat",
+    "en": "Wide Stance Barbell Squat",
+    "ro": "Genuflexiuni cu bara, cu picioarele depărtate"
+  },
+  {
+    "slugEn": "wide-stance-stiff-legs",
+    "en": "Wide Stance Stiff Legs",
+    "ro": "Îndreptări cu picioarele întinse și depărtate"
+  },
+  {
+    "slugEn": "wind-sprints",
+    "en": "Wind Sprints",
+    "ro": "Sprinturi repetate"
+  },
+  {
+    "slugEn": "windmills",
+    "en": "Windmills",
+    "ro": "Moara de vânt (întindere)"
+  },
+  {
+    "slugEn": "world-s-greatest-stretch",
+    "en": "World's Greatest Stretch",
+    "ro": "World's greatest stretch"
+  },
+  {
+    "slugEn": "wrist-circles",
+    "en": "Wrist Circles",
+    "ro": "Rotații ale încheieturilor"
+  },
+  {
+    "slugEn": "wrist-roller",
+    "en": "Wrist Roller",
+    "ro": "Rulou pentru încheieturi (wrist roller)"
+  },
+  {
+    "slugEn": "wrist-rotations-with-straight-bar",
+    "en": "Wrist Rotations with Straight Bar",
+    "ro": "Rotații ale încheieturilor cu bara dreaptă"
+  },
+  {
+    "slugEn": "yoke-walk",
+    "en": "Yoke Walk",
+    "ro": "Mers cu jugul (yoke walk)"
+  },
+  {
+    "slugEn": "zercher-squats",
+    "en": "Zercher Squats",
+    "ro": "Genuflexiuni Zercher"
+  },
+  {
+    "slugEn": "zottman-curl",
+    "en": "Zottman Curl",
+    "ro": "Flexii Zottman"
+  },
+  {
+    "slugEn": "zottman-preacher-curl",
+    "en": "Zottman Preacher Curl",
+    "ro": "Flexii Zottman la banca Scott"
+  },
+  {
+    "slugEn": "barbell-alternating-reverse-lunges",
+    "en": "Barbell Alternating Reverse Lunges",
+    "ro": "Fandări înapoi alternative cu bara"
+  },
+  {
+    "slugEn": "facepulls",
+    "en": "Facepulls",
+    "ro": "Tras la față cu frânghia la scripetele de sus"
+  },
+  {
+    "slugEn": "bench-hops",
+    "en": "Bench Hops",
+    "ro": "Sărituri laterale alternative peste bancă"
+  }
+]

@@ -27,7 +27,7 @@ export default async function AuthSignUpPage() {
           {t("register_terms")}{" "}
           <Link className="font-medium text-primary underline-offset-4 hover:underline" href={paths.privacy}>
             {t("register_privacy")}
-          </Link>{" "}
+          </Link>
           .
         </p>
       </div>

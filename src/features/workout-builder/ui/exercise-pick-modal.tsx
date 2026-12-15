@@ -7,6 +7,7 @@ import { ExerciseAttributeNameEnum } from "@prisma/client";
 import type { ExerciseWithAttributes } from "../types";
 
 import { getExerciseAttributesValueOf } from "@/entities/exercise/shared/muscles";
+import { getExerciseName } from "@/entities/exercise/shared/exercise-name";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
@@ -49,7 +50,7 @@ export function ExercisePickModal({ exercise, muscle, isOpen, onClose, onConfirm
 
   if (!exercise) return null;
 
-  const exerciseName = locale === "fr" ? exercise.name : exercise.nameEn;
+  const exerciseName = getExerciseName(exercise, locale);
   const exerciseDescription = locale === "fr" ? exercise.description : exercise.descriptionEn;
 
   // Extraire les attributs utiles

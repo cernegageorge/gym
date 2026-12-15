@@ -6,6 +6,7 @@ import { getSessionTitle, getSessionDescription, getProgramTitle } from "./trans
 import { getLocalizedMetadata } from "@/shared/config/localized-metadata";
 import { ProgramSessionWithExercises } from "@/entities/program-session/types/program-session.types";
 import { ProgramI18nReference } from "@/entities/program/types/program.types";
+import { getExerciseName } from "@/entities/exercise/shared/exercise-name";
 
 
 export function generateSessionSEOKeywords(session: ProgramSessionWithExercises, program: ProgramI18nReference, locale: Locale): string[] {
@@ -13,25 +14,12 @@ export function generateSessionSEOKeywords(session: ProgramSessionWithExercises,
   const sessionTitle = getSessionTitle(session, locale);
   const programTitle = getProgramTitle(program, locale);
 
-  const exerciseNames = session.exercises.map((ex) => {
-    switch (locale) {
-      case "en":
-        return ex.exercise.nameEn || ex.exercise.name;
-      case "es":
-        return ex.exercise.nameEn || ex.exercise.name; // Using nameEn as fallback since nameEs doesn't exist
-      case "pt":
-        return ex.exercise.nameEn || ex.exercise.name; // Using nameEn as fallback since namePt doesn't exist
-      case "ru":
-        return ex.exercise.nameEn || ex.exercise.name; // Using nameEn as fallback since nameRu doesn't exist
-      case "zh-CN":
-        return ex.exercise.nameEn || ex.exercise.name; // Using nameEn as fallback since nameZhCn doesn't exist
-      default:
-        return ex.exercise.name;
-    }
-  });
+  const exerciseNames = session.exercises.map((ex) => getExerciseName(ex.exercise, locale));
 
   const localizedSessionType =
-    locale === "en"
+    locale === "ro"
+      ? "sesiune de antrenament"
+      : locale === "en"
       ? "workout session"
       : locale === "es"
         ? "sesión de entrenamiento"
@@ -65,7 +53,9 @@ export function generateSessionMetadata(session: ProgramSessionWithExercises, pr
   const title = `${sessionTitle} - ${programTitle}`;
   const description =
     sessionDescription ||
-    (locale === "en"
+    (locale === "ro"
+      ? `Sesiunea ${sessionTitle} din programul ${programTitle}: ${session.exercises.length} exerciții, ~${Math.round(session.exercises.length * 3)} min.`
+      : locale === "en"
       ? `${sessionTitle} workout session from the ${programTitle} program. ${session.exercises.length} exercises, ~${Math.round(session.exercises.length * 3)} minutes.`
       : locale === "es"
         ? `Sesión de entrenamiento ${sessionTitle} del programa ${programTitle}. ${session.exercises.length} ejercicios, ~${Math.round(session.exercises.length * 3)} minutos.`

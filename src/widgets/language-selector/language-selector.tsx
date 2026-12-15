@@ -4,9 +4,12 @@ import { useAction } from "next-safe-action/hooks";
 import { Languages } from "lucide-react";
 import { useChangeLocale, languages, useI18n } from "locales/client";
 
+import type { Locale } from "locales/types";
+
 import { updateUserAction } from "@/entities/user/model/update-user.action";
 
 const languageFlags: Record<string, string> = {
+  ro: "🇷🇴",
   en: "🇬🇧",
   fr: "🇫🇷",
   es: "🇪🇸",
@@ -26,7 +29,7 @@ export function LanguageSelector() {
     document.cookie = `detected-locale=${newLocale}; max-age=${60 * 60 * 24 * 365}; path=/; samesite=lax`;
 
     // change locale immediately for better UX
-    changeLocale(newLocale as "en" | "fr" | "es" | "zh-CN" | "ru" | "pt");
+    changeLocale(newLocale as Locale);
 
     // save to database (fire and forget)
     action.execute({ locale: newLocale });
@@ -34,6 +37,8 @@ export function LanguageSelector() {
 
   const getLanguageName = (language: string) => {
     switch (language) {
+      case "ro":
+        return "Română";
       case "en":
         return "English";
       case "fr":
@@ -50,6 +55,11 @@ export function LanguageSelector() {
         return language;
     }
   };
+
+  // Nothing to choose while the site serves a single language.
+  if (languages.length <= 1) {
+    return null;
+  }
 
   return (
     <div className="dropdown dropdown-end">

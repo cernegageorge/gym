@@ -1,6 +1,26 @@
 import { SiteConfig } from "@/shared/config/site-config";
 
 export const LocalizedMetadata = {
+  ro: {
+    title: SiteConfig.title,
+    description: "Jurnal de antrenament și generator de antrenamente, cu o bază de aproape 900 de exerciții",
+    keywords: [
+      "fitness",
+      "antrenament",
+      "exerciții",
+      "sală",
+      "musculație",
+      "antrenament de forță",
+      "culturism",
+      "aplicație fitness",
+      "plan de antrenament",
+      "jurnal de antrenament",
+    ],
+    ogAlt: `${SiteConfig.title} - jurnalul tău de antrenament`,
+    applicationName: SiteConfig.title,
+    category: "fitness",
+    classification: "Fitness și sănătate",
+  },
   en: {
     title: SiteConfig.title,
     description: "Modern fitness coaching platform with comprehensive exercise database",
@@ -115,11 +135,24 @@ export const LocalizedMetadata = {
 export type SupportedLocale = keyof typeof LocalizedMetadata;
 
 export function getLocalizedMetadata(locale: string) {
-  const supportedLocales: SupportedLocale[] = ["en", "fr", "es", "pt", "ru", "zh-CN"];
-
-  if (supportedLocales.includes(locale as SupportedLocale)) {
+  if (locale in LocalizedMetadata) {
     return LocalizedMetadata[locale as SupportedLocale];
   }
 
-  return LocalizedMetadata.en;
+  return LocalizedMetadata.ro;
+}
+
+const OG_LOCALES: Record<string, string> = {
+  ro: "ro_RO",
+  en: "en_US",
+  fr: "fr_FR",
+  es: "es_ES",
+  pt: "pt_PT",
+  ru: "ru_RU",
+  "zh-CN": "zh_CN",
+};
+
+/** Open Graph locale code ("ro" → "ro_RO"). */
+export function ogLocaleOf(locale: string): string {
+  return OG_LOCALES[locale] ?? OG_LOCALES.ro;
 }

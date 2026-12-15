@@ -19,7 +19,9 @@ export function DurationBadge({
   const totalHours = Math.round(totalMinutes / 60);
 
   const formatDuration = () => {
-    if (locale === "en") {
+    if (locale === "ro") {
+      return `${durationWeeks} ${durationWeeks === 1 ? "săptămână" : durationWeeks >= 20 ? "de săptămâni" : "săptămâni"} • ${totalHours} h în total`;
+    } else if (locale === "en") {
       return `${durationWeeks} weeks • ${totalHours}h total`;
     } else if (locale === "es") {
       return `${durationWeeks} semanas • ${totalHours}h total`;

@@ -25,7 +25,7 @@ export function SessionRichSnippets({ duration, exerciseCount, totalSets, classN
       <div className="flex items-center gap-1">
         <Dumbbell size={16} />
         <span>
-          {exerciseCount} {t("programs.exercises")}
+          {t("programs.exercises_count", { count: exerciseCount })}
         </span>
       </div>
 

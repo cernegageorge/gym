@@ -81,7 +81,9 @@ function catalogWhere({ search, muscle, equipment }: ExerciseCatalogFilter): Pri
 
   if (search) {
     conditions.push({
-      OR: [{ name: { contains: search, mode: "insensitive" } }, { nameEn: { contains: search, mode: "insensitive" } }],
+      OR: [{ name: { contains: search, mode: "insensitive" } }, { nameEn: { contains: search, mode: "insensitive" } },
+        { nameRo: { contains: search, mode: "insensitive" } },
+      ],
     });
   }
 
@@ -113,6 +115,7 @@ export async function findExerciseCatalogPage(filter: ExerciseCatalogFilter) {
         id: true,
         name: true,
         nameEn: true,
+        nameRo: true,
         fullVideoUrl: true,
         fullVideoImageUrl: true,
         attributes: {

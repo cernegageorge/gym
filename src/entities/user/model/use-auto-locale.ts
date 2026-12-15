@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { useChangeLocale, useCurrentLocale } from "locales/client";
+import { languages, useChangeLocale, useCurrentLocale } from "locales/client";
 
 import { useUpdateUserLocale } from "@/entities/user/model/update-user-locale";
 
@@ -20,8 +20,9 @@ export function useAutoLocale() {
       .find((row) => row.startsWith("detected-locale="))
       ?.split("=")[1];
 
-    // Only change if we have a detected locale different from current
-    if (detectedLocale && detectedLocale !== currentLocale) {
+    // Only change to a language the site serves: a cookie left from a retired language ("en") would
+    // otherwise send the visitor to /en, which redirects back to /ro.
+    if (detectedLocale && detectedLocale !== currentLocale && languages.includes(detectedLocale)) {
       hasAutoDetected.current = true;
 
       // Change locale on client

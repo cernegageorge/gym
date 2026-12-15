@@ -20,7 +20,9 @@ export function generateProgramSEOKeywords(program: ProgramDetail, locale: Local
     levelTranslation.toLowerCase(),
     program.category.toLowerCase(),
     ...equipmentTranslations.map((eq) => eq.toLowerCase()),
-    locale === "en"
+    locale === "ro"
+      ? "program de antrenament"
+      : locale === "en"
       ? "workout program"
       : locale === "es"
         ? "programa de entrenamiento"

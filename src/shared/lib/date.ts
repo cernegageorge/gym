@@ -1,6 +1,7 @@
 import relativeTime from "dayjs/plugin/relativeTime";
 import dayjs from "dayjs";
 import "dayjs/locale/fr";
+import "dayjs/locale/ro";
 import "dayjs/locale/en";
 
 
@@ -10,6 +11,7 @@ dayjs.extend(relativeTime);
  * Default date formats for different locales
  */
 const DEFAULT_FORMATS = {
+  ro: "D MMMM YYYY", // 15 ianuarie 2024
   en: "MMMM D, YYYY", // January 15, 2024
   fr: "D MMMM YYYY", // 15 janvier 2024,
   es: "D MMMM YYYY", // 15 de enero de 2024,
@@ -23,6 +25,7 @@ const DEFAULT_FORMATS = {
  * Short date formats for compact display
  */
 const SHORT_FORMATS = {
+  ro: "MMM YYYY", // ian. 2024
   en: "MMM YYYY", // Jan 2024
   fr: "MMM YYYY", // janv. 2024
   es: "MMM YYYY", // ene 2024
@@ -36,8 +39,8 @@ const SHORT_FORMATS = {
  * Date utility abstraction that properly handles locales
  * Abstracts dayjs usage according to FSD architecture
  */
-export const formatDate = (date: string | Date, locale: string = "en", format?: string): string => {
-  const defaultFormat = DEFAULT_FORMATS[locale as keyof typeof DEFAULT_FORMATS] || DEFAULT_FORMATS.en;
+export const formatDate = (date: string | Date, locale: string = "ro", format?: string): string => {
+  const defaultFormat = DEFAULT_FORMATS[locale as keyof typeof DEFAULT_FORMATS] || DEFAULT_FORMATS.ro;
   return dayjs(date)
     .locale(locale)
     .format(format || defaultFormat);
@@ -46,7 +49,7 @@ export const formatDate = (date: string | Date, locale: string = "en", format?: 
 /**
  * Get current date in specified locale
  */
-export const getCurrentDate = (locale: string = "en"): dayjs.Dayjs => {
+export const getCurrentDate = (locale: string = "ro"): dayjs.Dayjs => {
   return dayjs().locale(locale);
 };
 
@@ -54,8 +57,8 @@ export const getCurrentDate = (locale: string = "en"): dayjs.Dayjs => {
 /**
  * Format date for compact display (month + year)
  */
-export const formatDateShort = (date: string | Date, locale: string = "en"): string => {
-  const shortFormat = SHORT_FORMATS[locale as keyof typeof SHORT_FORMATS] || SHORT_FORMATS.en;
+export const formatDateShort = (date: string | Date, locale: string = "ro"): string => {
+  const shortFormat = SHORT_FORMATS[locale as keyof typeof SHORT_FORMATS] || SHORT_FORMATS.ro;
   return dayjs(date)
     .locale(locale)
     .format(shortFormat);
@@ -66,7 +69,7 @@ export const formatDateShort = (date: string | Date, locale: string = "en"): str
  */
 export const formatRelativeTime = (
   date: string | Date | null,
-  locale: string = "en",
+  locale: string = "ro",
   justNowText: string = "just now"
 ): string | null => {
   if (!date) return null;
@@ -92,6 +95,6 @@ export const formatRelativeTime = (
 /**
  * Parse date and set locale
  */
-export const parseDate = (date: string | Date, locale: string = "en"): dayjs.Dayjs => {
+export const parseDate = (date: string | Date, locale: string = "ro"): dayjs.Dayjs => {
   return dayjs(date).locale(locale);
 };

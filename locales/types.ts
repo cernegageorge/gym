@@ -1,6 +1,10 @@
 import type en from "./en";
 
-export const locales = ["en", "fr", "es", "zh-CN", "ru", "pt"] as const;
+export const locales = ["ro", "en", "fr", "es", "zh-CN", "ru", "pt"] as const;
+
+// The only locale the site serves. The others stay in the type until their files are removed.
+export const servedLocales = ["ro"] as const;
+export const defaultLocale = "ro";
 export type Locale = (typeof locales)[number];
 
 /**

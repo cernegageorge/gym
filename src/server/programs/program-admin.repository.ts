@@ -201,7 +201,7 @@ export function replaceSuggestedSets(programSessionExerciseId: string, sets: Omi
 export function searchExercises(search?: string) {
   return prisma.exercise.findMany({
     where: search
-      ? { OR: [{ name: { contains: search, mode: "insensitive" } }, { nameEn: { contains: search, mode: "insensitive" } }] }
+      ? { OR: [{ name: { contains: search, mode: "insensitive" } }, { nameEn: { contains: search, mode: "insensitive" } }, { nameRo: { contains: search, mode: "insensitive" } }] }
       : {},
     include: { attributes: { include: { attributeName: true, attributeValue: true } } },
     orderBy: { name: "asc" },

@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { generateStructuredData, StructuredDataScript } from "@/shared/lib/structured-data";
 import { getServerUrl } from "@/shared/lib/server-url";
 import { SiteConfig } from "@/shared/config/site-config";
+import { ogLocaleOf } from "@/shared/config/localized-metadata";
 
 
 interface SEOHeadProps {
@@ -37,7 +38,7 @@ export function generateSEOMetadata({
   title,
   description,
   keywords = [],
-  locale = "en",
+  locale = "ro",
   canonical,
   ogImage,
   ogType = "website",
@@ -73,13 +74,8 @@ export function generateSEOMetadata({
     alternates: {
       canonical: finalCanonical,
       languages: {
-        "fr-FR": `${baseUrl}/fr`,
-        "en-US": `${baseUrl}/en`,
-        "es-ES": `${baseUrl}/es`,
-        "pt-PT": `${baseUrl}/pt`,
-        "ru-RU": `${baseUrl}/ru`,
-        "zh-CN": `${baseUrl}/zh-CN`,
-        "x-default": baseUrl,
+        "ro-RO": `${baseUrl}/ro`,
+        "x-default": `${baseUrl}/ro`,
       },
     },
     openGraph: {
@@ -87,54 +83,7 @@ export function generateSEOMetadata({
       description: finalDescription,
       url: finalCanonical,
       siteName: SiteConfig.title,
-      locale:
-        locale === "en"
-          ? "en_US"
-          : locale === "es"
-            ? "es_ES"
-            : locale === "pt"
-              ? "pt_PT"
-              : locale === "ru"
-                ? "ru_RU"
-                : locale === "zh-CN"
-                  ? "zh_CN"
-                  : "fr_FR",
-      alternateLocale: [
-        "fr_FR",
-        "fr_CA",
-        "fr_CH",
-        "fr_BE",
-        "en_US",
-        "en_GB",
-        "en_CA",
-        "en_AU",
-        "es_ES",
-        "es_MX",
-        "es_AR",
-        "es_CL",
-        "pt_PT",
-        "pt_BR",
-        "ru_RU",
-        "ru_BY",
-        "ru_KZ",
-        "zh_CN",
-        "zh_TW",
-        "zh_HK",
-      ].filter(
-        (alt) =>
-          alt !==
-          (locale === "en"
-            ? "en_US"
-            : locale === "es"
-              ? "es_ES"
-              : locale === "pt"
-                ? "pt_PT"
-                : locale === "ru"
-                  ? "ru_RU"
-                  : locale === "zh-CN"
-                    ? "zh_CN"
-                    : "fr_FR"),
-      ),
+      locale: ogLocaleOf(locale),
       images: [
         {
           url: finalOgImage,
@@ -172,7 +121,7 @@ interface SEOScriptsProps extends SEOHeadProps {
 export function SEOScripts({
   title,
   description,
-  locale = "en",
+  locale = "ro",
   canonical,
   ogImage,
   structuredData,
@@ -202,13 +151,8 @@ export function SEOScripts({
   // Generate hreflang tags if path is provided
   const hreflangTags = hreflangPath ? (
     <>
-      <link href={`${baseUrl}/en${hreflangPath}`} hrefLang="en" rel="alternate" />
-      <link href={`${baseUrl}/es${hreflangPath}`} hrefLang="es" rel="alternate" />
-      <link href={`${baseUrl}/fr${hreflangPath}`} hrefLang="fr" rel="alternate" />
-      <link href={`${baseUrl}/pt${hreflangPath}`} hrefLang="pt" rel="alternate" />
-      <link href={`${baseUrl}/ru${hreflangPath}`} hrefLang="ru" rel="alternate" />
-      <link href={`${baseUrl}/zh-CN${hreflangPath}`} hrefLang="zh-CN" rel="alternate" />
-      <link href={`${baseUrl}/en${hreflangPath}`} hrefLang="x-default" rel="alternate" />
+      <link href={`${baseUrl}/ro${hreflangPath}`} hrefLang="ro-RO" rel="alternate" />
+      <link href={`${baseUrl}/ro${hreflangPath}`} hrefLang="x-default" rel="alternate" />
     </>
   ) : null;
 
