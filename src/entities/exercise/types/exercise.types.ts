@@ -9,6 +9,7 @@ export interface BaseExercise {
   fullVideoImageUrl?: string | null;
   introduction: string | null;
   introductionEn: string | null;
+  introductionRo?: string | null;
   name: string;
   nameEn: string | null;
   nameRo?: string | null;
@@ -20,6 +21,7 @@ export interface BaseExercise {
   imageAuthor?: string | null;
   description: string;
   descriptionEn: string | null;
+  descriptionRo?: string | null;
   createdAt: Date;
   updatedAt: Date;
 }

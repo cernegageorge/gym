@@ -88,7 +88,7 @@ Scopul: o aplicație care sună ca un antrenor român, nu ca o traducere.
 | glutes | fesieri |
 | calves | gambe |
 | abductors | abductori |
-| adductors | adductori |
+| adductors | aductori (nu „adductori”) |
 | lower back | zona lombară |
 | neck | gât |
 

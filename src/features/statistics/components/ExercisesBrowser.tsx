@@ -292,6 +292,7 @@ export const ExercisesBrowser = () => {
       nameRo: exercise.nameRo || null,
       description: exercise.description,
       descriptionEn: exercise.descriptionEn || null,
+      descriptionRo: exercise.descriptionRo || null,
       fullVideoUrl: exercise.fullVideoUrl || null,
       fullVideoImageUrl: exercise.fullVideoImageUrl || null,
       introduction: null,
