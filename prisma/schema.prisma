@@ -136,6 +136,13 @@ model Exercise {
   introductionEn    String?  @db.Text
   slug              String?  @unique
   slugEn            String?  @unique
+  // Where an imported exercise comes from, kept for the licence attribution (e.g. wger, CC-BY-SA)
+  source            String?
+  sourceUrl         String?
+  license           String?
+  licenseAuthor     String?
+  imageLicense      String?
+  imageAuthor       String?
   createdAt         DateTime @default(now())
   updatedAt         DateTime @updatedAt
 

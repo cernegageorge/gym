@@ -1564,6 +1564,9 @@ export default {
       pick: "Pick",
       remove: "Remove",
       no_video_available: "No video available.",
+      source_attribution: "Source: {source}, licence {license}",
+      source_authors: "Authors: {authors}",
+      image_attribution: "Image: {author}, licence {license}",
     },
     loading: {
       exercises: "Loading exercises...",

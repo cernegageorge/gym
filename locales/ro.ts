@@ -1537,7 +1537,7 @@ export default {
         description: "Alege echipamentul",
       },
       muscles: {
-        title: "Mușchi",
+        title: "Grupa mușchi",
         description: "Alege ce lucrezi",
       },
       exercises: {
@@ -1569,6 +1569,9 @@ export default {
       pick: "Alege",
       remove: "Elimină",
       no_video_available: "Nu există video pentru acest exercițiu.",
+      source_attribution: "Sursa: {source}, licență {license}",
+      source_authors: "Autori: {authors}",
+      image_attribution: "Imagine: {author}, licență {license}",
     },
     loading: {
       exercises: "Se încarcă exercițiile…",
