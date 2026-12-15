@@ -12,6 +12,12 @@ export interface BaseExercise {
   name: string;
   nameEn: string | null;
   nameRo?: string | null;
+  source?: string | null;
+  sourceUrl?: string | null;
+  license?: string | null;
+  licenseAuthor?: string | null;
+  imageLicense?: string | null;
+  imageAuthor?: string | null;
   description: string;
   descriptionEn: string | null;
   createdAt: Date;

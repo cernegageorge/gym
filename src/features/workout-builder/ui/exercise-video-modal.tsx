@@ -116,6 +116,8 @@ export function ExerciseVideoModal({ open, onOpenChange, exercise, defaultTab = 
                 ) : (
                   <video autoPlay className="w-full h-full object-contain bg-black" controls poster="" src={videoUrl} />
                 )
+              ) : exercise.fullVideoImageUrl ? (
+                <img alt={title} className="w-full h-full object-contain bg-white" src={exercise.fullVideoImageUrl} />
               ) : (
                 <div className="text-white text-center p-8">{t("workout_builder.exercise.no_video_available")}</div>
               )}
@@ -127,6 +129,25 @@ export function ExerciseVideoModal({ open, onOpenChange, exercise, defaultTab = 
                 className="px-6 pt-4 pb-6 text-slate-700 dark:text-slate-200 text-sm md:text-base prose dark:prose-invert max-w-none border-t border-slate-200 dark:border-slate-800 mt-2"
                 dangerouslySetInnerHTML={{ __html: description }}
               />
+            )}
+
+            {/* Licence attribution for imported exercises (CC-BY-SA requires it) */}
+            {exercise.source && (
+              <div className="px-6 pb-6 text-xs text-slate-500 dark:text-slate-400 space-y-0.5">
+                <p>
+                  {exercise.sourceUrl ? (
+                    <a className="underline" href={exercise.sourceUrl} rel="noopener noreferrer" target="_blank">
+                      {t("workout_builder.exercise.source_attribution", { source: exercise.source, license: exercise.license ?? "" })}
+                    </a>
+                  ) : (
+                    t("workout_builder.exercise.source_attribution", { source: exercise.source, license: exercise.license ?? "" })
+                  )}
+                </p>
+                {exercise.licenseAuthor && <p>{t("workout_builder.exercise.source_authors", { authors: exercise.licenseAuthor })}</p>}
+                {exercise.imageLicense && exercise.fullVideoImageUrl && (
+                  <p>{t("workout_builder.exercise.image_attribution", { author: exercise.imageAuthor || exercise.source, license: exercise.imageLicense })}</p>
+                )}
+              </div>
             )}
           </TabsContent>
 

@@ -56,3 +56,7 @@ scripts/personal/
 product-development/
 .claude/
 .cache/
+
+# review spreadsheets kept locally
+/traduceri-romana.xlsx
+/import-wger-aprobare.xlsx
