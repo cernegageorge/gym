@@ -1,0 +1,2096 @@
+[
+  {
+    "slug": "sarmale-cu-carne-de-porc",
+    "name": "Sarmale cu carne de porc",
+    "category": "Mâncăruri românești",
+    "servings": 6,
+    "description": "Sarmale tradiționale cu carne tocată de porc și orez, învelite în foi de varză și fierte lent în sos de roșii.",
+    "steps": [
+      "Călește ceapa tocată în ulei până se înmoaie.",
+      "Amestecă carnea tocată cu orezul spălat, ceapa, boia, piper și cimbru.",
+      "Pune câte o lingură de compoziție în fiecare foaie de varză și rulează strâns.",
+      "Așază sarmalele în oală peste un strat de varză tocată, adaugă bucățile de costiță afumată și frunzele de dafin.",
+      "Acoperă cu apă în care ai diluat pasta de roșii și lasă la foc mic 2 ore.",
+      "Servește cu smântână."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-167902",
+        "grams": 700
+      },
+      {
+        "foodId": "ciqual-9100",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 40
+      },
+      {
+        "foodId": "usda-169279",
+        "grams": 1000
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-28502",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-11049",
+        "grams": 5
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 3
+      },
+      {
+        "foodId": "ciqual-11038",
+        "grams": 3
+      },
+      {
+        "foodId": "ciqual-11053",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 120
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 900
+      }
+    ]
+  },
+  {
+    "slug": "tocanita-de-cartofi",
+    "name": "Tocăniță de cartofi",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Tocăniță simplă de cartofi cu ceapă, roșii și condimente, cu cârnați afumați tăiați rondele.",
+    "steps": [
+      "Taie ceapa și ardeiul mărunt și căleste-le în ulei.",
+      "Adaugă costița afumată tăiată cubulețe și lasă 5 minute.",
+      "Pune cartofii curățați și tăiați cubulețe, pasta de roșii și boiaua.",
+      "Toarnă apa fierbinte și adaugă dafinul.",
+      "Fierbe la foc mic 30 de minute până se leagă sosul.",
+      "Presară pătrunjel proaspăt și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-4008",
+        "grams": 900
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 35
+      },
+      {
+        "foodId": "ciqual-28502",
+        "grams": 120
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-11049",
+        "grams": 5
+      },
+      {
+        "foodId": "ciqual-11053",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 10
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 500
+      }
+    ]
+  },
+  {
+    "slug": "mancare-de-fasole-verde",
+    "name": "Mâncare de fasole verde",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Mâncare de fasole verde păstăi cu roșii, ceapă și usturoi, servită cu smântână.",
+    "steps": [
+      "Curăță fasolea și taie-o bucăți de 3 cm.",
+      "Călește ceapa în ulei până devine sticloasă.",
+      "Adaugă fasolea și morcovul ras și mai călește 5 minute.",
+      "Pune pasta de roșii, apa și foaia de dafin.",
+      "Fierbe acoperit 30 de minute, apoi adaugă usturoiul pisat și mărarul.",
+      "Servește cu smântână."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20061",
+        "grams": 800
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 35
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-11093",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-11053",
+        "grams": 1
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 100
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 400
+      }
+    ]
+  },
+  {
+    "slug": "iahnie-de-fasole",
+    "name": "Iahnie de fasole",
+    "category": "Mâncăruri românești",
+    "servings": 6,
+    "description": "Iahnie de fasole boabe cu ceapă multă, afumătură și boia, o mâncare consistentă de post sau de zi cu zi.",
+    "steps": [
+      "Pune fasolea la înmuiat peste noapte, apoi fierbe-o în apă proaspătă până se înmoaie.",
+      "Călește ceapa tocată în ulei până capătă culoare.",
+      "Adaugă pasta de roșii, boiaua și costița afumată.",
+      "Toarnă peste fasolea fiartă împreună cu zeama ei.",
+      "Adaugă dafinul și cimbrul și fierbe încă 30 de minute.",
+      "Servește cu ceapă crudă și murături."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20501",
+        "grams": 400
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 350
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-28502",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-11049",
+        "grams": 5
+      },
+      {
+        "foodId": "ciqual-11053",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-11038",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 10
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 1800
+      }
+    ]
+  },
+  {
+    "slug": "ostropel-de-pui",
+    "name": "Ostropel de pui",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Pulpe de pui înăbușite în sos de roșii cu mult usturoi, servite cu mămăligă.",
+    "steps": [
+      "Taie puiul bucăți și rumenește-l în ulei.",
+      "Scoate puiul și căleste ceapa în aceeași oală.",
+      "Adaugă pasta de roșii și puțină apă.",
+      "Pune puiul la loc, adaugă dafinul și fierbe acoperit 40 de minute.",
+      "Adaugă usturoiul pisat și ardeiul și mai lasă 10 minute.",
+      "Servește cu pătrunjel proaspăt."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-36002",
+        "grams": 800
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-11053",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 10
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 400
+      }
+    ]
+  },
+  {
+    "slug": "varza-calita",
+    "name": "Varză călită",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Varză albă călită cu ceapă și boia, un acompaniament sau fel principal simplu.",
+    "steps": [
+      "Taie varza fâșii subțiri.",
+      "Căleste ceapa în ulei până se înmoaie.",
+      "Adaugă varza și mai călește 10 minute amestecând.",
+      "Pune boiaua, pasta de roșii și puțină apă.",
+      "Fierbe acoperit la foc mic 30 de minute.",
+      "Potrivește de sare și piper și servește cu mămăligă sau cârnați."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20116",
+        "grams": 1000
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-11049",
+        "grams": 4
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 2
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 150
+      }
+    ]
+  },
+  {
+    "slug": "musaca-de-cartofi",
+    "name": "Musaca de cartofi",
+    "category": "Mâncăruri românești",
+    "servings": 6,
+    "description": "Musaca la cuptor cu straturi de cartofi, carne tocată și sos alb de iaurt cu ouă.",
+    "steps": [
+      "Fierbe cartofii tăiați rondele până sunt aproape gata.",
+      "Călește ceapa în ulei, adaugă carnea tocată și gătește 15 minute.",
+      "Adaugă pasta de roșii și condimentele.",
+      "Așază în tavă un strat de cartofi, unul de carne și încă unul de cartofi.",
+      "Bate ouăle cu smântâna și iaurtul și toarnă peste.",
+      "Coace 40 de minute la 180 de grade, până se rumenește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-4008",
+        "grams": 1000
+      },
+      {
+        "foodId": "usda-167902",
+        "grams": 250
+      },
+      {
+        "foodId": "ciqual-6254",
+        "grams": 250
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 165
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-19600",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 2
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 1000
+      }
+    ]
+  },
+  {
+    "slug": "mamaliga-cu-branza-si-smantana",
+    "name": "Mămăligă cu brânză și smântână",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Mămăligă caldă cu telemea, smântână și un ou ochi, o masă tradițională.",
+    "steps": [
+      "Fierbe apa cu sare într-un ceaun.",
+      "Toarnă mălaiul în ploaie, amestecând continuu.",
+      "Fierbe la foc mic 20 de minute, amestecând des.",
+      "Răstoarnă mămăliga pe un fund de lemn și taie-o felii.",
+      "Servește cu telemea rasă, smântână și, dacă vrei, ouă ochiuri."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-169697",
+        "grams": 250
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 1000
+      },
+      {
+        "foodId": "ciqual-12060",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-16400",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 10
+      }
+    ]
+  },
+  {
+    "slug": "chiftele-de-porc",
+    "name": "Chiftele de porc",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Chiftele din carne tocată de porc cu ceapă, pâine înmuiată și mărar, prăjite în ulei.",
+    "steps": [
+      "Înmoaie pâinea în lapte și stoar-o bine.",
+      "Amestecă carnea tocată cu ceapa rasă, pâinea, oul, usturoiul și condimentele.",
+      "Lasă compoziția la rece 30 de minute.",
+      "Formează chiftele și trece-le prin pesmet.",
+      "Prăjește-le în ulei încins până se rumenesc pe ambele părți.",
+      "Servește cu salată de varză sau piure."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-167902",
+        "grams": 600
+      },
+      {
+        "foodId": "ciqual-7260",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-19024",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 55
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-7500",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 2
+      }
+    ]
+  },
+  {
+    "slug": "friptura-de-porc-cu-piure",
+    "name": "Friptură de porc cu piure",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Cotlet de porc la tigaie, servit cu piure de cartofi cu unt și lapte.",
+    "steps": [
+      "Sărează și piperează cotletele și rumenește-le în ulei 5 minute pe fiecare parte.",
+      "Adaugă usturoiul și cimbrul și lasă încă 10 minute la foc mic.",
+      "Fierbe cartofii curățați în apă cu sare până se înmoaie.",
+      "Scurge cartofii și pasează-i cu laptele cald și untul.",
+      "Servește friptura cu piureul și castraveți murați."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-28003",
+        "grams": 700
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-11038",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-4008",
+        "grams": 800
+      },
+      {
+        "foodId": "ciqual-19024",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-16400",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-11004",
+        "grams": 100
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 1000
+      }
+    ]
+  },
+  {
+    "slug": "pilaf-de-pui",
+    "name": "Pilaf de pui",
+    "category": "Mâncăruri românești",
+    "servings": 4,
+    "description": "Pilaf de orez cu bucăți de piept de pui și legume, gătit într-o singură oală.",
+    "steps": [
+      "Taie pieptul de pui cuburi și rumenește-l în ulei.",
+      "Adaugă ceapa și morcovul tăiate mărunt și călește 5 minute.",
+      "Pune orezul și amestecă 2 minute.",
+      "Toarnă apa fierbinte, adaugă boia și piper.",
+      "Acoperă și fierbe la foc mic 18 minute până absoarbe tot lichidul.",
+      "Lasă 5 minute acoperit, apoi servește cu pătrunjel."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-36017",
+        "grams": 500
+      },
+      {
+        "foodId": "ciqual-9100",
+        "grams": 280
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 35
+      },
+      {
+        "foodId": "ciqual-11049",
+        "grams": 3
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 10
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 600
+      }
+    ]
+  },
+  {
+    "slug": "ardei-umpluti",
+    "name": "Ardei umpluți",
+    "category": "Mâncăruri românești",
+    "servings": 5,
+    "description": "Ardei grași umpluți cu carne, orez și ceapă, fierți în sos de roșii.",
+    "steps": [
+      "Curăță ardeii de cotor și semințe.",
+      "Călește ceapa în ulei, amestec-o cu carnea, orezul, mărarul și piperul.",
+      "Umple ardeii cu compoziția.",
+      "Așază-i în oală și acoperă cu sosul din apă și pastă de roșii.",
+      "Fierbe la foc mic 50 de minute.",
+      "Servește cu smântână."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20041",
+        "grams": 900
+      },
+      {
+        "foodId": "usda-167902",
+        "grams": 500
+      },
+      {
+        "foodId": "ciqual-9100",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-11093",
+        "grams": 15
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 100
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 500
+      }
+    ]
+  },
+  {
+    "slug": "ciorba-de-perisoare",
+    "name": "Ciorbă de perișoare",
+    "category": "Ciorbe și supe",
+    "servings": 6,
+    "description": "Ciorbă acrișoară cu perișoare de porc și orez, cu legume și leuștean, legată cu smântână.",
+    "steps": [
+      "Fierbe în apă ceapa, morcovul, țelina și ardeiul tăiate cubulețe.",
+      "Amestecă carnea tocată cu orezul, ceapa rasă, oul, sare și piper.",
+      "Formează perișoare mici și pune-le în ciorba clocotită.",
+      "Adaugă roșiile tăiate și fierbe 30 de minute.",
+      "Acrește cu oțet sau borș după gust.",
+      "Leagă ciorba cu smântână amestecată cu puțină zeamă și adaugă pătrunjel proaspăt."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-167902",
+        "grams": 350
+      },
+      {
+        "foodId": "ciqual-9100",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 55
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20055",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-11018",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 2
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 2500
+      }
+    ]
+  },
+  {
+    "slug": "ciorba-de-burta",
+    "name": "Ciorbă de burtă",
+    "category": "Ciorbe și supe",
+    "servings": 6,
+    "description": "Ciorbă cremoasă de burtă de vită, legată cu smântână, ouă și oțet, servită cu usturoi și ardei iute.",
+    "steps": [
+      "Fierbe burta tăiată fâșii în apă cu ceapă, morcov și țelină 2 ore.",
+      "Scoate legumele și lasă burta să se înmoaie complet.",
+      "Prăjește făina scurt în ulei și diluează cu zeamă de la ciorbă.",
+      "Toarnă înapoi în oală și fierbe 10 minute.",
+      "Bate smântâna cu gălbenușurile și oțetul și leagă ciorba, temperând cu zeamă fierbinte.",
+      "Servește cu usturoi pisat în oțet și ardei iute."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-40502",
+        "grams": 600
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20055",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 20
+      },
+      {
+        "foodId": "usda-168894",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 250
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-11018",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-20151",
+        "grams": 20
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 3000
+      }
+    ]
+  },
+  {
+    "slug": "ciorba-de-legume",
+    "name": "Ciorbă de legume",
+    "category": "Ciorbe și supe",
+    "servings": 6,
+    "description": "Ciorbă ușoară de legume proaspete, acrită cu oțet și parfumată cu pătrunjel.",
+    "steps": [
+      "Taie toate legumele cubulețe.",
+      "Căleste ceapa, morcovul și țelina în ulei 5 minute.",
+      "Adaugă apa și fierbe 10 minute.",
+      "Pune cartofii, fasolea verde și ardeiul și fierbe încă 20 de minute.",
+      "Adaugă roșiile și dovlecelul și mai lasă 10 minute.",
+      "Acrește cu oțet și presară pătrunjel și mărar."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-4008",
+        "grams": 300
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20055",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20061",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-20020",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-11018",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-11093",
+        "grams": 10
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 2300
+      }
+    ]
+  },
+  {
+    "slug": "supa-de-pui-cu-taitei",
+    "name": "Supă de pui cu tăiței",
+    "category": "Ciorbe și supe",
+    "servings": 6,
+    "description": "Supă clară de pui cu legume și tăiței fini de casă, un clasic de duminică.",
+    "steps": [
+      "Pune carnea de pui la fiert în apă rece cu ceapa întreagă și spumează.",
+      "Adaugă morcovul, țelina și păstârnacul și fierbe 1 oră la foc mic.",
+      "Scoate puiul, dezosează-l și taie carnea bucăți.",
+      "Strecoară supa sau lasă legumele tăiate felii.",
+      "Fierbe tăițeii în supă 5 minute și pune carnea înapoi.",
+      "Servește cu pătrunjel proaspăt tocat."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-36014",
+        "grams": 700
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20055",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20181",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-9821",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 15
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 2500
+      }
+    ]
+  },
+  {
+    "slug": "ciorba-de-fasole",
+    "name": "Ciorbă de fasole",
+    "category": "Ciorbe și supe",
+    "servings": 6,
+    "description": "Ciorbă de fasole boabe cu afumătură, acrită cu oțet, servită cu ardei iute.",
+    "steps": [
+      "Înmoaie fasolea peste noapte și fierbe-o în apă proaspătă 1 oră.",
+      "Călește ceapa și morcovul în ulei.",
+      "Adaugă legumele, costița afumată, pasta de roșii și ardeiul în oala cu fasole.",
+      "Fierbe încă 40 de minute până se înmoaie fasolea.",
+      "Acrește cu oțet și adaugă dafinul.",
+      "Presară pătrunjel și servește cu ardei iute."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20501",
+        "grams": 220
+      },
+      {
+        "foodId": "ciqual-28502",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20055",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 25
+      },
+      {
+        "foodId": "ciqual-11018",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-11053",
+        "grams": 2
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 15
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 2500
+      }
+    ]
+  },
+  {
+    "slug": "ciorba-de-vacuta",
+    "name": "Ciorbă de văcuță",
+    "category": "Ciorbe și supe",
+    "servings": 6,
+    "description": "Ciorbă de vită cu legume, orez și smântană, acrită cu oțet.",
+    "steps": [
+      "Fierbe carnea de vită în apă cu sare și spumează.",
+      "Adaugă ceapa, morcovul și țelina tăiate cubulețe.",
+      "Pune orezul și fierbe până se înmoaie.",
+      "Adaugă roșiile și ardeiul și fierbe 15 minute.",
+      "Leagă cu smântână și oțet.",
+      "Presară pătrunjel și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-6231",
+        "grams": 500
+      },
+      {
+        "foodId": "ciqual-9100",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20055",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-11018",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 20
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 2500
+      }
+    ]
+  },
+  {
+    "slug": "supa-crema-de-dovlecei",
+    "name": "Supă-cremă de dovlecei",
+    "category": "Ciorbe și supe",
+    "servings": 4,
+    "description": "Supă-cremă fină de dovlecei cu cartof, usturoi și puțină smântână.",
+    "steps": [
+      "Taie dovleceii, cartoful și ceapa cubulețe.",
+      "Căleste ceapa în ulei și unt, adaugă usturoiul.",
+      "Pune dovleceii și cartoful și toarnă apa.",
+      "Fierbe 20 de minute până se înmoaie legumele.",
+      "Mixează cu blenderul până devine cremă.",
+      "Servește cu o lingură de smântână și pătrunjel."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20020",
+        "grams": 800
+      },
+      {
+        "foodId": "ciqual-4008",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-16400",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 5
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 700
+      }
+    ]
+  },
+  {
+    "slug": "salata-de-boeuf",
+    "name": "Salată de boeuf",
+    "category": "Salate",
+    "servings": 6,
+    "description": "Salată de boeuf românească cu pui, cartofi, morcovi, murături și maioneză de casă.",
+    "steps": [
+      "Fierbe cartofii, morcovii, păstârnacul și țelina în apă cu sare.",
+      "Fierbe separat pieptul de pui și ouăle, apoi răcește-le.",
+      "Taie totul cubulețe mici, la fel și murăturile.",
+      "Adaugă mazărea și maioneza.",
+      "Amestecă ușor și potrivește de sare și piper.",
+      "Dă la rece cel puțin 2 ore și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-4008",
+        "grams": 500
+      },
+      {
+        "foodId": "ciqual-20009",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-20181",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20055",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20072",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-11004",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-36017",
+        "grams": 300
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 165
+      },
+      {
+        "foodId": "ciqual-11054",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-11013",
+        "grams": 10
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 1500
+      }
+    ]
+  },
+  {
+    "slug": "zacusca",
+    "name": "Zacuscă",
+    "category": "Salate",
+    "servings": 16,
+    "description": "Zacuscă de vinete și ardei copți, fiartă cu ceapă și pastă de roșii, bună de întins pe pâine.",
+    "steps": [
+      "Coace vinetele și ardeii, curăță-i de coajă și lasă să se scurgă.",
+      "Toacă vinetele și ardeii mărunt.",
+      "Căleste ceapa în ulei până se înmoaie.",
+      "Adaugă legumele, pasta de roșii și boiaua.",
+      "Fierbe la foc mic 1 oră și jumătate, amestecând des.",
+      "Pune în borcane calde și lasă la răcit."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20053",
+        "grams": 1500
+      },
+      {
+        "foodId": "ciqual-20087",
+        "grams": 1000
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 500
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 250
+      },
+      {
+        "foodId": "ciqual-20068",
+        "grams": 300
+      },
+      {
+        "foodId": "ciqual-11053",
+        "grams": 3
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 3
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 200
+      }
+    ]
+  },
+  {
+    "slug": "salata-de-vinete",
+    "name": "Salată de vinete",
+    "category": "Salate",
+    "servings": 4,
+    "description": "Salată de vinete coapte, cu ceapă și ulei, servită pe pâine sau ca garnitură.",
+    "steps": [
+      "Coace vinetele pe plită sau în cuptor până se înmoaie complet.",
+      "Curăță-le de coajă și lasă-le la scurs 30 de minute.",
+      "Toacă vinetele cu un cuțit de lemn.",
+      "Adaugă ceapa tocată mărunt și uleiul, amestecând continuu.",
+      "Potrivește de sare și suc de lămâie.",
+      "Servește rece cu roșii."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20053",
+        "grams": 1000
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-2007",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 100
+      }
+    ]
+  },
+  {
+    "slug": "salata-greceasca",
+    "name": "Salată grecească",
+    "category": "Salate",
+    "servings": 2,
+    "description": "Salată cu roșii, castraveți, ardei, ceapă roșie, brânză feta și măsline.",
+    "steps": [
+      "Taie roșiile bucăți mari și castraveții rondele groase.",
+      "Taie ardeiul fâșii și ceapa roșie felii subțiri.",
+      "Pune legumele într-un bol și adaugă măslinele.",
+      "Așază deasupra felia de feta.",
+      "Stropește cu ulei de măsline și presară oregano.",
+      "Servește imediat."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20047",
+        "grams": 300
+      },
+      {
+        "foodId": "ciqual-20019",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20238",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-12060",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-13033",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-17270",
+        "grams": 25
+      },
+      {
+        "foodId": "ciqual-11035",
+        "grams": 2
+      }
+    ]
+  },
+  {
+    "slug": "salata-de-ton",
+    "name": "Salată de ton",
+    "category": "Salate",
+    "servings": 2,
+    "description": "Salată cu ton din conservă, ouă fierte, porumb și legume proaspete.",
+    "steps": [
+      "Fierbe ouăle tari, răcește-le și taie-le sferturi.",
+      "Scurge tonul de lichid și desfă-l în bucăți.",
+      "Taie roșiile, castraveții și salata verde.",
+      "Amestecă totul într-un bol cu porumbul.",
+      "Pregătește dressingul din ulei de măsline, suc de lămâie și piper.",
+      "Toarnă peste salată și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-26039",
+        "grams": 240
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-20066",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20019",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20031",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-17270",
+        "grams": 15
+      },
+      {
+        "foodId": "ciqual-2007",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 500
+      }
+    ]
+  },
+  {
+    "slug": "omleta-cu-legume",
+    "name": "Omletă cu legume",
+    "category": "Mic dejun",
+    "servings": 1,
+    "description": "Omletă pufoasă cu ardei, ceapă, roșii și ciuperci, cu puțin cașcaval deasupra.",
+    "steps": [
+      "Taie legumele mărunt.",
+      "Căleste ceapa, ardeiul și ciupercile în ulei 3 minute.",
+      "Bate ouăle cu sare și piper.",
+      "Toarnă ouăle peste legume și adaugă roșiile.",
+      "Presară cașcavalul ras și acoperă tigaia 2 minute.",
+      "Împătură omleta și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-22000",
+        "grams": 165
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-20056",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 8
+      },
+      {
+        "foodId": "ciqual-12736",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      }
+    ]
+  },
+  {
+    "slug": "ouale-ochiuri-cu-paine",
+    "name": "Ouă ochiuri cu pâine",
+    "category": "Mic dejun",
+    "servings": 1,
+    "description": "Două ouă ochiuri servite cu felii de pâine și roșii proaspete.",
+    "steps": [
+      "Încinge uleiul într-o tigaie.",
+      "Sparge ouăle cu grijă în tigaie.",
+      "Prăjește 3-4 minute la foc mic până se albesc.",
+      "Sărează și piperează.",
+      "Taie pâinea felii și roșiile rondele.",
+      "Servește ouăle cu pâinea și roșiile."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 8
+      },
+      {
+        "foodId": "ciqual-7260",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      }
+    ]
+  },
+  {
+    "slug": "terci-de-ovaz-cu-fructe",
+    "name": "Terci de ovăz cu fructe",
+    "category": "Mic dejun",
+    "servings": 1,
+    "description": "Terci cremos de ovăz fiert în lapte, cu banană, afine și miere.",
+    "steps": [
+      "Pune ovăzul, laptele și apa într-o cratiță.",
+      "Fierbe la foc mic 5-7 minute, amestecând.",
+      "Adaugă scorțișoara.",
+      "Toarnă terciul într-un bol.",
+      "Taie banana rondele și adaugă-o deasupra cu afinele.",
+      "Strecoară mierea peste fructe."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-9310",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-19024",
+        "grams": 200
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-13005",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-13028",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-31008",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-11025",
+        "grams": 1
+      }
+    ]
+  },
+  {
+    "slug": "iaurt-cu-granola",
+    "name": "Iaurt cu granola",
+    "category": "Mic dejun",
+    "servings": 1,
+    "description": "Iaurt natural cu granola crocantă, căpșuni și o lingură de miere.",
+    "steps": [
+      "Pune iaurtul într-un bol.",
+      "Spală și taie căpșunile felii.",
+      "Adaugă granola deasupra.",
+      "Pune căpșunile.",
+      "Strecoară mierea.",
+      "Servește imediat ca granola să rămână crocantă."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-19600",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-32108",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-13014",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-31008",
+        "grams": 10
+      }
+    ]
+  },
+  {
+    "slug": "sandvis-cu-sunca-si-cascaval",
+    "name": "Sandviș cu șuncă și cașcaval",
+    "category": "Mic dejun",
+    "servings": 1,
+    "description": "Sandviș rapid cu pâine, unt, șuncă, cașcaval și legume proaspete.",
+    "steps": [
+      "Taie pâinea felii.",
+      "Unge feliile cu unt.",
+      "Așază șunca și cașcavalul.",
+      "Adaugă roșiile și salata verde.",
+      "Acoperă cu a doua felie.",
+      "Taie sandvișul în două și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-7260",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-16400",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-28900",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-12736",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-20031",
+        "grams": 10
+      }
+    ]
+  },
+  {
+    "slug": "piept-de-pui-cu-orez-si-broccoli",
+    "name": "Piept de pui cu orez și broccoli",
+    "category": "Fitness (bogate în proteine)",
+    "servings": 1,
+    "description": "Piept de pui la tigaie, orez fiert și broccoli la abur, masa clasică de fitness.",
+    "steps": [
+      "Fierbe orezul în apă cu sare 15 minute și scurge-l.",
+      "Fierbe broccoli la abur 5 minute.",
+      "Condimentează pieptul de pui cu sare, piper și usturoi.",
+      "Prăjește-l în ulei 5-6 minute pe fiecare parte.",
+      "Taie pieptul felii.",
+      "Servește cu orezul și broccoli."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-36017",
+        "grams": 180
+      },
+      {
+        "foodId": "ciqual-9100",
+        "grams": 70
+      },
+      {
+        "foodId": "ciqual-20057",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 8
+      },
+      {
+        "foodId": "ciqual-11000",
+        "grams": 3
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 300
+      }
+    ]
+  },
+  {
+    "slug": "somon-cu-cartofi-dulci",
+    "name": "Somon cu cartofi dulci",
+    "category": "Fitness (bogate în proteine)",
+    "servings": 1,
+    "description": "Somon la cuptor cu cartofi dulci copți și broccoli, bogat în proteine și grăsimi sănătoase.",
+    "steps": [
+      "Taie cartofii dulci cuburi și amestecă-i cu o parte din ulei.",
+      "Coace-i 25 de minute la 200 de grade.",
+      "Condimentează somonul cu sare, piper și suc de lămâie.",
+      "Adaugă somonul în tavă pentru ultimele 12 minute.",
+      "Fierbe broccoli la abur 5 minute.",
+      "Servește totul împreună."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-26036",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-4101",
+        "grams": 250
+      },
+      {
+        "foodId": "ciqual-20057",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 5
+      },
+      {
+        "foodId": "ciqual-2007",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 200
+      }
+    ]
+  },
+  {
+    "slug": "bol-cu-ton-si-naut",
+    "name": "Bol cu ton și năut",
+    "category": "Fitness (bogate în proteine)",
+    "servings": 1,
+    "description": "Bol rece cu năut, ton, legume proaspete și dressing de lămâie.",
+    "steps": [
+      "Înmoaie năutul peste noapte și fierbe-l 1 oră până se înmoaie.",
+      "Scurge-l și lasă-l să se răcească.",
+      "Taie roșiile, castraveții și ardeiul cubulețe.",
+      "Pune totul într-un bol cu tonul scurs.",
+      "Amestecă uleiul de măsline cu sucul de lămâie.",
+      "Toarnă dressingul și presară pătrunjel."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-20516",
+        "grams": 70
+      },
+      {
+        "foodId": "ciqual-26039",
+        "grams": 120
+      },
+      {
+        "foodId": "ciqual-20019",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20047",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 50
+      },
+      {
+        "foodId": "ciqual-17270",
+        "grams": 10
+      },
+      {
+        "foodId": "ciqual-2007",
+        "grams": 15
+      },
+      {
+        "foodId": "ciqual-11014",
+        "grams": 5
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 300
+      }
+    ]
+  },
+  {
+    "slug": "omleta-din-albusuri",
+    "name": "Omletă din albușuri",
+    "category": "Fitness (bogate în proteine)",
+    "servings": 1,
+    "description": "Omletă ușoară din albușuri cu spanac, ciuperci și feta, cu proteine multe și puține grăsimi.",
+    "steps": [
+      "Bate albușurile cu oul întreg, sare și piper.",
+      "Căleste ciupercile și ardeiul în ulei 3 minute.",
+      "Adaugă spanacul și lasă să se înmoaie.",
+      "Toarnă ouăle peste legume.",
+      "Presară feta mărunțită.",
+      "Gătește acoperit 3 minute și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-22001",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 55
+      },
+      {
+        "foodId": "ciqual-20059",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-20056",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-12060",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 5
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      }
+    ]
+  },
+  {
+    "slug": "clatite-proteice-cu-ovaz",
+    "name": "Clătite proteice cu ovăz",
+    "category": "Fitness (bogate în proteine)",
+    "servings": 2,
+    "description": "Clătite groase din ovăz, ouă, albușuri și brânză proaspătă, servite cu banană și afine.",
+    "steps": [
+      "Mixează ovăzul, banana, ouăle, albușurile, brânza proaspătă, laptele și praful de copt.",
+      "Lasă aluatul 5 minute să se îngroașe.",
+      "Încinge tigaia cu puțin ulei.",
+      "Toarnă câte o jumătate de polonic de aluat.",
+      "Gătește 2 minute pe fiecare parte.",
+      "Servește cu afine și miere."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-9310",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-13005",
+        "grams": 120
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-22001",
+        "grams": 100
+      },
+      {
+        "foodId": "usda-172179",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-19024",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-11046",
+        "grams": 4
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 6
+      },
+      {
+        "foodId": "ciqual-13028",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-31008",
+        "grams": 10
+      }
+    ]
+  },
+  {
+    "slug": "smoothie-proteic-cu-banana",
+    "name": "Smoothie proteic cu banană",
+    "category": "Fitness (bogate în proteine)",
+    "servings": 1,
+    "description": "Smoothie gros cu banană, brânză proaspătă 0%, lapte, ovăz și unt de arahide.",
+    "steps": [
+      "Curăță banana și taie-o bucăți.",
+      "Pune în blender laptele, brânza proaspătă și banana.",
+      "Adaugă ovăzul și untul de arahide.",
+      "Mixează 1 minut până devine cremos.",
+      "Adaugă gheață sau apă rece dacă e prea gros.",
+      "Servește imediat."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-13005",
+        "grams": 120
+      },
+      {
+        "foodId": "ciqual-19042",
+        "grams": 250
+      },
+      {
+        "foodId": "ciqual-19639",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-9310",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-15202",
+        "grams": 20
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 50
+      }
+    ]
+  },
+  {
+    "slug": "curcan-cu-quinoa",
+    "name": "Curcan cu quinoa",
+    "category": "Fitness (bogate în proteine)",
+    "servings": 1,
+    "description": "Piept de curcan la tigaie cu quinoa fiartă și legume sotate.",
+    "steps": [
+      "Spală quinoa și fierbe-o în apă 15 minute.",
+      "Taie curcanul cuburi și condimentează.",
+      "Rumenește curcanul în ulei 6-7 minute.",
+      "Adaugă ceapa, ardeiul și dovlecelul și călește 5 minute.",
+      "Amestecă quinoa cu legumele și curcanul.",
+      "Servește cald."
+    ],
+    "ingredients": [
+      {
+        "foodId": "ciqual-36301",
+        "grams": 180
+      },
+      {
+        "foodId": "ciqual-9340",
+        "grams": 70
+      },
+      {
+        "foodId": "ciqual-20020",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-20041",
+        "grams": 80
+      },
+      {
+        "foodId": "ciqual-20034",
+        "grams": 40
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 8
+      },
+      {
+        "foodId": "ciqual-11015",
+        "grams": 1
+      },
+      {
+        "foodId": "cernega-water",
+        "grams": 200
+      }
+    ]
+  },
+  {
+    "slug": "clatite-cu-gem",
+    "name": "Clătite cu gem",
+    "category": "Deserturi",
+    "servings": 4,
+    "description": "Clătite subțiri umplute cu gem, rulate și presărate cu zahăr.",
+    "steps": [
+      "Bate ouăle cu laptele și zahărul.",
+      "Adaugă făina treptat și amestecă până nu mai sunt cocoloașe.",
+      "Adaugă uleiul și lasă aluatul 15 minute.",
+      "Coace clătitele într-o tigaie unsă ușor.",
+      "Întinde gem pe fiecare clătită.",
+      "Rulează sau împătură și servește."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-168894",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-19024",
+        "grams": 400
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-31016",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-31006",
+        "grams": 160
+      }
+    ]
+  },
+  {
+    "slug": "papanasi",
+    "name": "Papanași",
+    "category": "Deserturi",
+    "servings": 4,
+    "description": "Papanași prăjiți din brânză de vaci, serviți cu smântână și dulceață de afine.",
+    "steps": [
+      "Amestecă brânza de vaci cu ouăle și zahărul.",
+      "Adaugă făina (de preferat jumătate făină, jumătate griș) și praful de copt și frământă un aluat moale.",
+      "Formează gogoși cu o gaură la mijloc.",
+      "Prăjește-i în ulei încins până se rumenesc.",
+      "Scurge-i pe hârtie absorbantă.",
+      "Servește cu smântână și dulceață de afine."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-172179",
+        "grams": 400
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-31016",
+        "grams": 40
+      },
+      {
+        "foodId": "usda-168894",
+        "grams": 170
+      },
+      {
+        "foodId": "ciqual-11046",
+        "grams": 5
+      },
+      {
+        "foodId": "ciqual-17440",
+        "grams": 60
+      },
+      {
+        "foodId": "ciqual-19430",
+        "grams": 160
+      },
+      {
+        "foodId": "ciqual-31068",
+        "grams": 120
+      }
+    ]
+  },
+  {
+    "slug": "cozonac",
+    "name": "Cozonac",
+    "category": "Deserturi",
+    "servings": 16,
+    "description": "Cozonac pufos cu nucă și cacao, rulat în aluat dospit cu unt și lapte; porția este o felie.",
+    "steps": [
+      "Dizolvă drojdia în lapte cald cu o lingură de zahăr.",
+      "Amestecă făina cu ouăle, untul moale, restul de zahăr și laptele și frământă 15 minute.",
+      "Lasă aluatul la dospit 1 oră până își dublează volumul.",
+      "Pregătește umplutura din nucă, cacao și zahăr.",
+      "Întinde aluatul, pune umplutura, rulează și așază în tavă.",
+      "Lasă la dospit încă 30 de minute, apoi coace 45 de minute la 170 de grade."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-168894",
+        "grams": 500
+      },
+      {
+        "foodId": "ciqual-19024",
+        "grams": 200
+      },
+      {
+        "foodId": "ciqual-31016",
+        "grams": 130
+      },
+      {
+        "foodId": "ciqual-16400",
+        "grams": 100
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 110
+      },
+      {
+        "foodId": "ciqual-11010",
+        "grams": 20
+      },
+      {
+        "foodId": "ciqual-15005",
+        "grams": 150
+      },
+      {
+        "foodId": "ciqual-18100",
+        "grams": 30
+      },
+      {
+        "foodId": "ciqual-31044",
+        "grams": 8
+      }
+    ]
+  },
+  {
+    "slug": "placinta-cu-mere",
+    "name": "Plăcintă cu mere",
+    "category": "Deserturi",
+    "servings": 10,
+    "description": "Plăcintă cu aluat fraged de unt și umplutură de mere cu scorțișoară.",
+    "steps": [
+      "Amestecă făina cu untul rece și o parte din zahăr până se sfărâmă.",
+      "Adaugă oul și frământă rapid un aluat; lasă-l la rece 30 de minute.",
+      "Curăță merele, taie-le felii și amestecă-le cu zahăr, scorțișoară și suc de lămâie.",
+      "Întinde două treimi din aluat în tavă și pune merele.",
+      "Acoperă cu restul de aluat tăiat fâșii.",
+      "Coace 40 de minute la 180 de grade."
+    ],
+    "ingredients": [
+      {
+        "foodId": "usda-168894",
+        "grams": 280
+      },
+      {
+        "foodId": "ciqual-16400",
+        "grams": 140
+      },
+      {
+        "foodId": "ciqual-31016",
+        "grams": 140
+      },
+      {
+        "foodId": "ciqual-22000",
+        "grams": 55
+      },
+      {
+        "foodId": "ciqual-13039",
+        "grams": 900
+      },
+      {
+        "foodId": "ciqual-11025",
+        "grams": 3
+      },
+      {
+        "foodId": "ciqual-2007",
+        "grams": 15
+      }
+    ]
+  }
+]
