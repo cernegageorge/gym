@@ -22,17 +22,17 @@
   {
     "slugEn": "adductor",
     "en": "Adductor",
-    "ro": "Masaj cu rola pentru adductori"
+    "ro": "Masaj cu rola pentru aductori"
   },
   {
     "slugEn": "adductor-groin",
     "en": "Adductor/Groin",
-    "ro": "Stretching pentru adductori și zona inghinală"
+    "ro": "Stretching pentru aductori și zona inghinală"
   },
   {
     "slugEn": "advanced-kettlebell-windmill",
     "en": "Advanced Kettlebell Windmill",
-    "ro": "Moara de vânt avansată cu kettlebell"
+    "ro": "Windmill avansat cu kettlebell"
   },
   {
     "slugEn": "air-bike",
@@ -42,7 +42,7 @@
   {
     "slugEn": "all-fours-quad-stretch",
     "en": "All Fours Quad Stretch",
-    "ro": "Stretching pentru cvadricepși din patru labe"
+    "ro": "Stretching pentru cvadricepși în sprijin pe palme și genunchi"
   },
   {
     "slugEn": "alternate-hammer-curl",
@@ -117,7 +117,7 @@
   {
     "slugEn": "anti-gravity-press",
     "en": "Anti-Gravity Press",
-    "ro": "Împins antigravitațional cu bara"
+    "ro": "Împins deasupra capului cu bara, culcat pe burtă pe banca înclinată"
   },
   {
     "slugEn": "aqua-jogging",
@@ -197,7 +197,7 @@
   {
     "slugEn": "band-hip-adductions",
     "en": "Band Hip Adductions",
-    "ro": "Adducții de șold cu bandă elastică"
+    "ro": "Aducții de șold cu bandă elastică"
   },
   {
     "slugEn": "band-pull-apart",
@@ -212,12 +212,12 @@
   {
     "slugEn": "barbell-ab-rollout",
     "en": "Barbell Ab Rollout",
-    "ro": "Rulări pentru abdomen cu bara (rollout)"
+    "ro": "Rollout pentru abdomen cu bara"
   },
   {
     "slugEn": "barbell-ab-rollout-on-knees",
     "en": "Barbell Ab Rollout - On Knees",
-    "ro": "Rulări pentru abdomen cu bara, din genunchi"
+    "ro": "Rollout pentru abdomen cu bara, din genunchi"
   },
   {
     "slugEn": "barbell-bench-press-medium-grip",
@@ -262,7 +262,7 @@
   {
     "slugEn": "barbell-hip-thrust",
     "en": "Barbell Hip Thrust",
-    "ro": "Împins din șold cu bara (hip thrust)"
+    "ro": "Hip thrust cu bara"
   },
   {
     "slugEn": "barbell-incline-bench-press-medium-grip",
@@ -287,7 +287,7 @@
   {
     "slugEn": "barbell-rollout-from-bench",
     "en": "Barbell Rollout from Bench",
-    "ro": "Rulări pentru abdomen cu bara, de pe bancă"
+    "ro": "Rollout pentru abdomen cu bara, de pe bancă"
   },
   {
     "slugEn": "barbell-seated-calf-raise",
@@ -342,12 +342,12 @@
   {
     "slugEn": "battling-ropes",
     "en": "Battling Ropes",
-    "ro": "Frânghii ondulatorii (battle ropes)"
+    "ro": "Battle ropes (frânghii grele)"
   },
   {
     "slugEn": "bear-crawl-sled-drags",
     "en": "Bear Crawl Sled Drags",
-    "ro": "Tras sania în mers de urs"
+    "ro": "Tras sania în patru labe (bear crawl)"
   },
   {
     "slugEn": "behind-head-chest-stretch",
@@ -582,7 +582,7 @@
   {
     "slugEn": "cable-hip-adduction",
     "en": "Cable Hip Adduction",
-    "ro": "Adducții de șold la scripete"
+    "ro": "Aducții de șold la scripete"
   },
   {
     "slugEn": "cable-incline-pushdown",
@@ -732,7 +732,7 @@
   {
     "slugEn": "cat-stretch",
     "en": "Cat Stretch",
-    "ro": "Întindere pisica"
+    "ro": "Stretching pisica (cat stretch)"
   },
   {
     "slugEn": "catch-and-overhead-throw",
@@ -837,7 +837,7 @@
   {
     "slugEn": "clean-shrug",
     "en": "Clean Shrug",
-    "ro": "Ridicări de umeri de clean"
+    "ro": "Ridicări explozive de umeri (clean shrug)"
   },
   {
     "slugEn": "clean-and-jerk",
@@ -857,7 +857,7 @@
   {
     "slugEn": "clock-push-up",
     "en": "Clock Push-Up",
-    "ro": "Flotări ceas"
+    "ro": "Flotări în cerc (clock push-up)"
   },
   {
     "slugEn": "close-grip-barbell-bench-press",
@@ -962,7 +962,7 @@
   {
     "slugEn": "dancer-s-stretch",
     "en": "Dancer's Stretch",
-    "ro": "Întinderea dansatorului"
+    "ro": "Stretching pentru șold și zona lombară (dancer's stretch)"
   },
   {
     "slugEn": "dead-bug",
@@ -1042,7 +1042,7 @@
   {
     "slugEn": "depth-jump-leap",
     "en": "Depth Jump Leap",
-    "ro": "Săritură în adâncime cu salt"
+    "ro": "Săritură de pe ladă urmată de salt (depth jump)"
   },
   {
     "slugEn": "dip-machine",
@@ -1087,7 +1087,7 @@
   {
     "slugEn": "double-kettlebell-windmill",
     "en": "Double Kettlebell Windmill",
-    "ro": "Moara de vânt cu două kettlebell-uri"
+    "ro": "Windmill cu două kettlebell-uri"
   },
   {
     "slugEn": "double-leg-butt-kick",
@@ -1612,7 +1612,7 @@
   {
     "slugEn": "hanging-pike",
     "en": "Hanging Pike",
-    "ro": "Pike din atârnat la bară"
+    "ro": "Ridicări de genunchi spre piept din atârnat la bară (hanging pike)"
   },
   {
     "slugEn": "heaving-snatch-balance",
@@ -1652,7 +1652,7 @@
   {
     "slugEn": "hug-a-ball",
     "en": "Hug A Ball",
-    "ro": "Întindere cu îmbrățișarea mingii"
+    "ro": "Stretching pentru spate îmbrățișând mingea"
   },
   {
     "slugEn": "hug-knees-to-chest",
@@ -1757,7 +1757,7 @@
   {
     "slugEn": "incline-push-up-depth-jump",
     "en": "Incline Push-Up Depth Jump",
-    "ro": "Flotări înclinate cu săritură în adâncime"
+    "ro": "Flotări pliometrice de pe ladă (depth jump)"
   },
   {
     "slugEn": "incline-push-up-medium",
@@ -1807,7 +1807,7 @@
   {
     "slugEn": "iron-crosses-stretch",
     "en": "Iron Crosses (stretch)",
-    "ro": "Întindere cruce de fier"
+    "ro": "Stretching cruce de fier (iron cross)"
   },
   {
     "slugEn": "isometric-chest-squeezes",
@@ -1827,7 +1827,7 @@
   {
     "slugEn": "isometric-wipers",
     "en": "Isometric Wipers",
-    "ro": "Ștergătoare izometrice din flotare"
+    "ro": "Balans lateral din poziția de flotare (isometric wipers)"
   },
   {
     "slugEn": "jm-press",
@@ -1857,7 +1857,7 @@
   {
     "slugEn": "jerk-dip-squat",
     "en": "Jerk Dip Squat",
-    "ro": "Impuls de jerk cu bara (jerk dip)"
+    "ro": "Genuflexiune scurtă pentru jerk, cu bara (jerk dip squat)"
   },
   {
     "slugEn": "jogging-treadmill",
@@ -1917,12 +1917,12 @@
   {
     "slugEn": "kettlebell-pass-between-the-legs",
     "en": "Kettlebell Pass Between The Legs",
-    "ro": "Treceri ale kettlebellului printre picioare"
+    "ro": "Treceri ale kettlebell-ului printre picioare"
   },
   {
     "slugEn": "kettlebell-pirate-ships",
     "en": "Kettlebell Pirate Ships",
-    "ro": "Pirate ships cu kettlebell"
+    "ro": "Rotații laterale cu kettlebell-ul deasupra capului (pirate ships)"
   },
   {
     "slugEn": "kettlebell-pistol-squat",
@@ -1962,7 +1962,7 @@
   {
     "slugEn": "kettlebell-windmill",
     "en": "Kettlebell Windmill",
-    "ro": "Moara de vânt cu kettlebell (windmill)"
+    "ro": "Windmill cu kettlebell"
   },
   {
     "slugEn": "kickboard-swimming",
@@ -2157,7 +2157,7 @@
   {
     "slugEn": "linear-depth-jump",
     "en": "Linear Depth Jump",
-    "ro": "Săritură în adâncime"
+    "ro": "Săritură de pe ladă (depth jump)"
   },
   {
     "slugEn": "log-lift",
@@ -2202,7 +2202,7 @@
   {
     "slugEn": "lunge-pass-through",
     "en": "Lunge Pass Through",
-    "ro": "Fandări cu trecerea kettlebellului pe sub picior"
+    "ro": "Fandări cu trecerea kettlebell-ului pe sub picior"
   },
   {
     "slugEn": "lunge-sprint",
@@ -2887,7 +2887,7 @@
   {
     "slugEn": "pyramid",
     "en": "Pyramid",
-    "ro": "Piramida pe minge de fitness"
+    "ro": "Pike pe minge de fitness (ridicarea bazinului)"
   },
   {
     "slugEn": "quad-stretch",
@@ -3042,7 +3042,7 @@
   {
     "slugEn": "rocket-jump",
     "en": "Rocket Jump",
-    "ro": "Săritura rachetă"
+    "ro": "Sărituri explozive (rocket jump)"
   },
   {
     "slugEn": "rocking-standing-calf-raise",
@@ -3102,7 +3102,7 @@
   {
     "slugEn": "runner-s-stretch",
     "en": "Runner's Stretch",
-    "ro": "Întinderea alergătorului"
+    "ro": "Stretching pentru femurali și flexorii șoldului (runner's stretch)"
   },
   {
     "slugEn": "running-treadmill",
@@ -3647,7 +3647,7 @@
   {
     "slugEn": "snatch-shrug",
     "en": "Snatch Shrug",
-    "ro": "Ridicări de umeri de smuls"
+    "ro": "Ridicări explozive de umeri, priză de smuls (snatch shrug)"
   },
   {
     "slugEn": "snatch-from-blocks",
@@ -3672,17 +3672,17 @@
   {
     "slugEn": "spell-caster",
     "en": "Spell Caster",
-    "ro": "Vrăjitorul cu gantere (spell caster)"
+    "ro": "Rotații cu gantere peste corp (spell caster)"
   },
   {
     "slugEn": "spider-crawl",
     "en": "Spider Crawl",
-    "ro": "Târâre păianjen"
+    "ro": "Mers păianjen (spider crawl)"
   },
   {
     "slugEn": "spider-curl",
     "en": "Spider Curl",
-    "ro": "Flexii păianjen cu bara EZ (spider curl)"
+    "ro": "Flexii spider cu bara EZ (spider curl)"
   },
   {
     "slugEn": "spinal-stretch",
@@ -3712,12 +3712,12 @@
   {
     "slugEn": "split-squat-with-dumbbells",
     "en": "Split Squat with Dumbbells",
-    "ro": "Genuflexiuni în fandare cu gantere"
+    "ro": "Genuflexiuni bulgărești cu gantere (piciorul din spate pe bancă)"
   },
   {
     "slugEn": "split-squats",
     "en": "Split Squats",
-    "ro": "Genuflexiuni în fandare (split squat)"
+    "ro": "Genuflexiuni în fandare cu săritură (split squat jump)"
   },
   {
     "slugEn": "squat-jerk",
@@ -3802,7 +3802,7 @@
   {
     "slugEn": "standing-cable-wood-chop",
     "en": "Standing Cable Wood Chop",
-    "ro": "Tăietorul de lemne la scripete (wood chop)"
+    "ro": "Rotații diagonale la scripete (wood chop)"
   },
   {
     "slugEn": "standing-calf-raises",
@@ -3992,7 +3992,7 @@
   {
     "slugEn": "step-mill",
     "en": "Step Mill",
-    "ro": "Scări rulante (step mill)"
+    "ro": "Aparat de urcat scări (step mill)"
   },
   {
     "slugEn": "stiff-legged-barbell-deadlift",
@@ -4077,7 +4077,7 @@
   {
     "slugEn": "suspended-fallout",
     "en": "Suspended Fallout",
-    "ro": "Rulare înainte cu chingi (fallout)"
+    "ro": "Rollout cu chingi (fallout)"
   },
   {
     "slugEn": "suspended-push-up",
@@ -4147,7 +4147,7 @@
   {
     "slugEn": "thigh-adductor",
     "en": "Thigh Adductor",
-    "ro": "Adducții de șold la aparat"
+    "ro": "Aducții de șold la aparat"
   },
   {
     "slugEn": "tire-flip",
