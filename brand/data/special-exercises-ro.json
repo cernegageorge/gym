@@ -1,0 +1,138 @@
+{
+  "note": "Breathing and pelvic floor exercises written for Cernega (source: cernega). retag changes attributes of exercises already in the database, by slugEn.",
+  "retag": [
+    {
+      "slugEn": "diaphragmatic-breathing",
+      "set": { "TYPE": ["BODYWEIGHT"], "PRIMARY_MUSCLE": ["BREATHING"] }
+    },
+    {
+      "slugEn": "dead-bug-breathing",
+      "set": { "SECONDARY_MUSCLE": ["BREATHING"] }
+    },
+    {
+      "slugEn": "kegel-exercise",
+      "set": { "PRIMARY_MUSCLE": ["PELVIC_FLOOR"] }
+    },
+    {
+      "slugEn": "gentle-reverse-kegel",
+      "set": { "TYPE": ["BODYWEIGHT"], "PRIMARY_MUSCLE": ["PELVIC_FLOOR"] }
+    }
+  ],
+  "exercises": [
+    {
+      "slugEn": "box-breathing",
+      "nameEn": "Box Breathing",
+      "nameRo": "Respirație în pătrat (box breathing)",
+      "descriptionEn": "<p>Sit or lie comfortably. Inhale through the nose for 4 seconds, hold for 4 seconds, exhale for 4 seconds, hold for 4 seconds. Repeat for 1–4 minutes.</p>",
+      "descriptionRo": "<p>Stai așezat cu spatele drept sau întins pe spate, cu umerii relaxați. Pune o mână pe abdomen. Aceasta este poziția de start.</p><ol><li>Inspiră lent pe nas, numărând până la 4, cu aerul spre burtă.</li><li>Ține aerul numărând până la 4, fără să încordezi gâtul.</li><li>Expiră lent pe gură sau pe nas, numărând până la 4.</li><li>Rămâi fără aer numărând până la 4, apoi reia ciclul.</li><li>Continuă 1–4 minute.</li></ol><p>Sfaturi: dacă 4 secunde ți se par prea mult, începe cu 3. Exercițiul e util pentru calmare înainte de un set greu sau la finalul antrenamentului. Dacă simți amețeală, revino la respirația normală.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Respirație · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["BREATHING"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "pursed-lip-breathing",
+      "nameEn": "Pursed-Lip Breathing",
+      "nameRo": "Respirație cu buzele strânse",
+      "descriptionEn": "<p>Inhale through the nose for about 2 seconds, then exhale slowly through pursed lips for about 4 seconds. Repeat for 1–2 minutes.</p>",
+      "descriptionRo": "<p>Stai așezat comod, cu umerii relaxați, sau în picioare. Aceasta este poziția de start.</p><ol><li>Inspiră pe nas, cu gura închisă, cam 2 secunde.</li><li>Strânge buzele ca și cum ai vrea să fluieri sau să sufli într-o lumânare.</li><li>Expiră lent și uniform prin buzele strânse, cam 4 secunde, de două ori mai mult decât inspirația.</li><li>Repetă 1–2 minute.</li></ol><p>Sfaturi: nu forța expirația, aerul trebuie să iasă lin. Tehnica te ajută să îți recapeți suflul după un efort intens, de exemplu între seturi sau după cardio.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Respirație · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["BREATHING"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "crocodile-breathing",
+      "nameEn": "Crocodile Breathing",
+      "nameRo": "Respirația crocodilului (pe burtă)",
+      "descriptionEn": "<p>Lie face down with your forehead on your hands. Breathe in through the nose so the belly presses into the floor and the lower back and sides expand. Exhale slowly. Repeat for 8–10 breaths.</p>",
+      "descriptionRo": "<p>Întinde-te pe burtă, cu fruntea sprijinită pe palme și picioarele relaxate. Aceasta este poziția de start.</p><ol><li>Inspiră lent pe nas. Simte cum abdomenul apasă în podea, iar zona lombară și părțile laterale ale trunchiului se ridică și se lărgesc.</li><li>Fă o scurtă pauză la finalul inspirației.</li><li>Expiră lent, lăsând trunchiul să coboare.</li><li>Repetă 8–10 respirații.</li></ol><p>Sfaturi: umerii și gâtul rămân relaxați, iar mișcarea vine din abdomen și din coaste, nu din piept. Poziția pe burtă îți arată ușor dacă respiri corect, cu diafragma.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Respirație · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["BREATHING"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "90-90-wall-breathing",
+      "nameEn": "90/90 Wall Breathing",
+      "nameRo": "Respirație 90/90 cu picioarele pe perete",
+      "descriptionEn": "<p>Lie on your back with hips and knees at 90 degrees and feet flat on a wall. Tilt the pelvis slightly so the lower back touches the floor. Breathe in through the nose and out fully through the mouth. Repeat for 5 breaths.</p>",
+      "descriptionRo": "<p>Întinde-te pe spate, cu fața spre un perete. Pune tălpile pe perete astfel încât șoldurile și genunchii să fie îndoiți la 90 de grade. Brațele stau pe lângă corp. Aceasta este poziția de start.</p><ol><li>Apasă ușor tălpile în perete și basculează bazinul, ca zona lombară să atingă podeaua.</li><li>Inspiră pe nas, cu aerul spre burtă și spre părțile laterale ale coastelor.</li><li>Expiră complet pe gură, lăsând coastele să coboare spre bazin.</li><li>Fă o pauză de 2–3 secunde fără aer, apoi inspiră din nou.</li><li>Repetă 5 respirații, odihnește-te și fă încă 2–3 serii.</li></ol><p>Sfaturi: zona lombară rămâne lipită de podea pe tot parcursul exercițiului. Exercițiul e o pregătire bună înainte de antrenamentele pentru abdomen și spate.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Respirație · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["BREATHING"],
+        "SECONDARY_MUSCLE": ["ABDOMINALS"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "kegel-quick-flicks",
+      "nameEn": "Kegel Quick Flicks",
+      "nameRo": "Kegel rapid (contracții scurte)",
+      "descriptionEn": "<p>Contract the pelvic floor quickly and firmly for one second, then fully relax for one to two seconds. Repeat 10 times.</p>",
+      "descriptionRo": "<p>Stai întins pe spate cu genunchii îndoiți sau așezat drept pe un scaun. Abdomenul, fesierii și coapsele rămân relaxate, iar respirația e normală. Aceasta este poziția de start.</p><ol><li>Strânge repede și ferm mușchii planșeului pelvin, ca și cum ai opri jetul de urină, și ridică-i ușor în sus.</li><li>Menține contracția o secundă.</li><li>Relaxează complet, 1–2 secunde.</li><li>Repetă de 10 ori.</li></ol><p>Sfaturi: contracțiile scurte antrenează reacția rapidă a planșeului pelvin, de exemplu când tușești, strănuți sau sari. Relaxarea completă dintre contracții e la fel de importantă ca strângerea. Nu exersa oprind efectiv jetul de urină.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Planșeu pelvin · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["PELVIC_FLOOR"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "standing-kegel-hold",
+      "nameEn": "Standing Kegel Hold",
+      "nameRo": "Kegel cu menținere, în picioare",
+      "descriptionEn": "<p>Stand tall with feet hip-width apart. Gently contract and lift the pelvic floor and hold for 5–10 seconds while breathing normally, then fully relax for the same time. Repeat 8–10 times.</p>",
+      "descriptionRo": "<p>Stai în picioare, drept, cu tălpile depărtate la lățimea șoldurilor și genunchii ușor relaxați. Aceasta este poziția de start.</p><ol><li>Strânge ușor mușchii planșeului pelvin și ridică-i spre interior, fără să strângi fesierii sau coapsele.</li><li>Menține contracția 5–10 secunde, respirând normal, fără să ții aerul.</li><li>Relaxează complet, la fel de mult timp cât ai ținut contracția.</li><li>Repetă de 8–10 ori.</li></ol><p>Sfaturi: după ce stăpânești exercițiul culcat sau așezat, varianta în picioare te ajută să folosești planșeul pelvin în viața de zi cu zi, când ridici ceva sau urci scări. Începe cu menținerea pe care o poți face fără efort și crește treptat.</p>",
+      "introductionRo": "<p><strong>Intermediar</strong> · Planșeu pelvin · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["PELVIC_FLOOR"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "pelvic-floor-glute-bridge",
+      "nameEn": "Glute Bridge with Pelvic Floor Activation",
+      "nameRo": "Pod fesier cu activarea planșeului pelvin",
+      "descriptionEn": "<p>Lie on your back with knees bent. Exhale, gently lift the pelvic floor, then raise the hips into a bridge. Inhale and relax as you lower. Repeat 10 times.</p>",
+      "descriptionRo": "<p>Întinde-te pe spate, cu genunchii îndoiți, tălpile pe podea la lățimea șoldurilor și brațele pe lângă corp. Aceasta este poziția de start.</p><ol><li>Expiră și strânge ușor planșeul pelvin, ridicându-l spre interior.</li><li>Menținând contracția, împinge în călcâie și ridică șoldurile până când corpul formează o linie dreaptă de la umeri la genunchi.</li><li>Ține poziția 2–3 secunde.</li><li>Inspiră, coboară lent șoldurile și relaxează complet planșeul pelvin.</li><li>Repetă de 10 ori.</li></ol><p>Sfaturi: nu arcui zona lombară în poziția de sus, mișcarea vine din fesieri. Exercițiul leagă planșeul pelvin de fesieri și de abdomen, așa cum lucrează împreună în mișcările de zi cu zi.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Planșeu pelvin · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["PELVIC_FLOOR"],
+        "SECONDARY_MUSCLE": ["GLUTES"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "happy-baby-pelvic-floor-relaxation",
+      "nameEn": "Happy Baby Pelvic Floor Relaxation",
+      "nameRo": "Poziția copilului fericit (relaxarea planșeului pelvin)",
+      "descriptionEn": "<p>Lie on your back, bring the knees toward the armpits and hold the feet or shins. Breathe slowly into the belly and let the pelvic floor relax with each inhale. Hold for 5–8 breaths.</p>",
+      "descriptionRo": "<p>Întinde-te pe spate. Adu genunchii spre piept, apoi depărtează-i spre axile, cu tălpile orientate spre tavan. Prinde cu mâinile tălpile, gleznele sau gambele. Aceasta este poziția de start.</p><ol><li>Lasă spatele și capul relaxate pe podea.</li><li>Inspiră lent, cu aerul spre burtă, și lasă planșeul pelvin să se relaxeze și să coboare ușor.</li><li>Expiră lent, fără să strângi.</li><li>Rămâi în poziție 5–8 respirații, legănându-te ușor dintr-o parte în alta dacă îți face bine.</li></ol><p>Sfaturi: nu trage de picioare cu forța, întinderea trebuie să fie plăcută. Poziția e utilă după exercițiile Kegel, ca planșeul pelvin să nu rămână încordat.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Planșeu pelvin · Fără echipament</p>",
+      "attributes": {
+        "TYPE": ["STRETCHING"],
+        "PRIMARY_MUSCLE": ["PELVIC_FLOOR"],
+        "SECONDARY_MUSCLE": ["HIP_FLEXOR", "ADDUCTORS"],
+        "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    }
+  ]
+}

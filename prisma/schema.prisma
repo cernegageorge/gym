@@ -287,6 +287,9 @@ enum ExerciseAttributeValueEnum {
   HIP_FLEXOR
   ACHILLES_TENDON
   FINGERS
+  // Categorii speciale (nu sunt mușchi pe figură): respirație și planșeu pelvin
+  BREATHING
+  PELVIC_FLOOR
 
   // Équipements
   DUMBBELL

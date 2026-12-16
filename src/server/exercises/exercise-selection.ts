@@ -1,3 +1,5 @@
+import { ExerciseAttributeValueEnum } from "@prisma/client";
+
 export type Shuffle = <T>(items: readonly T[]) => T[];
 
 /** Fisher-Yates shuffle into a new array. */
@@ -43,4 +45,33 @@ export function selectExercises<T extends { id: string }>(
 
   // Final shuffle so primary exercises don't always come first.
   return shuffleFn(selected).slice(0, limit);
+}
+
+// Equipment that needs nothing extra: exercises with it fit whatever equipment was selected.
+const NO_EQUIPMENT: ExerciseAttributeValueEnum[] = [ExerciseAttributeValueEnum.BODY_ONLY, ExerciseAttributeValueEnum.NONE];
+
+export interface MuscleQueryPlan {
+  /** Which attribute holds the selected value: a muscle (primary, then secondary) or the exercise type. */
+  attribute: "muscle" | "type";
+  /** Equipment the exercises must use one of; null for no equipment filter. */
+  equipment: ExerciseAttributeValueEnum[] | null;
+  /** Whether stretching exercises may be picked (they are left out of ordinary muscle sessions). */
+  includeStretching: boolean;
+}
+
+/**
+ * How to look up exercises for one selected value of the session builder. Breathing and pelvic floor
+ * exercises need no equipment, so the selected equipment does not filter them. Stretching is an exercise
+ * type: any muscle, with the selected equipment or none at all.
+ */
+export function planMuscleQuery(muscle: ExerciseAttributeValueEnum, equipment: ExerciseAttributeValueEnum[]): MuscleQueryPlan {
+  switch (muscle) {
+    case ExerciseAttributeValueEnum.BREATHING:
+    case ExerciseAttributeValueEnum.PELVIC_FLOOR:
+      return { attribute: "muscle", equipment: null, includeStretching: true };
+    case ExerciseAttributeValueEnum.STRETCHING:
+      return { attribute: "type", equipment: [...new Set([...equipment, ...NO_EQUIPMENT])], includeStretching: true };
+    default:
+      return { attribute: "muscle", equipment, includeStretching: false };
+  }
 }

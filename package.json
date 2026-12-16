@@ -26,6 +26,8 @@
     "import:exercise-descriptions-ro:prod": "env-cmd -f .env.production tsx scripts/import-exercise-descriptions-ro.ts",
     "import:wger": "tsx scripts/import-wger-exercises.ts",
     "import:wger:prod": "env-cmd -f .env.production tsx scripts/import-wger-exercises.ts",
+    "import:special-exercises": "tsx scripts/import-special-exercises.ts",
+    "import:special-exercises:prod": "env-cmd -f .env.production tsx scripts/import-special-exercises.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },

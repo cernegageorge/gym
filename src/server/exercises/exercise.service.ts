@@ -1,7 +1,7 @@
 import { ExerciseAttributeValueEnum } from "@prisma/client";
 
 import * as repo from "./exercise.repository";
-import { selectExercises } from "./exercise-selection";
+import { planMuscleQuery, selectExercises } from "./exercise-selection";
 
 // Muscle groups listed, in this order, when browsing exercises by muscle.
 const BROWSABLE_MUSCLES = [
@@ -18,6 +18,8 @@ const BROWSABLE_MUSCLES = [
   ExerciseAttributeValueEnum.FOREARMS,
   ExerciseAttributeValueEnum.TRAPS,
   ExerciseAttributeValueEnum.LATS,
+  ExerciseAttributeValueEnum.BREATHING,
+  ExerciseAttributeValueEnum.PELVIC_FLOOR,
 ];
 
 async function requireAttributeNameIds() {
@@ -48,7 +50,20 @@ export async function generateExercisesForMuscles(
 
   const exercisesByMuscle = await Promise.all(
     muscles.map(async (muscle) => {
-      const base = { muscle, equipmentAttributeNameId: ids.equipment, equipment };
+      const plan = planMuscleQuery(muscle, equipment);
+      const base = {
+        muscle,
+        equipmentAttributeNameId: ids.equipment,
+        equipment: plan.equipment,
+        includeStretching: plan.includeStretching,
+      };
+
+      // Stretching is an exercise type, not a muscle: one pool, no primary/secondary split.
+      if (plan.attribute === "type") {
+        const pool = await repo.findExercisesForMuscle({ ...base, muscleAttributeNameId: ids.type, take: poolSize * 2 });
+
+        return { muscle, exercises: selectExercises(pool, [], limit) };
+      }
 
       const primary = await repo.findExercisesForMuscle({ ...base, muscleAttributeNameId: ids.primaryMuscle, take: poolSize });
 
@@ -100,18 +115,24 @@ export async function findAlternativeExercise(
 ): Promise<repo.ExerciseWithAttributes | null> {
   const ids = await requireAttributeNameIds();
   const POOL_SIZE = 50;
-  const base = { muscle, equipmentAttributeNameId: ids.equipment, equipment };
+  const plan = planMuscleQuery(muscle, equipment);
+  const base = {
+    muscle,
+    equipmentAttributeNameId: ids.equipment,
+    equipment: plan.equipment,
+    includeStretching: plan.includeStretching,
+  };
 
   const primary = await repo.findExercisesForMuscle({
     ...base,
-    muscleAttributeNameId: ids.primaryMuscle,
+    muscleAttributeNameId: plan.attribute === "type" ? ids.type : ids.primaryMuscle,
     excludeIds: excludeExerciseIds,
     take: POOL_SIZE,
   });
 
   // Too few primary alternatives: also offer exercises where the muscle is secondary.
   const candidates =
-    primary.length < 3
+    primary.length < 3 && plan.attribute === "muscle"
       ? [
           ...primary,
           ...(await repo.findExercisesForMuscle({
