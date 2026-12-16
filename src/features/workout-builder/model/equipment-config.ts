@@ -3,6 +3,7 @@ import PullupBar from "@public/images/equipment/pull-up-bar.png";
 import Plate from "@public/images/equipment/plate.png";
 import Kettlebell from "@public/images/equipment/kettlebell.png";
 import Dumbbell from "@public/images/equipment/dumbbell.png";
+import Cable from "@public/images/equipment/cable.png";
 import Bodyweight from "@public/images/equipment/bodyweight.png";
 import Bench from "@public/images/equipment/bench.png";
 import Barbell from "@public/images/equipment/barbell.png";
@@ -66,6 +67,13 @@ export const EQUIPMENT_CONFIG: EquipmentItem[] = [
     label: "Bench",
     icon: Bench,
     description: "Bench exercises and support",
+    className: "h-12 w-12",
+  },
+  {
+    value: ExerciseAttributeValueEnum.CABLE,
+    label: "Cable",
+    icon: Cable,
+    description: "Exercises on a cable machine (pulley)",
     className: "h-12 w-12",
   },
 ];

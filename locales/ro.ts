@@ -1758,6 +1758,10 @@ export default {
         label: "Bancă",
         description: "Exerciții pe bancă sau cu sprijin pe bancă",
       },
+      cable: {
+        label: "Scripete",
+        description: "Exerciții la aparatul cu scripete (cablu)",
+      },
     },
     navigation: {
       previous: "Înapoi",

@@ -1,6 +1,42 @@
 {
-  "note": "Exercises written for Cernega (source: cernega): breathing, pelvic floor, and weight plate, bench and band exercises for equipment the session builder offers but had too few exercises for. retag changes attributes of exercises already in the database, by slugEn: it also takes the STRETCHING type off six free-exercise-db exercises that are not stretches, and gives the real equipment to exercises free-exercise-db tags as OTHER or BODY_ONLY. It also adds OBLIQUES as a secondary muscle to oblique exercises (side bends, twists, windmills), which free-exercise-db tags only as ABDOMINALS.",
+  "note": "Exercises written for Cernega (source: cernega): breathing, pelvic floor, and weight plate, bench and band exercises for equipment the session builder offers but had too few exercises for. retag changes attributes of exercises already in the database, by slugEn: it also takes the STRETCHING type off six free-exercise-db exercises that are not stretches, and gives the real equipment to exercises free-exercise-db tags as OTHER or BODY_ONLY. It also adds OBLIQUES as a secondary muscle to oblique exercises (side bends, twists, windmills), which free-exercise-db tags only as ABDOMINALS, and fixes Cable Hip Adduction (adductors, not quadriceps).",
   "retag": [
+    {
+      "slugEn": "standing-cable-wood-chop",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "SHOULDERS"] }
+    },
+    {
+      "slugEn": "standing-cable-lift",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "SHOULDERS"] }
+    },
+    {
+      "slugEn": "cable-russian-twists",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "cable-judo-flip",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "one-arm-high-pulley-cable-side-bends",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "kneeling-cable-crunch-with-alternating-oblique-twists",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "pallof-press",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "CHEST", "SHOULDERS", "TRICEPS"] }
+    },
+    {
+      "slugEn": "pallof-press-with-rotation",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "CHEST", "SHOULDERS", "TRICEPS"] }
+    },
+    {
+      "slugEn": "cable-hip-adduction",
+      "set": { "PRIMARY_MUSCLE": ["ADDUCTORS"] }
+    },
     {
       "slugEn": "barbell-side-bend",
       "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "BACK"] }
@@ -642,6 +678,36 @@
         "SECONDARY_MUSCLE": ["ABDOMINALS", "SHOULDERS"],
         "EQUIPMENT": ["BENCH"],
         "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "cable-goblet-squat",
+      "nameEn": "Cable Goblet Squat",
+      "nameRo": "Genuflexiuni goblet la scripete",
+      "descriptionEn": "<p>Attach a rope or handle to the low pulley and stand facing the machine, holding it at your chest. Squat down with your chest up until your thighs are about parallel to the floor, then stand back up.</p>",
+      "descriptionRo": "<p>Prinde o frânghie sau un mâner la scripetele de jos. Stai cu fața spre aparat, la un pas de el, cu tălpile puțin mai depărtate decât lățimea umerilor. Ține frânghia sau mânerul cu ambele mâini, lipit de piept, cu coatele în jos. Aceasta este poziția de start.</p><ol><li>Inspiră și coboară în genuflexiune, împingând șoldurile în spate și în jos, până când coapsele ajung cam paralele cu podeaua.</li><li>Expiră și ridică-te împingând în toată talpa.</li><li>Repetă de 10–12 ori.</li></ol><p>Sfaturi: cablul te trage ușor în față, așa că ține pieptul sus și spatele drept. Genunchii merg pe direcția vârfurilor. Călcâiele rămân pe podea.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Cvadricepși · Scripete</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["QUADRICEPS"],
+        "SECONDARY_MUSCLE": ["GLUTES", "HAMSTRINGS"],
+        "EQUIPMENT": ["CABLE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "cable-reverse-lunge",
+      "nameEn": "Cable Reverse Lunge",
+      "nameRo": "Fandări înapoi la scripete",
+      "descriptionEn": "<p>Attach a handle to the low pulley and stand facing the machine, holding it at your chest with both hands. Step back with one leg and lower until the back knee nearly touches the floor, then push through the front heel to return. Alternate legs.</p>",
+      "descriptionRo": "<p>Prinde un mâner la scripetele de jos. Stai cu fața spre aparat, la un pas de el, și ține mânerul cu ambele mâini, la piept. Aceasta este poziția de start.</p><ol><li>Inspiră și fă un pas mare înapoi cu un picior.</li><li>Coboară până când genunchiul din spate aproape atinge podeaua, iar genunchiul din față rămâne deasupra gleznei.</li><li>Expiră și împinge în călcâiul piciorului din față ca să revii în poziția de start.</li><li>Alternează picioarele; fă 8–10 repetări pe fiecare picior.</li></ol><p>Sfaturi: trunchiul rămâne drept. Fandarea înapoi pune mai puțină presiune pe genunchi decât cea înainte. Dacă îți pierzi echilibrul, pune o mână pe aparat și ține mânerul cu cealaltă.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Cvadricepși · Scripete</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["QUADRICEPS"],
+        "SECONDARY_MUSCLE": ["GLUTES", "HAMSTRINGS"],
+        "EQUIPMENT": ["CABLE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
       }
     }
   ]

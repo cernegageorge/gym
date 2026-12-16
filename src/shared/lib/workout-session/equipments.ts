@@ -19,6 +19,7 @@ export const getEquipmentTranslation = (value: ExerciseAttributeValueEnum, t: TF
     [ExerciseAttributeValueEnum.WEIGHT_PLATE]: "plate",
     [ExerciseAttributeValueEnum.PULLUP_BAR]: "pullup_bar",
     [ExerciseAttributeValueEnum.BENCH]: "bench",
+    [ExerciseAttributeValueEnum.CABLE]: "cable",
   };
 
   const key = equipmentKeys[value];

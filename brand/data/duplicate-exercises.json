@@ -1,0 +1,10 @@
+{
+  "note": "Exercises that duplicate another one. scripts/remove-duplicate-exercises.ts moves their sessions, program sessions and favorites to the exercise kept, then deletes them. Split Squats (free-exercise-db, a jumping split squat) and Split Squat (wger, a static one) are different exercises and stay.",
+  "duplicates": [
+    {
+      "remove": "facepulls",
+      "keep": "face-pull",
+      "reason": "Same exercise from the original seed data; face-pull has the free-exercise-db images and the wger video. Its Romanian description now comes from facepulls."
+    }
+  ]
+}

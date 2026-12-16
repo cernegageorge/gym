@@ -1752,6 +1752,10 @@ export default {
         label: "Bench",
         description: "Bench exercises and support",
       },
+      cable: {
+        label: "Cable",
+        description: "Exercises on a cable machine (pulley)",
+      },
     },
     navigation: {
       previous: "Previous",
