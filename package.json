@@ -28,6 +28,8 @@
     "import:wger:prod": "env-cmd -f .env.production tsx scripts/import-wger-exercises.ts",
     "import:special-exercises": "tsx scripts/import-special-exercises.ts",
     "import:special-exercises:prod": "env-cmd -f .env.production tsx scripts/import-special-exercises.ts",
+    "import:wger-videos": "tsx scripts/import-wger-videos.ts",
+    "import:wger-videos:prod": "env-cmd -f .env.production tsx scripts/import-wger-videos.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },

@@ -1,6 +1,7 @@
 /**
- * Imports the breathing and pelvic floor exercises from brand/data/special-exercises-ro.json and moves
- * the existing ones (tagged "abdominals" until now) to these categories.
+ * Imports the exercises written for Cernega from brand/data/special-exercises-ro.json (breathing, pelvic floor,
+ * and weight plate, bench and band exercises) and applies its "retag" list to exercises already in the database
+ * (special categories, equipment that free-exercise-db tags as OTHER, stretching tags that were wrong).
  *
  * Usage:
  *   pnpm import:special-exercises          # database from .env

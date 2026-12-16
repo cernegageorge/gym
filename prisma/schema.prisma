@@ -175,6 +175,10 @@ model Exercise {
   licenseAuthor     String?
   imageLicense      String?
   imageAuthor       String?
+  // Attribution of a video taken from wger (CC-BY-SA), shown under the video
+  videoLicense      String?
+  videoAuthor       String?
+  videoSourceUrl    String?
   createdAt         DateTime @default(now())
   updatedAt         DateTime @updatedAt
 

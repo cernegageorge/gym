@@ -6,10 +6,10 @@ import { ExerciseAttributeNameEnum, ExerciseAttributeValueEnum } from "@prisma/c
 
 import type { ExerciseWithAttributes } from "@/entities/exercise/types/exercise.types";
 
-import { getYouTubeEmbedUrl } from "@/shared/lib/youtube";
 import { getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
 import { StatisticsTimeframe } from "@/shared/constants/statistics";
 import { useIsPremium } from "@/modules/premium/lib/use-premium";
+import { ExerciseMedia } from "@/features/workout-builder/ui/exercise-media";
 import { ExerciseCharts } from "@/features/statistics/components/ExerciseStatisticsTab";
 import { TimeframeSelector } from "@/features/statistics/components";
 import { getExerciseAttributesValueOf } from "@/entities/exercise/shared/muscles";
@@ -39,7 +39,6 @@ export function ExerciseVideoModal({ open, onOpenChange, exercise, defaultTab = 
   const introduction = getExerciseText(exercise.introductionRo, exercise.introductionEn, exercise.introduction, locale);
   const description = getExerciseText(exercise.descriptionRo, exercise.descriptionEn, exercise.description, locale);
   const videoUrl = exercise.fullVideoUrl;
-  const youTubeEmbedUrl = getYouTubeEmbedUrl(videoUrl ?? "");
 
   const type = getExerciseAttributesValueOf(exercise, ExerciseAttributeNameEnum.TYPE);
   const pMuscles = getExerciseAttributesValueOf(exercise, ExerciseAttributeNameEnum.PRIMARY_MUSCLE);
@@ -84,7 +83,7 @@ export function ExerciseVideoModal({ open, onOpenChange, exercise, defaultTab = 
           <TabsList className="grid w-full grid-cols-2 mx-4" style={{ width: "calc(100% - 2rem)" }}>
             <TabsTrigger className="flex items-center gap-2" value="video">
               <Play size={16} />
-              {t("statistics.tabs.video")}
+              {videoUrl ? t("statistics.tabs.video") : t("workout_builder.exercise.view_exercise")}
             </TabsTrigger>
             <TabsTrigger className="flex items-center gap-2" value="statistics">
               <BarChart3 size={16} />
@@ -101,27 +100,7 @@ export function ExerciseVideoModal({ open, onOpenChange, exercise, defaultTab = 
               />
             )}
 
-            {/* Vidéo */}
-            <div className="w-full aspect-video bg-black flex items-center justify-center">
-              {videoUrl ? (
-                youTubeEmbedUrl ? (
-                  <iframe
-                    allow="autoplay; encrypted-media"
-                    allowFullScreen
-                    className="w-full h-full border-0"
-                    referrerPolicy="strict-origin-when-cross-origin"
-                    src={youTubeEmbedUrl}
-                    title={title ?? ""}
-                  />
-                ) : (
-                  <video autoPlay className="w-full h-full object-contain bg-black" controls poster="" src={videoUrl} />
-                )
-              ) : exercise.fullVideoImageUrl ? (
-                <img alt={title} className="w-full h-full object-contain bg-white" src={exercise.fullVideoImageUrl} />
-              ) : (
-                <div className="text-white text-center p-8">{t("workout_builder.exercise.no_video_available")}</div>
-              )}
-            </div>
+            <ExerciseMedia imageUrl={exercise.fullVideoImageUrl} title={title ?? ""} videoUrl={videoUrl} />
 
             {/* Instructions (description) */}
             {description && (
@@ -132,18 +111,31 @@ export function ExerciseVideoModal({ open, onOpenChange, exercise, defaultTab = 
             )}
 
             {/* Licence attribution for imported exercises (CC-BY-SA requires it) */}
-            {exercise.source && (
+            {(exercise.source || (exercise.videoLicense && videoUrl)) && (
               <div className="px-6 pb-6 text-xs text-slate-500 dark:text-slate-400 space-y-0.5">
-                <p>
-                  {exercise.sourceUrl ? (
-                    <a className="underline" href={exercise.sourceUrl} rel="noopener noreferrer" target="_blank">
-                      {t("workout_builder.exercise.source_attribution", { source: exercise.source, license: exercise.license ?? "" })}
-                    </a>
-                  ) : (
-                    t("workout_builder.exercise.source_attribution", { source: exercise.source, license: exercise.license ?? "" })
-                  )}
-                </p>
+                {exercise.source && exercise.license && (
+                  <p>
+                    {exercise.sourceUrl ? (
+                      <a className="underline" href={exercise.sourceUrl} rel="noopener noreferrer" target="_blank">
+                        {t("workout_builder.exercise.source_attribution", { source: exercise.source, license: exercise.license })}
+                      </a>
+                    ) : (
+                      t("workout_builder.exercise.source_attribution", { source: exercise.source, license: exercise.license })
+                    )}
+                  </p>
+                )}
                 {exercise.licenseAuthor && <p>{t("workout_builder.exercise.source_authors", { authors: exercise.licenseAuthor })}</p>}
+                {exercise.videoLicense && videoUrl && (
+                  <p>
+                    {exercise.videoSourceUrl ? (
+                      <a className="underline" href={exercise.videoSourceUrl} rel="noopener noreferrer" target="_blank">
+                        {t("workout_builder.exercise.video_attribution", { author: exercise.videoAuthor ?? "wger", license: exercise.videoLicense })}
+                      </a>
+                    ) : (
+                      t("workout_builder.exercise.video_attribution", { author: exercise.videoAuthor ?? "wger", license: exercise.videoLicense })
+                    )}
+                  </p>
+                )}
                 {exercise.imageLicense && exercise.fullVideoImageUrl && (
                   <p>{t("workout_builder.exercise.image_attribution", { author: exercise.imageAuthor || exercise.source, license: exercise.imageLicense })}</p>
                 )}

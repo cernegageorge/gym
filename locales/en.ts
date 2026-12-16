@@ -1701,6 +1701,13 @@ export default {
       source_attribution: "Source: {source}, licence {license}",
       source_authors: "Authors: {authors}",
       image_attribution: "Image: {author}, licence {license}",
+      video_attribution: "Video: {author} (wger.de), licence {license}",
+      view_exercise: "View exercise",
+      image_start: "Start position",
+      image_end: "End position",
+      enlarge_image: "Enlarge image",
+      close_image: "Close image",
+      no_media_available: "There is no image or video for this exercise yet. Follow the steps below.",
     },
     loading: {
       exercises: "Loading exercises...",

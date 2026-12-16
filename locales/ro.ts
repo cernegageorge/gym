@@ -1707,6 +1707,13 @@ export default {
       source_attribution: "Sursa: {source}, licență {license}",
       source_authors: "Autori: {authors}",
       image_attribution: "Imagine: {author}, licență {license}",
+      video_attribution: "Video: {author} (wger.de), licență {license}",
+      view_exercise: "Vezi exercițiul",
+      image_start: "Poziția de start",
+      image_end: "Poziția finală",
+      enlarge_image: "Mărește imaginea",
+      close_image: "Închide imaginea",
+      no_media_available: "Nu avem încă imagine sau video pentru acest exercițiu. Urmează pașii de mai jos.",
     },
     loading: {
       exercises: "Se încarcă exercițiile…",

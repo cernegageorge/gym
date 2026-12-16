@@ -137,6 +137,9 @@ export async function findExerciseCatalogPage(filter: ExerciseCatalogFilter) {
         licenseAuthor: true,
         imageLicense: true,
         imageAuthor: true,
+        videoLicense: true,
+        videoAuthor: true,
+        videoSourceUrl: true,
         fullVideoImageUrl: true,
         attributes: {
           select: {

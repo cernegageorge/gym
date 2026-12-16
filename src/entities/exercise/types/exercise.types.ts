@@ -19,6 +19,9 @@ export interface BaseExercise {
   licenseAuthor?: string | null;
   imageLicense?: string | null;
   imageAuthor?: string | null;
+  videoLicense?: string | null;
+  videoAuthor?: string | null;
+  videoSourceUrl?: string | null;
   description: string;
   descriptionEn: string | null;
   descriptionRo?: string | null;

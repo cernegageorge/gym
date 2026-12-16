@@ -1,6 +1,46 @@
 {
-  "note": "Breathing and pelvic floor exercises written for Cernega (source: cernega). retag changes attributes of exercises already in the database, by slugEn. It also takes the STRETCHING type off six free-exercise-db exercises that are not stretches (jumps, ab and back strength work).",
+  "note": "Exercises written for Cernega (source: cernega): breathing, pelvic floor, and weight plate, bench and band exercises for equipment the session builder offers but had too few exercises for. retag changes attributes of exercises already in the database, by slugEn: it also takes the STRETCHING type off six free-exercise-db exercises that are not stretches, and gives the real equipment to exercises free-exercise-db tags as OTHER or BODY_ONLY. It also adds OBLIQUES as a secondary muscle to oblique exercises (side bends, twists, windmills), which free-exercise-db tags only as ABDOMINALS.",
   "retag": [
+    {
+      "slugEn": "barbell-side-bend",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "BACK"] }
+    },
+    {
+      "slugEn": "landmine-180-s",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "GLUTES", "BACK", "SHOULDERS"] }
+    },
+    {
+      "slugEn": "seated-barbell-twist",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "dumbbell-side-bend",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "kettlebell-windmill",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "GLUTES", "HAMSTRINGS", "SHOULDERS", "TRICEPS"] }
+    },
+    {
+      "slugEn": "double-kettlebell-windmill",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "GLUTES", "HAMSTRINGS", "SHOULDERS", "TRICEPS"] }
+    },
+    {
+      "slugEn": "advanced-kettlebell-windmill",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "GLUTES", "HAMSTRINGS", "SHOULDERS"] }
+    },
+    {
+      "slugEn": "russian-twist",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES", "BACK"] }
+    },
+    {
+      "slugEn": "oblique-crunches",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "oblique-crunches-on-the-floor",
+      "set": { "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
     {
       "slugEn": "diaphragmatic-breathing",
       "set": { "TYPE": ["BODYWEIGHT"], "PRIMARY_MUSCLE": ["BREATHING"] }
@@ -40,6 +80,82 @@
     {
       "slugEn": "stomach-vacuum",
       "set": { "TYPE": ["BODYWEIGHT"] }
+    },
+    {
+      "slugEn": "front-plate-raise",
+      "set": { "EQUIPMENT": ["WEIGHT_PLATE"] }
+    },
+    {
+      "slugEn": "plate-pinch",
+      "set": { "EQUIPMENT": ["WEIGHT_PLATE"] }
+    },
+    {
+      "slugEn": "plate-twist",
+      "set": { "EQUIPMENT": ["WEIGHT_PLATE"], "SECONDARY_MUSCLE": ["OBLIQUES"] }
+    },
+    {
+      "slugEn": "reverse-plate-curls",
+      "set": { "EQUIPMENT": ["WEIGHT_PLATE"] }
+    },
+    {
+      "slugEn": "standing-olympic-plate-hand-squeeze",
+      "set": { "EQUIPMENT": ["WEIGHT_PLATE"] }
+    },
+    {
+      "slugEn": "svend-press",
+      "set": { "EQUIPMENT": ["WEIGHT_PLATE"] }
+    },
+    {
+      "slugEn": "gironda-sternum-chins",
+      "set": { "EQUIPMENT": ["PULLUP_BAR"] }
+    },
+    {
+      "slugEn": "mixed-grip-chin",
+      "set": { "EQUIPMENT": ["PULLUP_BAR"] }
+    },
+    {
+      "slugEn": "rocky-pull-ups-pulldowns",
+      "set": { "EQUIPMENT": ["PULLUP_BAR"] }
+    },
+    {
+      "slugEn": "side-to-side-chins",
+      "set": { "EQUIPMENT": ["PULLUP_BAR"] }
+    },
+    {
+      "slugEn": "one-arm-chin-up",
+      "set": { "EQUIPMENT": ["PULLUP_BAR"] }
+    },
+    {
+      "slugEn": "weighted-pull-ups",
+      "set": { "EQUIPMENT": ["PULLUP_BAR"] }
+    },
+    {
+      "slugEn": "band-assisted-pull-up",
+      "set": { "EQUIPMENT": ["PULLUP_BAR", "BANDS"] }
+    },
+    {
+      "slugEn": "seated-band-hamstring-curl",
+      "set": { "EQUIPMENT": ["BANDS", "BENCH"] }
+    },
+    {
+      "slugEn": "weighted-bench-dip",
+      "set": { "EQUIPMENT": ["BENCH"] }
+    },
+    {
+      "slugEn": "flat-bench-lying-leg-raise",
+      "set": { "EQUIPMENT": ["BENCH"] }
+    },
+    {
+      "slugEn": "seated-flat-bench-leg-pull-in",
+      "set": { "EQUIPMENT": ["BENCH"] }
+    },
+    {
+      "slugEn": "flat-bench-leg-pull-in",
+      "set": { "EQUIPMENT": ["BENCH", "BODY_ONLY"] }
+    },
+    {
+      "slugEn": "hyperextensions-with-no-hyperextension-bench",
+      "set": { "EQUIPMENT": ["BENCH"] }
     }
   ],
   "exercises": [
@@ -155,6 +271,376 @@
         "PRIMARY_MUSCLE": ["PELVIC_FLOOR"],
         "SECONDARY_MUSCLE": ["HIP_FLEXOR", "ADDUCTORS"],
         "EQUIPMENT": ["BODY_ONLY"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-floor-press",
+      "nameEn": "Plate Floor Press",
+      "nameRo": "Împins cu discul, culcat pe sol",
+      "descriptionEn": "<p>Lie on your back with knees bent, holding a plate by its edges on your chest, elbows on the floor at about 45 degrees. Press the plate straight up while squeezing it between your palms, then lower it until your upper arms touch the floor.</p>",
+      "descriptionRo": "<p>Întinde-te pe spate pe sol, cu genunchii îndoiți și tălpile pe podea. Ține un disc cu ambele mâini, prins de margini în dreptul orelor 3 și 9, sprijinit pe piept. Coatele stau pe sol, la aproximativ 45° față de corp. Aceasta este poziția de start.</p><ol><li>Expiră și împinge discul vertical, până când brațele sunt întinse deasupra pieptului.</li><li>Strânge discul între palme în partea de sus și ține o secundă.</li><li>Inspiră și coboară discul controlat, până când brațele ating ușor podeaua.</li><li>Repetă de 10–15 ori.</li></ol><p>Sfaturi: strânge discul între palme pe toată durata mișcării, ca să lucreze mai mult pieptul. Podeaua limitează coborârea și protejează umerii, de aceea exercițiul e potrivit și pentru începători.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Piept · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["CHEST"],
+        "SECONDARY_MUSCLE": ["TRICEPS", "SHOULDERS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-overhead-triceps-extension",
+      "nameEn": "Plate Overhead Triceps Extension",
+      "nameRo": "Extensii pentru triceps deasupra capului, cu discul",
+      "descriptionEn": "<p>Stand tall holding a plate by its edges overhead with straight arms. Lower it behind your head by bending only the elbows, keeping them pointed up, then extend the elbows to lift it back.</p>",
+      "descriptionRo": "<p>Stai în picioare, cu tălpile la lățimea umerilor și abdomenul strâns. Ține un disc cu ambele mâini, prins de margini, și ridică-l deasupra capului cu brațele întinse. Aceasta este poziția de start.</p><ol><li>Inspiră și coboară discul în spatele capului, îndoind doar coatele. Coatele rămân îndreptate în sus, aproape de cap.</li><li>Coboară până simți întinderea în triceps, fără să atingi ceafa.</li><li>Expiră și întinde coatele, ridicând discul înapoi deasupra capului.</li><li>Repetă de 10–15 ori.</li></ol><p>Sfaturi: nu arcui zona lombară și nu lăsa coatele să se depărteze. Începe cu un disc ușor, pentru că discul e mai greu de controlat decât o ganteră. Poți face exercițiul și așezat, pe o bancă sau pe un scaun.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Triceps · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["TRICEPS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-hammer-curl",
+      "nameEn": "Plate Hammer Curl",
+      "nameRo": "Flexii ciocan cu discul",
+      "descriptionEn": "<p>Stand holding a plate by its edges at 3 and 9 o'clock, palms facing each other, arms straight. Curl the plate up to chest height keeping the elbows at your sides, then lower it slowly.</p>",
+      "descriptionRo": "<p>Stai drept, cu tălpile la lățimea umerilor. Ține un disc cu ambele mâini, prins de margini în dreptul orelor 3 și 9, cu palmele față în față, brațele întinse și discul în fața coapselor. Aceasta este poziția de start.</p><ol><li>Expiră și ridică discul îndoind coatele, până în dreptul pieptului. Coatele rămân lipite de corp.</li><li>Strânge bicepșii o secundă în partea de sus.</li><li>Inspiră și coboară discul încet, până când brațele sunt din nou întinse.</li><li>Repetă de 10–15 ori.</li></ol><p>Sfaturi: nu balansa trunchiul ca să ridici discul. Fiindcă prinzi discul de margini, lucrează și antebrațele; dacă îți alunecă din mâini, alege un disc mai ușor.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Biceps · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["BICEPS"],
+        "SECONDARY_MUSCLE": ["FOREARMS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-bent-over-row",
+      "nameEn": "Plate Bent-Over Row",
+      "nameRo": "Ramat aplecat cu discul",
+      "descriptionEn": "<p>Hinge at the hips with a flat back and soft knees, holding a plate by its edges with straight arms. Row the plate to your lower chest, squeezing the shoulder blades together, then lower it under control.</p>",
+      "descriptionRo": "<p>Stai în picioare, cu tălpile la lățimea șoldurilor și genunchii ușor îndoiți. Apleacă-te din șolduri, cu spatele drept, până când trunchiul ajunge aproape paralel cu podeaua. Ține un disc cu ambele mâini, prins de margini, cu brațele întinse sub umeri. Aceasta este poziția de start.</p><ol><li>Expiră și trage discul spre partea de jos a pieptului, ducând coatele în spate, pe lângă corp.</li><li>Strânge omoplații unul spre celălalt o secundă.</li><li>Inspiră și coboară discul controlat, până când brațele sunt întinse.</li><li>Repetă de 10–12 ori.</li></ol><p>Sfaturi: spatele rămâne drept și capul în prelungirea coloanei pe tot parcursul mișcării. Dacă simți tensiune în zona lombară, ridică puțin trunchiul sau alege un disc mai ușor.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Dorsali · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["LATS"],
+        "SECONDARY_MUSCLE": ["BACK", "BICEPS", "TRAPS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-floor-pullover",
+      "nameEn": "Plate Pullover on the Floor",
+      "nameRo": "Pullover cu discul, culcat pe sol",
+      "descriptionEn": "<p>Lie on your back with knees bent, holding a plate above your chest with slightly bent elbows. Lower it in an arc behind your head as far as your shoulders allow, then pull it back over your chest along the same arc.</p>",
+      "descriptionRo": "<p>Întinde-te pe spate pe sol, cu genunchii îndoiți și tălpile pe podea. Ține un disc cu ambele mâini, prins de margini, cu brațele întinse deasupra pieptului și coatele ușor îndoite. Aceasta este poziția de start.</p><ol><li>Inspiră și coboară discul în arc, pe deasupra capului, până când atinge ușor podeaua în spatele capului sau până unde îți permite mobilitatea umerilor.</li><li>Expiră și adu discul înapoi deasupra pieptului pe același arc, trăgând cu dorsalii.</li><li>Repetă de 10–15 ori.</li></ol><p>Sfaturi: unghiul coatelor rămâne același pe toată mișcarea, ca să nu transformi exercițiul în extensii pentru triceps. Ține zona lombară lipită de podea.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Dorsali · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["LATS"],
+        "SECONDARY_MUSCLE": ["CHEST", "TRICEPS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-one-arm-row",
+      "nameEn": "One-Arm Plate Row",
+      "nameRo": "Ramat cu discul cu o mână",
+      "descriptionEn": "<p>Stagger your stance, hinge forward with a flat back and rest your free hand on your front thigh. Holding a plate (ideally one with handles) in the other hand, row it to your hip, then lower it. Switch sides.</p>",
+      "descriptionRo": "<p>Ia un disc cu mânere sau un disc pe care îl poți prinde sigur de margine. Fă un pas înainte cu piciorul stâng, apleacă trunchiul din șolduri, cu spatele drept, și sprijină mâna stângă pe coapsa stângă. Ține discul în mâna dreaptă, cu brațul întins sub umăr. Aceasta este poziția de start.</p><ol><li>Expiră și trage discul spre șold, ducând cotul în spate, aproape de corp.</li><li>Strânge omoplatul spre coloană o secundă.</li><li>Inspiră și coboară discul controlat, până când brațul este întins.</li><li>Fă 10–12 repetări, apoi schimbă partea.</li></ol><p>Sfaturi: nu roti trunchiul ca să ridici discul; umerii rămân paraleli cu podeaua. Dacă priza obosește înaintea spatelui, alege un disc mai ușor.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Dorsali · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["LATS"],
+        "SECONDARY_MUSCLE": ["BACK", "BICEPS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-good-morning",
+      "nameEn": "Plate Good Morning",
+      "nameRo": "Good morning cu discul la piept",
+      "descriptionEn": "<p>Stand with soft knees, holding a plate against your chest. Push your hips back and hinge forward with a flat back until you feel a stretch in your hamstrings, then drive the hips forward to stand up.</p>",
+      "descriptionRo": "<p>Stai în picioare, cu tălpile la lățimea șoldurilor și genunchii ușor îndoiți. Ține un disc lipit de piept, cu brațele încrucișate peste el. Aceasta este poziția de start.</p><ol><li>Inspiră și apleacă trunchiul înainte din șolduri, împingând fesele în spate. Spatele rămâne drept, iar genunchii păstrează aceeași ușoară îndoire.</li><li>Coboară până când trunchiul este aproape paralel cu podeaua sau până simți întinderea în femurali.</li><li>Expiră și revino în poziția de start, împingând șoldurile înainte și strângând fesierii.</li><li>Repetă de 10–15 ori.</li></ol><p>Sfaturi: nu rotunji spatele în partea de jos; oprește coborârea acolo unde spatele încă stă drept. Cu discul ținut la piept, exercițiul e mai ușor de controlat decât varianta cu bara pe umeri și te învață mișcarea din șold.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Femurali · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["HAMSTRINGS"],
+        "SECONDARY_MUSCLE": ["BACK", "GLUTES"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-romanian-deadlift",
+      "nameEn": "Plate Romanian Deadlift",
+      "nameRo": "Îndreptări românești cu discul",
+      "descriptionEn": "<p>Stand holding a plate by its edges in front of your thighs, knees slightly bent. Push your hips back and lower the plate close to your legs with a flat back until mid-shin, then drive the hips forward to stand up.</p>",
+      "descriptionRo": "<p>Stai în picioare, cu tălpile la lățimea șoldurilor. Ține un disc cu ambele mâini, prins de margini, cu brațele întinse în fața coapselor. Genunchii sunt ușor îndoiți. Aceasta este poziția de start.</p><ol><li>Inspiră și împinge șoldurile în spate, lăsând discul să coboare aproape de picioare. Spatele rămâne drept, iar genunchii nu se îndoaie mai mult.</li><li>Coboară până la mijlocul gambei sau până simți o întindere puternică în femurali.</li><li>Expiră și revino în poziția de start, împingând șoldurile înainte și strângând fesierii.</li><li>Repetă de 10–15 ori.</li></ol><p>Sfaturi: mișcarea vine din șolduri, nu din spate. Ține discul cât mai aproape de corp și umerii trași ușor înapoi.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Femurali · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["HAMSTRINGS"],
+        "SECONDARY_MUSCLE": ["GLUTES", "BACK"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-single-leg-romanian-deadlift",
+      "nameEn": "Single-Leg Plate Romanian Deadlift",
+      "nameRo": "Îndreptări românești pe un picior, cu discul",
+      "descriptionEn": "<p>Stand on one leg holding a plate in front of your thighs. Hinge forward while lifting the other leg straight behind you until your torso is nearly parallel to the floor, then return. Switch legs.</p>",
+      "descriptionRo": "<p>Stai pe piciorul drept, cu genunchiul ușor îndoit. Ține un disc cu ambele mâini, prins de margini, în fața coapselor. Aceasta este poziția de start.</p><ol><li>Inspiră și apleacă trunchiul înainte din șold, ridicând în același timp piciorul stâng întins în spate. Trunchiul și piciorul din spate formează o linie dreaptă.</li><li>Coboară discul spre podea până când trunchiul este aproape paralel cu solul sau până unde îți păstrezi echilibrul.</li><li>Expiră și revino în poziția de start, strângând fesierul piciorului pe care stai.</li><li>Fă 8–12 repetări, apoi schimbă piciorul.</li></ol><p>Sfaturi: bazinul rămâne paralel cu podeaua, nu îl roti spre piciorul ridicat. La început poți ține discul într-o singură mână și te poți sprijini cu cealaltă de perete.</p>",
+      "introductionRo": "<p><strong>Intermediar</strong> · Femurali · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["HAMSTRINGS"],
+        "SECONDARY_MUSCLE": ["GLUTES"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-front-squat",
+      "nameEn": "Plate Front Squat",
+      "nameRo": "Genuflexiuni cu discul ținut la piept",
+      "descriptionEn": "<p>Stand with feet slightly wider than shoulders, holding a plate against your chest. Sit back and down until your thighs are parallel to the floor, keeping your chest up, then drive through your whole foot to stand.</p>",
+      "descriptionRo": "<p>Stai în picioare, cu tălpile puțin mai depărtate decât lățimea umerilor și vârfurile ușor spre exterior. Ține un disc lipit de piept, cu ambele mâini și coatele în jos. Aceasta este poziția de start.</p><ol><li>Inspiră și coboară împingând șoldurile în spate și îndoind genunchii, ca și cum te-ai așeza pe un scaun. Pieptul rămâne sus, iar spatele drept.</li><li>Coboară până când coapsele ajung paralele cu solul sau cât de jos poți cu spatele drept.</li><li>Expiră și împinge în toată talpa ca să revii sus.</li><li>Repetă de 12–15 ori.</li></ol><p>Sfaturi: genunchii merg pe direcția degetelor, fără să cadă spre interior, iar călcâiele rămân pe sol. Greutatea ținută în față te ajută să stai mai drept decât la genuflexiunile fără greutate.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Cvadricepși · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["QUADRICEPS"],
+        "SECONDARY_MUSCLE": ["GLUTES"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-reverse-lunge",
+      "nameEn": "Plate Reverse Lunge",
+      "nameRo": "Fandări înapoi cu discul",
+      "descriptionEn": "<p>Stand holding a plate against your chest. Step back with one leg and lower until the back knee nearly touches the floor, then push through the front heel to return. Alternate legs.</p>",
+      "descriptionRo": "<p>Stai drept, cu tălpile la lățimea șoldurilor. Ține un disc lipit de piept, cu ambele mâini. Aceasta este poziția de start.</p><ol><li>Inspiră și fă un pas mare înapoi cu piciorul drept. Coboară până când genunchiul din spate ajunge aproape de podea, iar coapsa piciorului din față este paralelă cu solul.</li><li>Expiră și împinge în călcâiul piciorului din față ca să revii în poziția de start.</li><li>Repetă cu celălalt picior. Fă 8–12 repetări pe fiecare picior.</li></ol><p>Sfaturi: trunchiul rămâne drept. Genunchiul din față poate trece puțin de vârfurile degetelor, e o mișcare naturală; important e să rămână pe direcția degetelor, fără să cadă spre interior. Pasul înapoi pune mai puțină presiune pe genunchi decât fandarea înainte.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Cvadricepși · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["QUADRICEPS"],
+        "SECONDARY_MUSCLE": ["GLUTES", "HAMSTRINGS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-calf-raise",
+      "nameEn": "Calf Raise with Toes on a Plate",
+      "nameRo": "Ridicări pe vârfuri cu vârfurile pe disc",
+      "descriptionEn": "<p>Stand with the balls of your feet on a thick plate and your heels on the floor, lightly holding a wall for balance. Rise as high as you can onto your toes, pause, then lower your heels slowly to the floor.</p>",
+      "descriptionRo": "<p>Pune un disc gros pe podea, lângă un perete. Urcă cu partea din față a tălpilor pe marginea discului, cu călcâiele pe podea. Sprijină-te ușor cu mâinile de perete, pentru echilibru. Aceasta este poziția de start.</p><ol><li>Expiră și ridică-te cât de sus poți pe vârfuri.</li><li>Ține poziția de sus o secundă.</li><li>Inspiră și coboară încet călcâiele până la podea, simțind întinderea în gambe.</li><li>Repetă de 15–20 de ori.</li></ol><p>Sfaturi: discul crește amplitudinea mișcării față de ridicările pe vârfuri făcute direct pe podea. Ca să faci exercițiul mai greu, ține un al doilea disc într-o mână, lângă corp, și sprijină-te de perete cu cealaltă.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Gambe · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["CALVES"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-single-leg-calf-raise",
+      "nameEn": "Single-Leg Calf Raise Holding a Plate",
+      "nameRo": "Ridicări pe vârfuri pe un picior, cu discul în mână",
+      "descriptionEn": "<p>Stand on one leg next to a wall, holding a plate at your side in the same-side hand and the wall with the other. Rise onto your toes, pause, then lower slowly. Switch sides.</p>",
+      "descriptionRo": "<p>Stai pe piciorul drept, lângă un perete, cu celălalt picior îndoit în spate. Ține un disc în mâna dreaptă, lângă coapsă, și sprijină mâna stângă de perete. Aceasta este poziția de start.</p><ol><li>Expiră și ridică-te cât de sus poți pe vârful piciorului drept.</li><li>Ține poziția o secundă.</li><li>Inspiră și coboară încet călcâiul.</li><li>Fă 10–15 repetări, apoi schimbă piciorul și mâna.</li></ol><p>Sfaturi: genunchiul piciorului pe care stai rămâne întins, dar nu blocat. Pentru o mișcare mai amplă, pune partea din față a tălpii pe un alt disc sau pe o treaptă.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Gambe · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["CALVES"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-seated-calf-raise",
+      "nameEn": "Seated Calf Raise with a Plate",
+      "nameRo": "Ridicări pe vârfuri din așezat, cu discul pe genunchi",
+      "descriptionEn": "<p>Sit on the edge of a chair or bench with a plate resting on your thighs near the knees. Raise your heels as high as you can, pause, then lower them slowly.</p>",
+      "descriptionRo": "<p>Așază-te pe marginea unui scaun sau a unei bănci, cu tălpile pe podea la lățimea șoldurilor. Pune un disc pe coapse, aproape de genunchi, și ține-l cu mâinile. Pentru o mișcare mai amplă, sprijină partea din față a tălpilor pe un alt disc. Aceasta este poziția de start.</p><ol><li>Expiră și ridică pe cât poți călcâiele, împingând în vârfurile picioarelor.</li><li>Ține poziția de sus o secundă.</li><li>Inspiră și coboară încet călcâiele.</li><li>Repetă de 15–20 de ori.</li></ol><p>Sfaturi: varianta din așezat lucrează mai ales solearul, mușchiul profund al gambei. Un disc greu e mai confortabil pe coapse dacă pui un prosop sub el.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Gambe · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["CALVES"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-crunch",
+      "nameEn": "Plate Crunch",
+      "nameRo": "Abdomene (crunch) cu discul la piept",
+      "descriptionEn": "<p>Lie on your back with knees bent, holding a plate against your chest. Curl your shoulders and upper back off the floor, pause, then lower under control.</p>",
+      "descriptionRo": "<p>Întinde-te pe spate, cu genunchii îndoiți și tălpile pe podea. Ține un disc lipit de piept, cu brațele încrucișate peste el. Aceasta este poziția de start.</p><ol><li>Expiră și ridică umerii și partea de sus a spatelui de pe podea, apropiind coastele de bazin.</li><li>Ține o secundă, strângând abdomenul.</li><li>Inspiră și coboară controlat.</li><li>Repetă de 12–15 ori.</li></ol><p>Sfaturi: zona lombară rămâne pe podea, iar mișcarea e scurtă. Nu trage de gât: păstrează între bărbie și piept distanța unui pumn.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Abdomen · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["ABDOMINALS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "plate-sit-up",
+      "nameEn": "Plate Sit-Up",
+      "nameRo": "Ridicări de trunchi (sit-up) cu discul",
+      "descriptionEn": "<p>Lie on your back with knees bent and feet anchored, holding a plate against your chest. Sit all the way up with a straight back, then lower slowly until your shoulders touch the floor.</p>",
+      "descriptionRo": "<p>Întinde-te pe spate, cu genunchii îndoiți și tălpile pe podea. Dacă tălpile se ridică, prinde-le sub o mobilă sau cere cuiva să ți le țină. Ține un disc lipit de piept. Aceasta este poziția de start.</p><ol><li>Expiră și ridică tot trunchiul până ajungi așezat, cu spatele drept.</li><li>Inspiră și coboară încet, vertebră cu vertebră, până când umerii ating podeaua.</li><li>Repetă de 10–15 ori.</li></ol><p>Sfaturi: coboară controlat, nu te lăsa să cazi. Cu cât ții discul mai sus (pe piept, apoi deasupra capului), cu atât exercițiul e mai greu.</p>",
+      "introductionRo": "<p><strong>Intermediar</strong> · Abdomen · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["ABDOMINALS"],
+        "SECONDARY_MUSCLE": ["HIP_FLEXOR"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-shrug",
+      "nameEn": "Plate Shrug",
+      "nameRo": "Ridicări de umeri (shrugs) cu discuri",
+      "descriptionEn": "<p>Stand holding a plate by its rim in each hand, arms straight at your sides. Shrug your shoulders straight up towards your ears, pause, then lower them slowly.</p>",
+      "descriptionRo": "<p>Stai drept, cu tălpile la lățimea șoldurilor. Ține câte un disc în fiecare mână, prins de margine, cu brațele întinse pe lângă corp. Aceasta este poziția de start.</p><ol><li>Expiră și ridică umerii cât de sus poți, spre urechi, fără să îndoi coatele.</li><li>Ține poziția de sus o secundă.</li><li>Inspiră și coboară umerii încet.</li><li>Repetă de 12–15 ori.</li></ol><p>Sfaturi: ridică umerii drept în sus, fără să îi rotești. Prinsul discurilor de margine lucrează intens și antebrațele; dacă priza cedează prima, folosește discuri mai ușoare sau discuri cu mânere.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Trapez · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["TRAPS"],
+        "SECONDARY_MUSCLE": ["FOREARMS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "bench-reverse-hyperextension",
+      "nameEn": "Reverse Hyperextension on a Bench",
+      "nameRo": "Hiperextensii inverse pe bancă",
+      "descriptionEn": "<p>Lie face down on a flat bench with your hips at the end and legs hanging towards the floor, holding the sides of the bench. Squeeze your glutes to raise your straight legs in line with your torso, pause, then lower them.</p>",
+      "descriptionRo": "<p>Întinde-te cu fața în jos pe o bancă plată, cu bazinul pe capătul băncii și picioarele atârnând spre podea. Prinde marginile băncii cu mâinile. Aceasta este poziția de start.</p><ol><li>Expiră și ridică picioarele întinse, strângând fesierii, până când ajung în linie cu trunchiul.</li><li>Ține poziția o secundă.</li><li>Inspiră și coboară picioarele controlat.</li><li>Repetă de 12–15 ori.</li></ol><p>Sfaturi: nu ridica picioarele mai sus de linia corpului și nu le balansa. Exercițiul întărește fesierii și mușchii zonei lombare fără să încarce coloana cu greutate.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Fesieri · Bancă</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH", "BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["GLUTES"],
+        "SECONDARY_MUSCLE": ["BACK", "HAMSTRINGS"],
+        "EQUIPMENT": ["BENCH"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "bench-prone-y-t-raise",
+      "nameEn": "Prone Y-T Raise on a Bench",
+      "nameRo": "Ridicări Y și T culcat pe bancă",
+      "descriptionEn": "<p>Lie face down on a flat bench with arms hanging towards the floor, thumbs up. Raise your straight arms into a Y, lower them, then raise them out to the sides into a T, squeezing your shoulder blades. Alternate.</p>",
+      "descriptionRo": "<p>Întinde-te cu fața în jos pe o bancă plată, cu pieptul pe bancă și capul dincolo de capătul ei. Lasă brațele să atârne spre podea, cu degetele mari în sus. Aceasta este poziția de start.</p><ol><li>Y: expiră și ridică brațele întinse înainte și puțin în lateral, în formă de Y, până ajung în linie cu corpul. Ține o secundă, apoi coboară.</li><li>T: ridică brațele întinse lateral, în formă de T, strângând omoplații. Ține o secundă, apoi coboară.</li><li>Alternează Y și T. Fă 8–10 repetări din fiecare.</li></ol><p>Sfaturi: mișcarea pornește din omoplați, nu din gât; ține bărbia ușor retrasă. Exercițiul întărește partea de mijloc a spatelui și ajută postura. Când devine ușor, ține în mâini două sticle cu apă sau gantere mici.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Spate · Bancă</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH", "BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["BACK"],
+        "SECONDARY_MUSCLE": ["SHOULDERS", "TRAPS"],
+        "EQUIPMENT": ["BENCH"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "band-biceps-curl",
+      "nameEn": "Band Biceps Curl",
+      "nameRo": "Flexii pentru biceps cu banda elastică",
+      "descriptionEn": "<p>Stand on the middle of a resistance band and hold its ends with palms up, arms at your sides. Curl your hands towards your shoulders keeping the elbows at your sides, pause, then lower slowly against the band.</p>",
+      "descriptionRo": "<p>Stai pe mijlocul unei benzi elastice, cu tălpile la lățimea șoldurilor. Prinde capetele benzii cu palmele în sus și brațele întinse pe lângă corp. Aceasta este poziția de start.</p><ol><li>Expiră și îndoaie coatele, ridicând mâinile spre umeri. Coatele rămân lipite de corp.</li><li>Strânge bicepșii o secundă în partea de sus.</li><li>Inspiră și coboară încet, opunându-te tensiunii benzii.</li><li>Repetă de 12–15 ori.</li></ol><p>Sfaturi: banda trage cel mai tare în partea de sus, așa că acolo merită să ții o secundă. Ca să crești dificultatea, depărtează tălpile sau scurtează banda. Pentru flexii ciocan, ține palmele față în față.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Biceps · Bandă elastică</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["BICEPS"],
+        "SECONDARY_MUSCLE": ["FOREARMS"],
+        "EQUIPMENT": ["BANDS"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "band-kneeling-lat-pulldown",
+      "nameEn": "Kneeling Band Lat Pulldown",
+      "nameRo": "Tras de sus cu banda elastică, din genunchi",
+      "descriptionEn": "<p>Anchor a resistance band high (a pull-up bar or a door anchor) and kneel under it holding the ends overhead. Pull your elbows down towards your ribs until your hands reach shoulder height, pause, then let your arms rise slowly.</p>",
+      "descriptionRo": "<p>Prinde o bandă elastică de un punct fix aflat sus: bara de tracțiuni, un cârlig sau o ancoră pentru bandă montată în ușă. Așază-te în genunchi sub ea, cu trunchiul drept, și prinde capetele benzii cu brațele întinse deasupra capului, puțin înainte. Aceasta este poziția de start.</p><ol><li>Expiră și trage coatele în jos, spre coaste, până când mâinile ajung în dreptul umerilor.</li><li>Strânge omoplații în jos și spre coloană o secundă.</li><li>Inspiră și lasă brațele să urce încet înapoi.</li><li>Repetă de 12–15 ori.</li></ol><p>Sfaturi: nu te lăsa pe spate și nu trage din gât; mișcarea seamănă cu tracțiunile. E un exercițiu bun de pregătire pentru primele tracțiuni.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Dorsali · Bandă elastică</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["LATS"],
+        "SECONDARY_MUSCLE": ["BICEPS"],
+        "EQUIPMENT": ["BANDS"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-wood-chop",
+      "nameEn": "Plate Wood Chop",
+      "nameRo": "Rotații diagonale cu discul (wood chop)",
+      "descriptionEn": "<p>Stand with feet wider than hips, holding a plate with both hands above one shoulder. Rotate your torso and bring the plate down diagonally to the outside of the opposite knee, then return under control.</p>",
+      "descriptionRo": "<p>Stai în picioare, cu tălpile puțin mai depărtate decât lățimea șoldurilor. Ține un disc cu ambele mâini, cu brațele întinse, deasupra umărului drept. Aceasta este poziția de start.</p><ol><li>Expiră și coboară discul pe diagonală, spre exteriorul genunchiului stâng, rotind trunchiul și îndoind ușor genunchii.</li><li>Pivotează pe vârful piciorului drept, ca rotația să nu forțeze genunchiul.</li><li>Inspiră și urcă discul înapoi, controlat, pe același drum.</li><li>Fă 10–12 repetări, apoi schimbă partea.</li></ol><p>Sfaturi: mișcarea pornește din trunchi, nu doar din brațe. Ține spatele drept și abdomenul strâns. Începe cu un disc ușor (2,5–5 kg).</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Oblici · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["OBLIQUES"],
+        "SECONDARY_MUSCLE": ["ABDOMINALS", "SHOULDERS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["COMPOUND"]
+      }
+    },
+    {
+      "slugEn": "plate-side-bend",
+      "nameEn": "Plate Side Bend",
+      "nameRo": "Aplecări laterale cu discul",
+      "descriptionEn": "<p>Stand tall holding a plate by its edge in one hand, arm hanging at your side. Bend sideways toward the plate, then return upright using the opposite side of your waist.</p>",
+      "descriptionRo": "<p>Stai drept, cu tălpile la lățimea șoldurilor. Ține un disc de margine într-o mână, cu brațul întins pe lângă corp. Cealaltă mână stă pe șold. Aceasta este poziția de start.</p><ol><li>Inspiră și apleacă trunchiul în lateral, spre disc, cât îți permite talia.</li><li>Expiră și revino drept, folosind partea opusă a taliei.</li><li>Fă 12–15 repetări, apoi schimbă mâna.</li></ol><p>Sfaturi: aplecarea se face doar în lateral, fără să te apleci în față sau pe spate. Mișcarea e lentă, fără elan. Nu ține câte un disc în fiecare mână: greutățile s-ar echilibra și exercițiul n-ar mai lucra talia.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Oblici · Disc</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["OBLIQUES"],
+        "SECONDARY_MUSCLE": ["ABDOMINALS", "FOREARMS"],
+        "EQUIPMENT": ["WEIGHT_PLATE"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "band-pallof-press",
+      "nameEn": "Band Pallof Press",
+      "nameRo": "Împins Pallof cu bandă elastică",
+      "descriptionEn": "<p>Anchor a band at chest height and stand side-on to it, holding the band at your chest with both hands. Press your hands straight out without letting the band rotate your torso, hold, then bring them back.</p>",
+      "descriptionRo": "<p>Prinde o bandă elastică de un punct fix, la înălțimea pieptului. Stai cu umărul spre punctul de prindere, la o distanță la care banda e întinsă. Ține capătul benzii cu ambele mâini, lipit de piept. Aceasta este poziția de start.</p><ol><li>Expiră și împinge mâinile drept în față, până când brațele sunt întinse.</li><li>Ține 2–3 secunde, fără să lași banda să-ți rotească trunchiul spre punctul de prindere.</li><li>Inspiră și adu mâinile înapoi la piept.</li><li>Fă 10–12 repetări, apoi întoarce-te cu celălalt umăr spre bandă.</li></ol><p>Sfaturi: trunchiul nu se mișcă deloc: oblicii lucrează ca să împiedice rotația. Ține genunchii ușor îndoiți și fesierii strânși. Ca să fie mai greu, depărtează-te de punctul de prindere.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Oblici · Bandă elastică</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH"],
+        "PRIMARY_MUSCLE": ["OBLIQUES"],
+        "SECONDARY_MUSCLE": ["ABDOMINALS", "SHOULDERS"],
+        "EQUIPMENT": ["BANDS"],
+        "MECHANICS_TYPE": ["ISOLATION"]
+      }
+    },
+    {
+      "slugEn": "bench-side-plank",
+      "nameEn": "Bench Side Plank",
+      "nameRo": "Planșă laterală cu antebrațul pe bancă",
+      "descriptionEn": "<p>Place one forearm on a bench with the elbow under the shoulder and your feet stacked on the floor, body in a straight line at an angle. Hold the position, keeping your hips lifted.</p>",
+      "descriptionRo": "<p>Stai cu lateralul corpului spre o bancă. Sprijină antebrațul pe bancă, cu cotul exact sub umăr. Întinde picioarele în lateral, cu tălpile una peste alta sau una în fața celeilalte pe podea. Ridică șoldul, până când corpul formează o linie dreaptă, înclinată, de la cap la călcâie. Aceasta este poziția de start.</p><ol><li>Ține poziția 20–40 de secunde, respirând normal.</li><li>Coboară șoldul și odihnește-te câteva secunde.</li><li>Schimbă partea și repetă.</li><li>Fă 2–3 serii pe fiecare parte.</li></ol><p>Sfaturi: e o variantă mai ușoară a planșei laterale de pe podea, potrivită când aceea e încă prea grea. Nu lăsa șoldul să cadă și nu împinge fesele în spate. Banca trebuie să fie stabilă.</p>",
+      "introductionRo": "<p><strong>Începător</strong> · Oblici · Bancă</p>",
+      "attributes": {
+        "TYPE": ["STRENGTH", "BODYWEIGHT"],
+        "PRIMARY_MUSCLE": ["OBLIQUES"],
+        "SECONDARY_MUSCLE": ["ABDOMINALS", "SHOULDERS"],
+        "EQUIPMENT": ["BENCH"],
         "MECHANICS_TYPE": ["ISOLATION"]
       }
     }

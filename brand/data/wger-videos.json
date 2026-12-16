@@ -1,0 +1,742 @@
+[
+  {
+    "slugEn": "assisted-pull-up-machine",
+    "wgerExercise": 477,
+    "wgerName": "Pull Ups on Machine",
+    "video": "https://wger.de/media/exercise-video/477/ad0da0a4-fe77-4c21-ba44-abb85a603f5f.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/477/view/",
+    "sizeMB": 14.2
+  },
+  {
+    "slugEn": "barbell-bench-press-medium-grip",
+    "wgerExercise": 73,
+    "wgerName": "Bench Press",
+    "video": "https://wger.de/media/exercise-video/73/636fc5a2-b156-4de7-9c1a-6f9ff8a74ccb.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/73/view/",
+    "sizeMB": 0.6
+  },
+  {
+    "slugEn": "barbell-curl",
+    "wgerExercise": 91,
+    "wgerName": "Biceps Curls With Barbell",
+    "video": "https://wger.de/media/exercise-video/91/116bd377-03f1-4cbb-b766-0e7b71fedc77.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/91/view/",
+    "sizeMB": 7.7
+  },
+  {
+    "slugEn": "barbell-deadlift",
+    "wgerExercise": 184,
+    "wgerName": "Deadlifts",
+    "video": "https://wger.de/media/exercise-video/184/264851ae-0fa3-4ff8-9f55-4208c7fe1f2d.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/184/view/",
+    "sizeMB": 12.8
+  },
+  {
+    "slugEn": "barbell-full-squat",
+    "wgerExercise": 615,
+    "wgerName": "Squats",
+    "video": "https://wger.de/media/exercise-video/615/341081aa-218d-4011-8e71-fe3ffde3a20e.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/615/view/",
+    "sizeMB": 15.9
+  },
+  {
+    "slugEn": "barbell-hip-thrust",
+    "wgerExercise": 294,
+    "wgerName": "Hip Thrust",
+    "video": "https://wger.de/media/exercise-video/294/c6cf78b8-25b8-4afe-854b-6d29af10fcc9.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/294/view/",
+    "sizeMB": 15.9
+  },
+  {
+    "slugEn": "barbell-incline-bench-press-medium-grip",
+    "wgerExercise": 538,
+    "wgerName": "Incline Bench Press - Barbell",
+    "video": "https://wger.de/media/exercise-video/538/1add5513-4c51-49d1-affe-e8ccfc6a4526.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/538/view/",
+    "sizeMB": 5.9
+  },
+  {
+    "slugEn": "barbell-lunge",
+    "wgerExercise": 46,
+    "wgerName": "Barbell Lunges Standing",
+    "video": "https://wger.de/media/exercise-video/46/2c48bf6f-e1ba-406c-9a5e-48707abcf4c5.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/46/view/",
+    "sizeMB": 5.4
+  },
+  {
+    "slugEn": "barbell-shoulder-press",
+    "wgerExercise": 566,
+    "wgerName": "Shoulder Press, Barbell",
+    "video": "https://wger.de/media/exercise-video/566/7e0d9484-1226-486c-9c57-990fac0e258a.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/566/view/",
+    "sizeMB": 6.7
+  },
+  {
+    "slugEn": "barbell-walking-lunge",
+    "wgerExercise": 802,
+    "wgerName": "Barbell Lunges Walking",
+    "video": "https://wger.de/media/exercise-video/802/9ebb6c1d-24d0-4ae5-a0ee-06ab7f9662e8.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/802/view/",
+    "sizeMB": 6.5
+  },
+  {
+    "slugEn": "bent-over-barbell-row",
+    "wgerExercise": 83,
+    "wgerName": "Bent Over Rowing",
+    "video": "https://wger.de/media/exercise-video/83/3719fa1a-33f3-44f8-a521-44f26731f7cf.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/83/view/",
+    "sizeMB": 11.7
+  },
+  {
+    "slugEn": "bent-over-two-dumbbell-row",
+    "wgerExercise": 2669,
+    "wgerName": "Bent Over Dumbbell Rows (Two Arms)",
+    "video": "https://wger.de/media/exercise-video/2669/812acc12-bc73-4fed-b00f-732c43dcf369.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/2669/view/",
+    "sizeMB": 8.4
+  },
+  {
+    "slugEn": "cable-chest-press-incline",
+    "wgerExercise": 1660,
+    "wgerName": "Cable Chest Press - Incline",
+    "video": "https://wger.de/media/exercise-video/1660/af97b9ee-c20c-48d1-9618-c660cf9627c3.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1660/view/",
+    "sizeMB": 5.9
+  },
+  {
+    "slugEn": "cable-crossover",
+    "wgerExercise": 1691,
+    "wgerName": "Cable Fly Lower Chest",
+    "video": "https://wger.de/media/exercise-video/1691/d6f679ac-5ab1-489b-97e5-2425d4606698.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1691/view/",
+    "sizeMB": 4.7
+  },
+  {
+    "slugEn": "cable-hammer-curls-rope-attachment",
+    "wgerExercise": 275,
+    "wgerName": "Hammercurls on Cable",
+    "video": "https://wger.de/media/exercise-video/275/aa8b1e86-f7ab-45c1-8bc7-19275b47cacb.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/275/view/",
+    "sizeMB": 5.6
+  },
+  {
+    "slugEn": "cable-one-arm-tricep-extension",
+    "wgerExercise": 803,
+    "wgerName": "One Arm Triceps Extensions on Cable",
+    "video": "https://wger.de/media/exercise-video/803/1fddad2d-5db2-410c-bab4-e7de13de676b.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/803/view/",
+    "sizeMB": 4.1
+  },
+  {
+    "slugEn": "cable-rope-overhead-triceps-extension",
+    "wgerExercise": 1513,
+    "wgerName": "Overhead Cable Tricep Extension",
+    "video": "https://wger.de/media/exercise-video/1513/fd300c18-73e5-4441-a863-833e5bde49a2.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1513/view/",
+    "sizeMB": 5.0
+  },
+  {
+    "slugEn": "cable-triceps-kickback",
+    "wgerExercise": 1509,
+    "wgerName": "Cable Tricep Kickback",
+    "video": "https://wger.de/media/exercise-video/1509/2a423950-1004-4f5c-a36c-a94d66e40749.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1509/view/",
+    "sizeMB": 4.0
+  },
+  {
+    "slugEn": "dips-chest-version",
+    "wgerExercise": 194,
+    "wgerName": "Dips",
+    "video": "https://wger.de/media/exercise-video/194/7bd969ea-a602-420b-ab92-607388f2f91b.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/194/view/",
+    "sizeMB": 4.3
+  },
+  {
+    "slugEn": "dumbbell-alternate-bicep-curl",
+    "wgerExercise": 1192,
+    "wgerName": "Alternating Biceps Curls With Dumbbell",
+    "video": "https://wger.de/media/exercise-video/1192/83e33344-7543-4e0f-81b4-43990d38e7f3.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1192/view/",
+    "sizeMB": 7.7
+  },
+  {
+    "slugEn": "dumbbell-bench-press",
+    "wgerExercise": 75,
+    "wgerName": "Benchpress Dumbbells",
+    "video": "https://wger.de/media/exercise-video/75/9b11376f-ba10-4e74-b43d-fd22a077e960.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/75/view/",
+    "sizeMB": 4.3
+  },
+  {
+    "slugEn": "dumbbell-bicep-curl",
+    "wgerExercise": 92,
+    "wgerName": "Biceps Curls With Dumbbell",
+    "video": "https://wger.de/media/exercise-video/92/4b2bd6aa-6104-48c1-a7db-4a333dc2aff0.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/92/view/",
+    "sizeMB": 5.9
+  },
+  {
+    "slugEn": "dumbbell-flyes",
+    "wgerExercise": 238,
+    "wgerName": "Fly With Dumbbells",
+    "video": "https://wger.de/media/exercise-video/238/8b5935a2-0cfb-4579-9e8f-40b6218d1d25.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/238/view/",
+    "sizeMB": 16.9
+  },
+  {
+    "slugEn": "dumbbell-lunges",
+    "wgerExercise": 205,
+    "wgerName": "Dumbbell Lunges Standing",
+    "video": "https://wger.de/media/exercise-video/205/93b5f6bd-bddc-4a47-9a7c-f1be45c52b1c.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/205/view/",
+    "sizeMB": 12.4
+  },
+  {
+    "slugEn": "dumbbell-shoulder-press",
+    "wgerExercise": 567,
+    "wgerName": "Shoulder Press, Dumbbells",
+    "video": "https://wger.de/media/exercise-video/567/f8d771f9-492f-4743-a45d-747a3ef735ae.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/567/view/",
+    "sizeMB": 4.1
+  },
+  {
+    "slugEn": "dumbbell-shrug",
+    "wgerExercise": 572,
+    "wgerName": "Shrugs, Dumbbells",
+    "video": "https://wger.de/media/exercise-video/572/06aa0297-4619-45d5-bc25-90cce4979d1a.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/572/view/",
+    "sizeMB": 5.7
+  },
+  {
+    "slugEn": "dumbbell-walking-lunge",
+    "wgerExercise": 206,
+    "wgerName": "Dumbbell Lunges Walking",
+    "video": "https://wger.de/media/exercise-video/206/bbf28534-6771-4bb3-934a-e8a7cb7961b8.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/206/view/",
+    "sizeMB": 7.0
+  },
+  {
+    "slugEn": "ez-bar-skullcrusher",
+    "wgerExercise": 246,
+    "wgerName": "Skullcrusher SZ-bar",
+    "video": "https://wger.de/media/exercise-video/246/0f5dd0d2-6c1e-4482-bdd5-6d4532e2e64d.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/246/view/",
+    "sizeMB": 3.0
+  },
+  {
+    "slugEn": "face-pull",
+    "wgerExercise": 222,
+    "wgerName": "Facepull",
+    "video": "https://wger.de/media/exercise-video/222/8cce1853-e034-4953-8c41-0ba52b4442e7.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/222/view/",
+    "sizeMB": 5.1
+  },
+  {
+    "slugEn": "front-barbell-squat",
+    "wgerExercise": 257,
+    "wgerName": "Front Squats",
+    "video": "https://wger.de/media/exercise-video/257/2a94a916-5508-41d7-8a6f-d98baf3f085e.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/257/view/",
+    "sizeMB": 6.1
+  },
+  {
+    "slugEn": "front-cable-raise",
+    "wgerExercise": 1731,
+    "wgerName": "Front Raise (Cable)",
+    "video": "https://wger.de/media/exercise-video/1731/9b6c6282-b62a-43aa-98a4-98f236e3a7ee.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1731/view/",
+    "sizeMB": 8.4
+  },
+  {
+    "slugEn": "hack-squat",
+    "wgerExercise": 1414,
+    "wgerName": "Hack Squats",
+    "video": "https://wger.de/media/exercise-video/1414/c2928ee4-f89a-458c-aa44-eadc36049a17.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1414/view/",
+    "sizeMB": 19.8
+  },
+  {
+    "slugEn": "hammer-curls",
+    "wgerExercise": 272,
+    "wgerName": "Hammer Curls",
+    "video": "https://wger.de/media/exercise-video/272/90caa959-13da-4620-94cb-d99212158bb8.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/272/view/",
+    "sizeMB": 5.6
+  },
+  {
+    "slugEn": "incline-bench-pulldown",
+    "wgerExercise": 1138,
+    "wgerName": "Incline bench pulldown",
+    "video": "https://wger.de/media/exercise-video/1138/2000c007-1e08-4999-9515-da5b84f277b9.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1138/view/",
+    "sizeMB": 10.0
+  },
+  {
+    "slugEn": "incline-dumbbell-press",
+    "wgerExercise": 537,
+    "wgerName": "Incline Bench Press - Dumbbell",
+    "video": "https://wger.de/media/exercise-video/537/e8987644-a057-43e4-a404-b9794dfe23ad.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/537/view/",
+    "sizeMB": 10.2
+  },
+  {
+    "slugEn": "leg-press",
+    "wgerExercise": 371,
+    "wgerName": "Leg Press",
+    "video": "https://wger.de/media/exercise-video/371/ead7ed04-41e9-46f2-86c4-72694229ba72.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/371/view/",
+    "sizeMB": 8.2
+  },
+  {
+    "slugEn": "leg-press-wide-stance",
+    "wgerExercise": 374,
+    "wgerName": "Leg Presses (wide)",
+    "video": "https://wger.de/media/exercise-video/374/4f1ab810-83fd-44c7-9587-71b569781102.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/374/view/",
+    "sizeMB": 13.2
+  },
+  {
+    "slugEn": "leverage-chest-press",
+    "wgerExercise": 379,
+    "wgerName": "Leverage Machine Chest Press",
+    "video": "https://wger.de/media/exercise-video/379/8de493cd-9bed-4791-8260-1a11485452a0.mp4",
+    "author": "gustavo5",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/379/view/",
+    "sizeMB": 0.0
+  },
+  {
+    "slugEn": "leverage-iso-row",
+    "wgerExercise": 380,
+    "wgerName": "Leverage Machine Iso Row",
+    "video": "https://wger.de/media/exercise-video/380/ecf00a6d-4f92-4ee6-88eb-dbc4ba613120.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/380/view/",
+    "sizeMB": 5.4
+  },
+  {
+    "slugEn": "low-cable-crossover",
+    "wgerExercise": 1270,
+    "wgerName": "Low Pulley Cable Fly",
+    "video": "https://wger.de/media/exercise-video/1270/ba908bfe-ce54-4d14-be88-f5f5827761f0.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1270/view/",
+    "sizeMB": 13.5
+  },
+  {
+    "slugEn": "lying-dumbbell-tricep-extension",
+    "wgerExercise": 245,
+    "wgerName": "Skullcrusher Dumbbells",
+    "video": "https://wger.de/media/exercise-video/245/dc3e5939-7f95-44a1-8329-a62941d04a84.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/245/view/",
+    "sizeMB": 4.0
+  },
+  {
+    "slugEn": "lying-leg-curls",
+    "wgerExercise": 365,
+    "wgerName": "Leg Curls (laying)",
+    "video": "https://wger.de/media/exercise-video/365/61c8c988-2a61-4254-b992-52f68b822eff.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/365/view/",
+    "sizeMB": 9.7
+  },
+  {
+    "slugEn": "machine-bench-press",
+    "wgerExercise": 1694,
+    "wgerName": "Flat Machine Press",
+    "video": "https://wger.de/media/exercise-video/1694/f6e35627-9e39-4feb-92be-21e7837afe0c.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1694/view/",
+    "sizeMB": 9.4
+  },
+  {
+    "slugEn": "machine-lateral-raise",
+    "wgerExercise": 1744,
+    "wgerName": "Machine Side Lateral Raises",
+    "video": "https://wger.de/media/exercise-video/1744/252137db-e041-426c-8445-dc1278283e1d.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1744/view/",
+    "sizeMB": 5.9
+  },
+  {
+    "slugEn": "machine-shoulder-military-press",
+    "wgerExercise": 543,
+    "wgerName": "Shoulder Press, on Machine",
+    "video": "https://wger.de/media/exercise-video/543/73d2d156-0e3d-4a2b-8849-a3365863e83a.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/543/view/",
+    "sizeMB": 10.0
+  },
+  {
+    "slugEn": "one-arm-dumbbell-preacher-curl",
+    "wgerExercise": 584,
+    "wgerName": "Single-arm Preacher Curl",
+    "video": "https://wger.de/media/exercise-video/584/b9e771b9-0a63-4157-9aa2-6c3ccbeccfc3.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/584/view/",
+    "sizeMB": 7.3
+  },
+  {
+    "slugEn": "one-arm-dumbbell-row",
+    "wgerExercise": 81,
+    "wgerName": "Bent Over Dumbbell Rows (Single Arm)",
+    "video": "https://wger.de/media/exercise-video/81/e77555c7-8165-44c9-904d-2007471d8232.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/81/view/",
+    "sizeMB": 16.9
+  },
+  {
+    "slugEn": "pendlay-row",
+    "wgerExercise": 448,
+    "wgerName": "Pendelay Rows",
+    "video": "https://wger.de/media/exercise-video/448/00aeec11-15ff-4ce0-a880-b0f411632987.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/448/view/",
+    "sizeMB": 8.0
+  },
+  {
+    "slugEn": "preacher-curl",
+    "wgerExercise": 465,
+    "wgerName": "Preacher Curls",
+    "video": "https://wger.de/media/exercise-video/465/be212721-5167-4a2f-9a16-70d8a8c5aec7.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/465/view/",
+    "sizeMB": 10.9
+  },
+  {
+    "slugEn": "pullups",
+    "wgerExercise": 475,
+    "wgerName": "Pull-ups",
+    "video": "https://wger.de/media/exercise-video/475/11ab2a25-ca6b-481f-9161-1043c17e2534.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/475/view/",
+    "sizeMB": 14.2
+  },
+  {
+    "slugEn": "reverse-machine-flyes",
+    "wgerExercise": 1775,
+    "wgerName": "Pec deck rear delt fly",
+    "video": "https://wger.de/media/exercise-video/1775/a0d24896-15c7-402b-ab00-3c8289b62615.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1775/view/",
+    "sizeMB": 7.7
+  },
+  {
+    "slugEn": "reverse-nordic-curl",
+    "wgerExercise": 909,
+    "wgerName": "Reverse Nordic Curl",
+    "video": "https://wger.de/media/exercise-video/909/2ba309a0-451a-4cd5-bc4e-72c075ab70b2.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/909/view/",
+    "sizeMB": 13.7
+  },
+  {
+    "slugEn": "romanian-deadlift",
+    "wgerExercise": 507,
+    "wgerName": "Romanian Deadlift",
+    "video": "https://wger.de/media/exercise-video/507/b683ff23-5eb7-4631-bd82-12ca7cd61165.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/507/view/",
+    "sizeMB": 8.1
+  },
+  {
+    "slugEn": "seated-bent-over-rear-delt-raise",
+    "wgerExercise": 82,
+    "wgerName": "Bent-over Lateral Raises",
+    "video": "https://wger.de/media/exercise-video/82/9f73d70f-3a98-4217-8721-1497b033e224.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/82/view/",
+    "sizeMB": 4.0
+  },
+  {
+    "slugEn": "seated-cable-rows",
+    "wgerExercise": 1117,
+    "wgerName": "Seated Cable Row",
+    "video": "https://wger.de/media/exercise-video/1117/164a6d0d-dacf-44f3-81f1-8e74a35b0300.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1117/view/",
+    "sizeMB": 11.7
+  },
+  {
+    "slugEn": "seated-calf-raise",
+    "wgerExercise": 590,
+    "wgerName": "Sitting Calf Raises",
+    "video": "https://wger.de/media/exercise-video/590/aced4d22-1d08-49a0-90e8-09b2c07b7f00.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/590/view/",
+    "sizeMB": 11.1
+  },
+  {
+    "slugEn": "seated-leg-curl",
+    "wgerExercise": 366,
+    "wgerName": "Leg Curls (sitting)",
+    "video": "https://wger.de/media/exercise-video/366/b230ec0b-1c08-4578-9d27-7e7fd5ff6392.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/366/view/",
+    "sizeMB": 15.9
+  },
+  {
+    "slugEn": "side-lateral-raise",
+    "wgerExercise": 348,
+    "wgerName": "Lateral Raises",
+    "video": "https://wger.de/media/exercise-video/348/db747ec0-6f38-4735-a0e4-5e5048a7536c.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/348/view/",
+    "sizeMB": 14.3
+  },
+  {
+    "slugEn": "smith-machine-squat",
+    "wgerExercise": 1747,
+    "wgerName": "Smith machine squat",
+    "video": "https://wger.de/media/exercise-video/1747/7af1d939-4e91-40ad-85f0-07cd809597c9.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1747/view/",
+    "sizeMB": 17.3
+  },
+  {
+    "slugEn": "smith-single-leg-split-squat",
+    "wgerExercise": 1593,
+    "wgerName": "Smith Machine Split Squat",
+    "video": "https://wger.de/media/exercise-video/1593/96717c9e-b249-48dd-a344-68752dffcce4.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1593/view/",
+    "sizeMB": 9.6
+  },
+  {
+    "slugEn": "split-squat-with-dumbbells",
+    "wgerExercise": 1706,
+    "wgerName": "Bulgarian Squat with Dumbbells",
+    "video": "https://wger.de/media/exercise-video/1706/b49070e3-e460-4ad5-be17-fbcaa13ba6e9.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1706/view/",
+    "sizeMB": 11.8
+  },
+  {
+    "slugEn": "standing-biceps-cable-curl",
+    "wgerExercise": 95,
+    "wgerName": "Biceps Curl With Cable",
+    "video": "https://wger.de/media/exercise-video/95/8294680f-3e56-4947-af14-9d66645dd8e2.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/95/view/",
+    "sizeMB": 3.4
+  },
+  {
+    "slugEn": "standing-calf-raises",
+    "wgerExercise": 622,
+    "wgerName": "Standing Calf Raises",
+    "video": "https://wger.de/media/exercise-video/622/53776e4d-a2f3-4042-b3c1-b0f2be2d99af.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/622/view/",
+    "sizeMB": 6.8
+  },
+  {
+    "slugEn": "standing-leg-curl",
+    "wgerExercise": 367,
+    "wgerName": "Leg Curls (standing)",
+    "video": "https://wger.de/media/exercise-video/367/514f8af8-876e-43c5-9b44-54c984d94f88.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/367/view/",
+    "sizeMB": 13.0
+  },
+  {
+    "slugEn": "standing-military-press",
+    "wgerExercise": 687,
+    "wgerName": "Overhead Press",
+    "video": "https://wger.de/media/exercise-video/687/5f488060-d579-42f3-b9db-a74f533a92e4.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/687/view/",
+    "sizeMB": 7.2
+  },
+  {
+    "slugEn": "straight-arm-dumbbell-pullover",
+    "wgerExercise": 161,
+    "wgerName": "Cross-Bench Dumbbell Pullovers",
+    "video": "https://wger.de/media/exercise-video/161/3d9b72f6-22da-49f1-93eb-3d09ba7070e4.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/161/view/",
+    "sizeMB": 9.0
+  },
+  {
+    "slugEn": "straight-arm-pulldown",
+    "wgerExercise": 1726,
+    "wgerName": "Straight-Arm Pulldown (Cable)",
+    "video": "https://wger.de/media/exercise-video/1726/5be24e07-c686-41e5-ba99-09155223bf89.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1726/view/",
+    "sizeMB": 8.7
+  },
+  {
+    "slugEn": "sumo-deadlift",
+    "wgerExercise": 630,
+    "wgerName": "Sumo Deadlift",
+    "video": "https://wger.de/media/exercise-video/630/f5e3c55a-d660-446d-90ae-692b07cfaec0.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/630/view/",
+    "sizeMB": 21.1
+  },
+  {
+    "slugEn": "thigh-abductor",
+    "wgerExercise": 1748,
+    "wgerName": "Machine Hip Abduction",
+    "video": "https://wger.de/media/exercise-video/1748/a98aa4e6-59be-44f0-83a6-f389e7395d8a.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1748/view/",
+    "sizeMB": 16.3
+  },
+  {
+    "slugEn": "thigh-adductor",
+    "wgerExercise": 12,
+    "wgerName": "Seated Hip Adduction",
+    "video": "https://wger.de/media/exercise-video/12/a79a9c84-d84f-4152-a8f1-8c524343f0c3.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/12/view/",
+    "sizeMB": 14.6
+  },
+  {
+    "slugEn": "tricep-dumbbell-kickback",
+    "wgerExercise": 655,
+    "wgerName": "Tricep Dumbbell Kickback",
+    "video": "https://wger.de/media/exercise-video/655/ccc244f4-5963-40f0-9135-b215c3b173cb.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/655/view/",
+    "sizeMB": 3.2
+  },
+  {
+    "slugEn": "triceps-pushdown",
+    "wgerExercise": 660,
+    "wgerName": "Triceps Extensions on Cable With Bar",
+    "video": "https://wger.de/media/exercise-video/660/8dd24e01-ea03-4140-9ffd-361f74ebe38f.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/660/view/",
+    "sizeMB": 5.7
+  },
+  {
+    "slugEn": "triceps-pushdown-rope-attachment",
+    "wgerExercise": 1900,
+    "wgerName": "Tricep Rope Pushdowns",
+    "video": "https://wger.de/media/exercise-video/1900/f7a3e1ae-0cc7-4988-a82e-58e7a5a8e215.MP4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/1900/view/",
+    "sizeMB": 3.4
+  },
+  {
+    "slugEn": "wide-grip-lat-pulldown",
+    "wgerExercise": 355,
+    "wgerName": "Lat Pull Down (Straight Back)",
+    "video": "https://wger.de/media/exercise-video/355/f4e760e3-bc34-4aa1-a1b4-650a07338377.mp4",
+    "author": "Goulart",
+    "license": "CC-BY-SA 4.0",
+    "sourceUrl": "https://wger.de/en/exercise/355/view/",
+    "sizeMB": 15.7
+  }
+]

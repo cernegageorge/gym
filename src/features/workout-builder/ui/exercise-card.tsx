@@ -58,19 +58,29 @@ export function ExerciseCard({ exercise, muscle, onShuffle, onPick, onDelete }: 
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   src={exercise.fullVideoImageUrl}
                 />
-                <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <Button className="bg-white/90 text-slate-900" onClick={handlePlayVideo} size="small" variant="secondary">
+                <button
+                  aria-label={exercise.fullVideoUrl ? t("workout_builder.exercise.watch_video") : t("workout_builder.exercise.view_exercise")}
+                  className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 focus-visible:opacity-100 transition-opacity flex items-center justify-center"
+                  onClick={handlePlayVideo}
+                  type="button"
+                >
+                  <span className="inline-flex items-center rounded-md bg-white/90 px-3 py-1.5 text-sm font-medium text-slate-900">
                     <Play className="h-4 w-4 mr-2" />
-                    {t("workout_builder.exercise.watch_video")}
-                  </Button>
-                </div>
+                    {exercise.fullVideoUrl ? t("workout_builder.exercise.watch_video") : t("workout_builder.exercise.view_exercise")}
+                  </span>
+                </button>
               </>
             ) : (
-              <div className="h-full flex items-center justify-center">
-                <div className="text-slate-400 dark:text-slate-500">
+              <button
+                aria-label={t("workout_builder.exercise.view_exercise")}
+                className="h-full w-full flex items-center justify-center"
+                onClick={handlePlayVideo}
+                type="button"
+              >
+                <span className="text-slate-400 dark:text-slate-500">
                   <Target className="h-12 w-12" />
-                </div>
-              </div>
+                </span>
+              </button>
             )}
 
             {/* Badge du muscle en haut à gauche */}
@@ -175,7 +185,7 @@ export function ExerciseCard({ exercise, muscle, onShuffle, onPick, onDelete }: 
         </CardContent>
       </Card>
       {/* Video Modal */}
-      {exercise.fullVideoUrl && <ExerciseVideoModal exercise={exercise} onOpenChange={setShowVideo} open={showVideo} />}
+      <ExerciseVideoModal exercise={exercise} onOpenChange={setShowVideo} open={showVideo} />
     </TooltipProvider>
   );
 }

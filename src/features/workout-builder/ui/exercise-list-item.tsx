@@ -168,9 +168,16 @@ export const ExerciseListItem = React.memo(function ExerciseListItem({
             {muscle.charAt(0)}
           </div>
 
-          <div className="flex-1 min-w-0">
-            <span className="text-xs sm:text-sm font-medium text-slate-900 dark:text-slate-100 block truncate">{exerciseName}</span>
-          </div>
+          <button
+            className="flex-1 min-w-0 text-left"
+            onClick={() => {
+              setModalTab("video");
+              playVideo.setTrue();
+            }}
+            type="button"
+          >
+            <span className="text-xs sm:text-sm font-medium text-slate-900 dark:text-slate-100 block truncate hover:text-blue-600">{exerciseName}</span>
+          </button>
 
           <Button
             className="p-2 sm:p-2 min-h-[44px] min-w-[44px] sm:min-h-min sm:min-w-min touch-manipulation"
@@ -194,7 +201,7 @@ export const ExerciseListItem = React.memo(function ExerciseListItem({
             <Trash2 className="h-4 w-4" />
           </button>
 
-          {exercise.fullVideoUrl && <ExerciseVideoModal defaultTab={modalTab} exercise={exercise} onOpenChange={playVideo.toggle} open={playVideo.value} />}
+          <ExerciseVideoModal defaultTab={modalTab} exercise={exercise} onOpenChange={playVideo.toggle} open={playVideo.value} />
         </>
       )}
     </div>
