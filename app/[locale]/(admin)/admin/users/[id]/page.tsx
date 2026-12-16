@@ -6,6 +6,8 @@ import { getI18n } from "locales/server";
 import type { TFunction } from "locales/client";
 
 import { getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
+import { listMeasurements } from "@/server/body-measurements/body-measurement.service";
+import { toMeasurementRows } from "@/server/body-measurements/body-measurement.fields";
 import {
   findUserEnrollments,
   findUserFavoriteExercises,
@@ -14,6 +16,7 @@ import {
   findUserWorkouts,
   findUserWorkoutTotals,
 } from "@/server/admin/admin-users.repository";
+import { BodyProgress } from "@/features/body-progress/ui/body-progress";
 import { UserAdminActions } from "@/features/admin/users/ui/user-admin-actions";
 import { EmptyState, PageHeader, Pagination, Panel, StatCard, pageFrom } from "@/features/admin/shared/ui/admin-ui";
 import { formatDate, formatDateTime, formatDuration, formatNumber, formatRelative, formatSet } from "@/features/admin/shared/lib/format";
@@ -42,13 +45,14 @@ interface AdminUserPageProps {
 export default async function AdminUserPage({ params, searchParams }: AdminUserPageProps) {
   const { id } = await params;
   const page = pageFrom((await searchParams).page);
-  const [admin, user, totals, workouts, enrollments, favorites, topExercises, t] = await Promise.all([
+  const [admin, user, totals, workouts, enrollments, favorites, measurements, topExercises, t] = await Promise.all([
     serverRequiredUser(),
     findUserProfile(id),
     findUserWorkoutTotals(id),
     findUserWorkouts(id, page, WORKOUTS_PER_PAGE),
     findUserEnrollments(id),
     findUserFavoriteExercises(id),
+    listMeasurements(id),
     findUserTopExercises(id),
     getI18n(),
   ]);
@@ -195,6 +199,10 @@ export default async function AdminUserPage({ params, searchParams }: AdminUserP
             </table>
           </div>
         )}
+      </Panel>
+
+      <Panel title={`Măsurători corporale (${measurements.length})`}>
+        <BodyProgress readOnly rows={toMeasurementRows(measurements)} />
       </Panel>
 
       <Panel title={`Antrenamente (${user._count.WorkoutSession})`}>

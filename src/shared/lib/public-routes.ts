@@ -22,6 +22,7 @@ const ROUTES: ReadonlyArray<readonly [internal: string, publicPath: string]> = [
   ["/programs", "/programe"],
   ["/statistics", "/statistici"],
   ["/leaderboard", "/clasament"],
+  ["/profile/progress", "/profil/evolutie"],
   ["/profile", "/profil"],
   ["/about", "/despre"],
   ["/legal/privacy", "/confidentialitate"],

@@ -38,6 +38,7 @@ model User {
   FavoriteExercises UserFavoriteExercise[]
   Recipes           Recipe[]
   Foods             UserFood[]
+  BodyMeasurements  BodyMeasurement[]
 
   // Subscription fields
   subscriptions Subscription[]
@@ -806,4 +807,28 @@ model UserFood {
   @@unique([userId, barcode])
   @@index([userId])
   @@map("user_foods")
+}
+
+// Body measurements a user logs to follow their progress (weight, tape measure, body fat)
+model BodyMeasurement {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  measuredAt DateTime @db.Date
+  weightKg   Float?
+  bodyFatPct Float?
+  waistCm    Float?
+  abdomenCm  Float?
+  hipsCm     Float?
+  chestCm    Float?
+  armCm      Float?
+  thighCm    Float?
+  calfCm     Float?
+  neckCm     Float?
+  note       String?  @db.Text
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([userId, measuredAt])
+  @@map("body_measurements")
 }
