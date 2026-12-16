@@ -1,0 +1,187 @@
+{
+  "note": "Programs written for Cernega. scripts/import-programs.ts creates them as drafts (or rebuilds them while nobody is enrolled). The site shows the En fields for Romanian, so every language field gets the Romanian text. Each program has 4 weeks of the same 3 sessions; progression turns the base values into each week's sets. Exercises point to slugEn and all have an image or a video.",
+  "programs": [
+    {
+      "slug": "primii-pasi-fara-echipament",
+      "title": "Primii pași: tot corpul, fără echipament",
+      "description": "<p>Program de 4 săptămâni pentru cine începe acum sau revine după o pauză lungă. Ai nevoie doar de o saltea și de puțin spațiu.</p><p>Faci 3 antrenamente pe săptămână, de circa 30 de minute, cu cel puțin o zi de pauză între ele (de exemplu luni, miercuri și vineri). Fiecare antrenament lucrează tot corpul: picioare, piept, spate și abdomen.</p><p>De la o săptămână la alta crește numărul de repetări și de serii, ca să devii mai puternic treptat. Pauza dintre serii e de 60–90 de secunde.</p><p>Înainte de fiecare antrenament, încălzește-te 5 minute: mers pe loc, rotiri de brațe și de șolduri. Dacă simți durere (nu doar efort), oprește exercițiul.</p>",
+      "category": "Forță",
+      "level": "BEGINNER",
+      "type": "STRENGTH",
+      "image": "/images/programs/primii-pasi.jpg",
+      "equipment": ["BODY_ONLY"],
+      "sessionDurationMin": 30,
+      "progression": { "sets": [3, 3, 4, 4], "repsAdd": [0, 2, 2, 4], "secondsAdd": [0, 5, 10, 15], "weightedReps": [12, 12, 12, 12] },
+      "weeks": [
+        { "title": "Săptămâna 1: învață mișcările", "description": "<p>3 serii din fiecare exercițiu. Concentrează-te pe tehnică: mișcări controlate, fără grabă. Trebuie să termini fiecare serie simțind că mai puteai face 2–3 repetări.</p>" },
+        { "title": "Săptămâna 2: mai multe repetări", "description": "<p>Aceleași exerciții, cu 2 repetări în plus pe serie (și 5 secunde în plus la menținerile pe timp).</p>" },
+        { "title": "Săptămâna 3: o serie în plus", "description": "<p>Treci la 4 serii din fiecare exercițiu. Dacă nu reușești toate repetările la ultima serie, e în regulă: fă câte poți, cu tehnică bună.</p>" },
+        { "title": "Săptămâna 4: cel mai mare volum", "description": "<p>4 serii, cu încă 2 repetări în plus. La final, compară cu prima săptămână. După acest program poți trece la „Acasă cu gantere” sau poți repeta ultimele două săptămâni.</p>" }
+      ],
+      "sessions": [
+        {
+          "slug": "antrenament-a",
+          "title": "Antrenamentul A: genuflexiuni și flotări înclinate",
+          "description": "<p>Tot corpul. Fă exercițiile în ordine, cu toate seriile unui exercițiu înainte de următorul.</p>",
+          "estimatedMinutes": 30,
+          "exercises": [
+            { "slugEn": "bodyweight-squat", "kind": "reps", "reps": 10, "instructions": "Coboară până când coapsele ajung cam paralele cu podeaua, cu călcâiele pe sol și pieptul sus. Pauză 60–90 de secunde între serii." },
+            { "slugEn": "incline-push-up", "kind": "reps", "reps": 8, "instructions": "Sprijină mâinile pe o masă, un pervaz sau o bancă stabilă. Corpul rămâne drept de la cap la călcâie. Cu cât suprafața e mai joasă, cu atât e mai greu." },
+            { "slugEn": "butt-lift-bridge", "kind": "reps", "reps": 12, "instructions": "Ridică bazinul strângând fesierii, ține o secundă sus, apoi coboară controlat. Nu arcui zona lombară." },
+            { "slugEn": "bird-dog", "kind": "reps", "reps": 8, "instructions": "Repetările sunt pe fiecare parte. Întinde brațul și piciorul opus încet, fără să rotești bazinul, ține 2 secunde, apoi schimbă." },
+            { "slugEn": "plank", "kind": "time", "seconds": 20, "instructions": "Sprijin pe antebrațe și vârfuri, corpul drept, abdomenul și fesierii strânși. Respiră normal. Dacă e prea greu, sprijină genunchii." }
+          ]
+        },
+        {
+          "slug": "antrenament-b",
+          "title": "Antrenamentul B: fandări și spate",
+          "description": "<p>Tot corpul, cu accent pe picioare și pe spate.</p>",
+          "estimatedMinutes": 30,
+          "exercises": [
+            { "slugEn": "reverse-lunge", "kind": "reps", "reps": 8, "instructions": "Repetările sunt pe fiecare picior. Fă un pas mare înapoi și coboară până când genunchiul din spate aproape atinge podeaua. Ține-te de un perete dacă îți pierzi echilibrul." },
+            { "slugEn": "superman", "kind": "reps", "reps": 10, "instructions": "Culcat pe burtă, ridică în același timp brațele și picioarele câțiva centimetri, ține 2 secunde, apoi coboară. Privirea rămâne în jos." },
+            { "slugEn": "side-bridge", "kind": "time", "seconds": 15, "instructions": "Timpul este pe fiecare parte. Cotul sub umăr, corpul drept, șoldul sus. Dacă e prea greu, sprijină genunchiul de jos." },
+            { "slugEn": "dead-bug", "kind": "reps", "reps": 8, "instructions": "Repetările sunt pe fiecare parte. Zona lombară rămâne lipită de podea tot timpul; coboară brațul și piciorul opus doar cât poți fără să se ridice." },
+            { "slugEn": "double-leg-calf-raise", "kind": "reps", "reps": 15, "instructions": "Urcă pe vârfuri cât de sus poți, ține o secundă, apoi coboară încet. Ține-te de un perete pentru echilibru." }
+          ]
+        },
+        {
+          "slug": "antrenament-c",
+          "title": "Antrenamentul C: flotări și pod pe un picior",
+          "description": "<p>Tot corpul, cu exerciții puțin mai grele decât în A și B.</p>",
+          "estimatedMinutes": 30,
+          "exercises": [
+            { "slugEn": "slow-squat", "kind": "reps", "reps": 8, "instructions": "Coboară în 3–4 secunde, apoi urcă normal. Ritmul lent face exercițiul mai greu fără greutăți." },
+            { "slugEn": "pushups", "kind": "reps", "reps": 6, "instructions": "Dacă nu reușești flotări complete, sprijină genunchii pe podea și păstrează corpul drept de la cap la genunchi." },
+            { "slugEn": "single-leg-glute-bridge", "kind": "reps", "reps": 8, "instructions": "Repetările sunt pe fiecare picior. Bazinul rămâne drept, nu se lasă pe o parte." },
+            { "slugEn": "mountain-climbers", "kind": "time", "seconds": 20, "instructions": "Din poziția de flotare, adu genunchii alternativ spre piept, într-un ritm pe care îl poți ține tot timpul. Umerii rămân deasupra mâinilor." },
+            { "slugEn": "crunches", "kind": "reps", "reps": 12, "instructions": "Ridică doar umerii și partea de sus a spatelui. Nu trage de gât: mâinile doar sprijină capul." }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "acasa-cu-gantere",
+      "title": "Acasă cu gantere: tot corpul",
+      "description": "<p>Program de 4 săptămâni pentru acasă, cu o pereche de gantere și o saltea. Potrivit pentru începători și pentru cine a terminat „Primii pași”.</p><p>Faci 3 antrenamente pe săptămână, de circa 40 de minute, cu cel puțin o zi de pauză între ele. Fiecare antrenament lucrează tot corpul.</p><p>Alege greutatea astfel încât ultimele 2 repetări ale fiecărei serii să fie grele, dar cu tehnică bună. Notează greutatea în antrenament: de la o săptămână la alta scad repetările și crește greutatea. Ideal sunt gantere reglabile sau două perechi (una mai ușoară, una mai grea).</p><p>Pauza dintre serii: 90 de secunde la exercițiile mari (fandări, împins, ramat), 60 de secunde la celelalte. Încălzește-te 5 minute înainte și fă prima serie a fiecărui exercițiu cu greutate mai mică.</p>",
+      "category": "Forță",
+      "level": "BEGINNER",
+      "type": "STRENGTH",
+      "image": "/images/programs/acasa-cu-gantere.jpg",
+      "equipment": ["DUMBBELL", "BODY_ONLY"],
+      "sessionDurationMin": 40,
+      "progression": { "sets": [3, 3, 4, 4], "repsAdd": [0, 2, 2, 4], "secondsAdd": [0, 5, 10, 15], "weightedReps": [12, 10, 10, 8] },
+      "weeks": [
+        { "title": "Săptămâna 1: găsește greutatea potrivită", "description": "<p>3 serii de 12 repetări. Prima săptămână e pentru tehnică și pentru a afla cu ce greutate lucrezi la fiecare exercițiu.</p>" },
+        { "title": "Săptămâna 2: mai greu, mai puține repetări", "description": "<p>3 serii de 10 repetări la exercițiile cu gantere: crește puțin greutatea față de săptămâna 1.</p>" },
+        { "title": "Săptămâna 3: o serie în plus", "description": "<p>4 serii de 10 repetări, cu greutatea din săptămâna 2.</p>" },
+        { "title": "Săptămâna 4: cea mai mare greutate", "description": "<p>4 serii de 8 repetări: crește din nou greutatea. Tehnica rămâne mai importantă decât kilogramele.</p>" }
+      ],
+      "sessions": [
+        {
+          "slug": "antrenament-a",
+          "title": "Antrenamentul A: fandări, împins și ramat",
+          "description": "<p>Tot corpul. Toate seriile unui exercițiu, apoi următorul.</p>",
+          "estimatedMinutes": 40,
+          "exercises": [
+            { "slugEn": "dumbbell-lunges", "kind": "weighted", "instructions": "Repetările sunt pe fiecare picior. Pas mare înainte, genunchiul din față rămâne deasupra gleznei, trunchiul drept. Pauză 90 de secunde." },
+            { "slugEn": "dumbbell-floor-press", "kind": "weighted", "instructions": "Culcat pe podea, cu genunchii îndoiți. Coboară ganterele până când tricepșii ating ușor podeaua, apoi împinge. Pauză 90 de secunde." },
+            { "slugEn": "one-arm-dumbbell-row", "kind": "weighted", "instructions": "Repetările sunt pe fiecare braț. Sprijin cu mâna și genunchiul pe un scaun sau pe o bancă, spatele drept. Trage ganterea spre șold, nu spre umăr." },
+            { "slugEn": "hammer-curls", "kind": "weighted", "reps": 12, "instructions": "Palmele față în față, coatele lipite de corp. Fără balans din trunchi. Pauză 60 de secunde." },
+            { "slugEn": "plank", "kind": "time", "seconds": 30, "instructions": "Corpul drept de la cap la călcâie, abdomenul și fesierii strânși. Pauză 60 de secunde." }
+          ]
+        },
+        {
+          "slug": "antrenament-b",
+          "title": "Antrenamentul B: îndreptări românești și umeri",
+          "description": "<p>Tot corpul, cu accent pe femurali, fesieri și umeri.</p>",
+          "estimatedMinutes": 40,
+          "exercises": [
+            { "slugEn": "dumbbell-romanian-deadlift", "kind": "weighted", "instructions": "Genunchii ușor îndoiți, împinge șoldurile în spate și coboară ganterele pe lângă picioare cu spatele drept, până simți întinderea în femurali. Pauză 90 de secunde." },
+            { "slugEn": "dumbbell-shoulder-press", "kind": "weighted", "instructions": "Din picioare sau așezat, împinge ganterele deasupra capului fără să arcuiești spatele. Abdomenul strâns. Pauză 90 de secunde." },
+            { "slugEn": "bent-over-two-dumbbell-row", "kind": "weighted", "instructions": "Aplecat din șolduri, spatele drept, trage ambele gantere spre talie și strânge omoplații. Pauză 90 de secunde." },
+            { "slugEn": "standing-dumbbell-triceps-extension", "kind": "weighted", "reps": 12, "instructions": "Coatele rămân îndreptate în sus, aproape de cap; se mișcă doar antebrațele. Începe cu o greutate mică. Pauză 60 de secunde." },
+            { "slugEn": "side-bridge", "kind": "time", "seconds": 20, "instructions": "Timpul este pe fiecare parte. Cotul sub umăr, corpul drept, șoldul sus." }
+          ]
+        },
+        {
+          "slug": "antrenament-c",
+          "title": "Antrenamentul C: fandări înapoi și flotări",
+          "description": "<p>Tot corpul, cu flotări și exerciții pentru brațe și umeri.</p>",
+          "estimatedMinutes": 40,
+          "exercises": [
+            { "slugEn": "dumbbell-rear-lunge", "kind": "weighted", "instructions": "Repetările sunt pe fiecare picior. Pas mare înapoi, coboară controlat, apoi împinge în călcâiul din față. Pauză 90 de secunde." },
+            { "slugEn": "pushups", "kind": "reps", "reps": 8, "instructions": "Corpul drept, coatele la circa 45° față de trunchi. Dacă nu reușești toate repetările, sprijină genunchii." },
+            { "slugEn": "side-lateral-raise", "kind": "weighted", "reps": 12, "instructions": "Ridică ganterele lateral până la nivelul umerilor, cu coatele ușor îndoite. Greutate mică, fără balans. Pauză 60 de secunde." },
+            { "slugEn": "dumbbell-bicep-curl", "kind": "weighted", "reps": 12, "instructions": "Coatele lipite de corp, ridică ganterele rotind palmele în sus. Coboară încet. Pauză 60 de secunde." },
+            { "slugEn": "butt-lift-bridge", "kind": "reps", "reps": 15, "instructions": "Pentru mai multă dificultate, ține o ganteră pe bazin. Strânge fesierii sus o secundă." },
+            { "slugEn": "dead-bug", "kind": "reps", "reps": 8, "instructions": "Repetările sunt pe fiecare parte. Zona lombară rămâne lipită de podea." }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sala-tot-corpul",
+      "title": "Sală: tot corpul, 3 zile pe săptămână",
+      "description": "<p>Program de 4 săptămâni pentru sală, potrivit pentru începători și pentru cine revine la antrenament. Folosește bara, ganterele, scripetele și aparatele obișnuite din orice sală.</p><p>Faci 3 antrenamente pe săptămână, de circa 50 de minute, cu cel puțin o zi de pauză între ele. Fiecare antrenament lucrează tot corpul, cu câte un exercițiu mare pentru picioare, piept sau spate la început.</p><p>Alege greutatea astfel încât ultimele 2 repetări să fie grele, dar cu tehnică bună, și noteaz-o: de la o săptămână la alta scad repetările și crește greutatea. La genuflexiuni, împins cu bara și îndreptări românești, dacă nu cunoști tehnica, cere ajutorul unui antrenor din sală în primele antrenamente.</p><p>Pauza dintre serii: 2 minute la exercițiile cu bara, 60–90 de secunde la celelalte. Încălzește-te 5–10 minute și fă 1–2 serii ușoare înainte de primul exercițiu.</p>",
+      "category": "Forță",
+      "level": "BEGINNER",
+      "type": "STRENGTH",
+      "image": "/images/programs/sala-tot-corpul.jpg",
+      "equipment": ["BARBELL", "DUMBBELL", "CABLE", "MACHINE"],
+      "sessionDurationMin": 50,
+      "progression": { "sets": [3, 3, 4, 4], "repsAdd": [0, 2, 2, 4], "secondsAdd": [0, 5, 10, 15], "weightedReps": [12, 10, 10, 8] },
+      "weeks": [
+        { "title": "Săptămâna 1: tehnică și greutăți de pornire", "description": "<p>3 serii de 12 repetări. Află cu ce greutate lucrezi la fiecare exercițiu și notează-o.</p>" },
+        { "title": "Săptămâna 2: crește greutatea", "description": "<p>3 serii de 10 repetări la exercițiile principale, cu greutate puțin mai mare decât în săptămâna 1.</p>" },
+        { "title": "Săptămâna 3: o serie în plus", "description": "<p>4 serii de 10 repetări, cu greutatea din săptămâna 2.</p>" },
+        { "title": "Săptămâna 4: cea mai mare greutate", "description": "<p>4 serii de 8 repetări la exercițiile principale: crește din nou greutatea, fără să sacrifici tehnica.</p>" }
+      ],
+      "sessions": [
+        {
+          "slug": "antrenament-a",
+          "title": "Antrenamentul A: genuflexiuni și împins cu bara",
+          "description": "<p>Tot corpul, cu genuflexiuni și împins la piept cu bara.</p>",
+          "estimatedMinutes": 50,
+          "exercises": [
+            { "slugEn": "barbell-full-squat", "kind": "weighted", "instructions": "Bara pe partea de sus a spatelui, coboară până când coapsele ajung cel puțin paralele cu podeaua, cu spatele drept și călcâiele pe sol. Folosește suporturile de siguranță din rack. Pauză 2 minute." },
+            { "slugEn": "barbell-bench-press-medium-grip", "kind": "weighted", "instructions": "Omoplații strânși și lipiți de bancă, coboară bara controlat pe partea de jos a pieptului, apoi împinge. Cere cuiva să te asiste la seriile grele. Pauză 2 minute." },
+            { "slugEn": "seated-cable-rows", "kind": "weighted", "instructions": "Spatele drept, trage mânerul spre abdomen și strânge omoplații. Nu te lăsa pe spate ca să tragi. Pauză 90 de secunde." },
+            { "slugEn": "lying-leg-curls", "kind": "weighted", "reps": 12, "instructions": "Îndoaie genunchii aducând călcâiele spre fese, coboară încet. Bazinul rămâne lipit de aparat. Pauză 60 de secunde." },
+            { "slugEn": "face-pull", "kind": "weighted", "reps": 15, "instructions": "Scripetele la înălțimea feței, trage frânghia spre față desfăcând capetele. Greutate mică, mișcare controlată. Pauză 60 de secunde." },
+            { "slugEn": "plank", "kind": "time", "seconds": 30, "instructions": "Corpul drept, abdomenul și fesierii strânși." }
+          ]
+        },
+        {
+          "slug": "antrenament-b",
+          "title": "Antrenamentul B: îndreptări românești și helcometru",
+          "description": "<p>Tot corpul, cu accent pe femurali, spate și umeri.</p>",
+          "estimatedMinutes": 50,
+          "exercises": [
+            { "slugEn": "romanian-deadlift", "kind": "weighted", "instructions": "Genunchii ușor îndoiți, împinge șoldurile în spate și coboară bara pe lângă picioare, cu spatele drept, până la mijlocul gambei sau cât îți permit femuralii. Pauză 2 minute." },
+            { "slugEn": "wide-grip-lat-pulldown", "kind": "weighted", "instructions": "Trage bara spre partea de sus a pieptului, cu pieptul sus și coatele în jos. Nu te lăsa mult pe spate. Pauză 90 de secunde." },
+            { "slugEn": "seated-dumbbell-press", "kind": "weighted", "instructions": "Pe bancă cu spătar, împinge ganterele deasupra capului fără să arcuiești spatele. Pauză 90 de secunde." },
+            { "slugEn": "leg-press", "kind": "weighted", "instructions": "Coboară până când genunchii ajung la circa 90°, fără ca zona lombară să se ridice de pe spătar. Nu bloca genunchii sus. Pauză 90 de secunde." },
+            { "slugEn": "triceps-pushdown-rope-attachment", "kind": "weighted", "reps": 12, "instructions": "Coatele lipite de corp, împinge frânghia în jos și desfă capetele la final. Pauză 60 de secunde." },
+            { "slugEn": "cable-crunch", "kind": "weighted", "reps": 12, "instructions": "Din genunchi, rulează trunchiul în jos apropiind coastele de bazin; nu trage cu brațele. Pauză 60 de secunde." }
+          ]
+        },
+        {
+          "slug": "antrenament-c",
+          "title": "Antrenamentul C: fandări și împins înclinat",
+          "description": "<p>Tot corpul, cu gantere și aparate.</p>",
+          "estimatedMinutes": 50,
+          "exercises": [
+            { "slugEn": "dumbbell-lunges", "kind": "weighted", "instructions": "Repetările sunt pe fiecare picior. Pas mare, genunchiul din față deasupra gleznei, trunchiul drept. Pauză 90 de secunde." },
+            { "slugEn": "incline-dumbbell-press", "kind": "weighted", "instructions": "Banca înclinată la 30–45°. Coboară ganterele lângă piept, apoi împinge. Pauză 90 de secunde." },
+            { "slugEn": "one-arm-dumbbell-row", "kind": "weighted", "instructions": "Repetările sunt pe fiecare braț. Sprijin pe bancă, spatele drept, trage ganterea spre șold. Pauză 90 de secunde." },
+            { "slugEn": "seated-leg-curl", "kind": "weighted", "reps": 12, "instructions": "Îndoaie genunchii controlat, coboară încet. Pauză 60 de secunde." },
+            { "slugEn": "side-lateral-raise", "kind": "weighted", "reps": 12, "instructions": "Ridică ganterele lateral până la nivelul umerilor, cu coatele ușor îndoite, fără balans. Pauză 60 de secunde." },
+            { "slugEn": "hammer-curls", "kind": "weighted", "reps": 12, "instructions": "Palmele față în față, coatele lipite de corp. Pauză 60 de secunde." },
+            { "slugEn": "standing-calf-raises", "kind": "weighted", "reps": 15, "instructions": "Urcă pe vârfuri cât de sus poți, ține o secundă, coboară până simți întinderea în gambe. Pauză 60 de secunde." }
+          ]
+        }
+      ]
+    }
+  ]
+}

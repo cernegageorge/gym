@@ -26,6 +26,8 @@ interface SpecialExercise {
   descriptionRo: string;
   introductionRo: string;
   attributes: Attributes;
+  /** An image showing exactly this exercise, with its licence; left unchanged when absent. */
+  image?: { url: string; license: string; author: string };
 }
 
 interface SpecialExercisesFile {
@@ -102,6 +104,7 @@ async function main() {
       descriptionRo: entry.descriptionRo,
       introductionRo: entry.introductionRo,
       source: "cernega",
+      ...(entry.image && { fullVideoImageUrl: entry.image.url, imageLicense: entry.image.license, imageAuthor: entry.image.author }),
     };
     const existingId = idBySlug.get(entry.slugEn);
     const exercise = existingId
