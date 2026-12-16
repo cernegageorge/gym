@@ -1,5 +1,5 @@
 {
-  "note": "Breathing and pelvic floor exercises written for Cernega (source: cernega). retag changes attributes of exercises already in the database, by slugEn.",
+  "note": "Breathing and pelvic floor exercises written for Cernega (source: cernega). retag changes attributes of exercises already in the database, by slugEn. It also takes the STRETCHING type off six free-exercise-db exercises that are not stretches (jumps, ab and back strength work).",
   "retag": [
     {
       "slugEn": "diaphragmatic-breathing",
@@ -16,6 +16,30 @@
     {
       "slugEn": "gentle-reverse-kegel",
       "set": { "TYPE": ["BODYWEIGHT"], "PRIMARY_MUSCLE": ["PELVIC_FLOOR"] }
+    },
+    {
+      "slugEn": "frog-hops",
+      "set": { "TYPE": ["BODYWEIGHT"] }
+    },
+    {
+      "slugEn": "split-squats",
+      "set": { "TYPE": ["BODYWEIGHT"] }
+    },
+    {
+      "slugEn": "sit-squats",
+      "set": { "TYPE": ["BODYWEIGHT"] }
+    },
+    {
+      "slugEn": "scissor-kick",
+      "set": { "TYPE": ["BODYWEIGHT"] }
+    },
+    {
+      "slugEn": "superman",
+      "set": { "TYPE": ["BODYWEIGHT"] }
+    },
+    {
+      "slugEn": "stomach-vacuum",
+      "set": { "TYPE": ["BODYWEIGHT"] }
     }
   ],
   "exercises": [
