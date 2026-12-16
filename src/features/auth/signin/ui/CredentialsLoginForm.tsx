@@ -53,7 +53,7 @@ export function CredentialsLoginForm({ className, ...props }: React.ComponentPro
           <div className="grid gap-2">
             <div className="flex items-center">
               <Label htmlFor="password">{t("commons.password")}</Label>
-              <a className="ml-auto text-sm underline-offset-4 hover:underline" href={`/${paths.forgotPassword}`}>
+              <a className="ml-auto text-sm underline-offset-4 hover:underline" href={paths.forgotPassword}>
                 {t("commons.password_forgot")}
               </a>
             </div>
@@ -81,7 +81,7 @@ export function CredentialsLoginForm({ className, ...props }: React.ComponentPro
         {t("commons.dont_have_account")}{" "}
         <Link 
           className="underline underline-offset-4" 
-          href={`/${paths.signUp}${redirectUrl ? `?redirect=${encodeURIComponent(redirectUrl)}` : ""}`}
+          href={`${paths.signUp}${redirectUrl ? `?redirect=${encodeURIComponent(redirectUrl)}` : ""}`}
         >
           {t("commons.signup")}
         </Link>

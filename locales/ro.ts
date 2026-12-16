@@ -1495,7 +1495,7 @@ export default {
       note_2025_10_29: {
         title: "🍑 A apărut programul Booty!",
         content:
-          "<li>Noul <a href='/programs/booty-pump' class='text-blue-500 hover:underline'>program Booty</a> este acum disponibil!</li><li>Lucrează și întărește-ți fesierii cu antrenamente specializate</li><li>Gândit pentru rezultate maxime și creștere musculară</li><li>Începe programul chiar azi! 💪</li>",
+          "<li>Noul <a href='/programe/booty-pump' class='text-blue-500 hover:underline'>program Booty</a> este acum disponibil!</li><li>Lucrează și întărește-ți fesierii cu antrenamente specializate</li><li>Gândit pentru rezultate maxime și creștere musculară</li><li>Începe programul chiar azi! 💪</li>",
       },
       note_2025_08_18: {
         title: "🏆 Nou: clasamentul!",

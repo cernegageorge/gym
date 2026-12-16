@@ -21,7 +21,11 @@ Code style, import order and naming rules are in `AGENTS.md`.
     and `app/api/**`. Services take the user id from the caller and throw `ServerError`; see `src/server/README.md`.
     ESLint rejects `@/server/db` outside `src/server` (except the auth adapter and the premium module)
 - `prisma/schema.prisma` — database schema (PostgreSQL via Prisma). `prisma/migrations_backup/` is history, not applied.
-- `locales/` — UI text per language (`en`, `es`, `fr`, `pt`, `ru`, `zh-CN`); the i18n middleware in `proxy.ts` currently serves `en` only
+- `locales/` — UI text per language; the site serves Romanian (`ro`) only
+- Public addresses are Romanian and have no language prefix (`/calculatoare/imc`), while route folders keep English
+  names (`app/[locale]/(app)/tools/bmi-calculator`). `src/shared/lib/public-routes.ts` maps between them: `proxy.ts`
+  rewrites public addresses and sends old ones (`/ro/...`, `/tools/...`) with a 301. Link to public addresses
+  (`paths`, `toPublicPath`, `toPublicUrl` for canonical and sitemap URLs); a new page needs a row in that table
 
 ## Feature switches
 

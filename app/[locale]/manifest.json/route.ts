@@ -44,9 +44,9 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     lang: locale,
     name: localizedData.applicationName,
     orientation: "portrait",
-    scope: `/${locale}/`,
+    scope: "/",
     short_name: localizedData.applicationName,
-    start_url: `/${locale}/`,
+    start_url: "/",
     theme_color: "#E2410F",
   };
 

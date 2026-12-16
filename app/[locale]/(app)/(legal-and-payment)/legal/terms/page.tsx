@@ -1,6 +1,16 @@
+import type { Metadata } from "next";
+
+import { toPublicUrl } from "@/shared/lib/public-routes";
 import { getLocalizedMdx } from "@/shared/lib/mdx/load-mdx";
+import { SiteConfig } from "@/shared/config/site-config";
 import { Layout, LayoutContent } from "@/features/page/layout";
 import { Typography } from "@/components/ui/typography";
+
+export const metadata: Metadata = {
+  title: "Termeni și condiții",
+  description: `Termenii și condițiile de utilizare a ${SiteConfig.title}.`,
+  alternates: { canonical: toPublicUrl(SiteConfig.prodUrl, "/legal/terms") },
+};
 
 type PageProps = {
   params: Promise<{ locale: string }>;

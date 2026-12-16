@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useAction } from "next-safe-action/hooks";
 import { Save, FilePlus2 } from "lucide-react";
-import { useCurrentLocale, useI18n } from "locales/client";
+import { useI18n } from "locales/client";
 
 import type { Food, RecipeView } from "@/entities/food/types/food.types";
 
@@ -21,7 +21,6 @@ import { brandedToast } from "@/components/ui/toast";
 
 export function FoodCalculatorClient({ readyRecipes }: { readyRecipes: RecipeView[] }) {
   const t = useI18n();
-  const locale = useCurrentLocale();
   const user = useCurrentUser();
 
   const [items, setItems] = useState<CalculatorItem[]>([]);
@@ -172,7 +171,7 @@ export function FoodCalculatorClient({ readyRecipes }: { readyRecipes: RecipeVie
         </div>
 
         <NutritionSummary
-          calorieCalculatorHref={`/${locale}/tools/calorie-calculator`}
+          calorieCalculatorHref={"/calculatoare/calorii"}
           dailyTarget={dailyTarget}
           onDailyTargetChange={setDailyTarget}
           servings={servings}

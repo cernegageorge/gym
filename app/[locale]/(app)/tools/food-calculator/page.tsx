@@ -16,12 +16,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t("tools.food-calculator.meta.description"),
     keywords: t("tools.food-calculator.meta.keywords").split(", "),
     locale,
-    canonical: `${getServerUrl()}/${locale}/tools/food-calculator`,
+    canonical: `${getServerUrl()}/calculatoare/alimente`,
   });
 }
 
-export default async function FoodCalculatorPage({ params }: { params: Promise<{ locale: string }> }) {
-  const { locale } = await params;
+export default async function FoodCalculatorPage() {
   const t = await getI18n();
 
   return (
@@ -40,8 +39,8 @@ export default async function FoodCalculatorPage({ params }: { params: Promise<{
           <RelatedTools
             heading={t("tools.related_title")}
             tools={[
-              { href: `/${locale}/tools/calorie-calculator`, label: t("tools.calorie-calculator.title") },
-              { href: `/${locale}/tools/bmi-calculator`, label: t("tools.bmi-calculator.title") },
+              { href: "/calculatoare/calorii", label: t("tools.calorie-calculator.title") },
+              { href: "/calculatoare/imc", label: t("tools.bmi-calculator.title") },
             ]}
           />
         </div>

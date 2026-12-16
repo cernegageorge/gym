@@ -6,13 +6,11 @@ import { useI18n } from "locales/client";
 import Logo from "@public/logo.png";
 import ChristmasLogo from "@public/images/seasonal/logo-christmas.png";
 
-import { LanguageSelector } from "@/widgets/language-selector/language-selector";
 import { SiteConfig } from "@/shared/config/site-config";
 import { RemoveAdsText } from "@/modules/premium/ui/RemoveAdsText";
 import { usePremiumStatus } from "@/modules/premium/lib/use-premium";
 import { ThemeToggle } from "@/features/theme/ThemeToggle";
 import { useWinterSeason } from "@/features/seasonal";
-import { ReleaseNotesDialog } from "@/features/release-notes";
 import WorkoutStreakHeader from "@/features/layout/workout-streak-header";
 import { useLogout } from "@/features/auth/model/useLogout";
 import { useSession } from "@/features/auth/lib/auth-client";
@@ -94,7 +92,7 @@ export const Header = () => {
               tabIndex={0}
             >
               <li>
-                <Link className="!no-underline" href="/profile" size="base" variant="nav">
+                <Link className="!no-underline" href="/profil" size="base" variant="nav">
                   <User className="w-4 h-4 text-gray-700 dark:text-gray-300" />
                   {t("commons.profile")}
                 </Link>
@@ -115,7 +113,7 @@ export const Header = () => {
                           const response = await fetch("/api/premium/billing-portal", {
                             method: "POST",
                             headers: { "Content-Type": "application/json" },
-                            body: JSON.stringify({ returnUrl: window.location.origin + "/profile" }),
+                            body: JSON.stringify({ returnUrl: window.location.origin + "/profil" }),
                           });
                           const data = await response.json();
                           if (data.success && data.url) {
@@ -147,13 +145,13 @@ export const Header = () => {
               {!session.data && !session.isPending ? (
                 <>
                   <li>
-                    <Link className="!no-underline" href="/auth/signin" size="base" variant="nav">
+                    <Link className="!no-underline" href="/cont/autentificare" size="base" variant="nav">
                       <LogIn className="w-4 h-4 text-gray-700 dark:text-gray-300" />
                       {t("commons.login")}
                     </Link>
                   </li>
                   <li>
-                    <Link className="!no-underline" href="/auth/signup" size="base" variant="nav">
+                    <Link className="!no-underline" href="/cont/inregistrare" size="base" variant="nav">
                       <UserPlus className="w-4 h-4 text-gray-700 dark:text-gray-300" />
                       {t("commons.register")}
                     </Link>

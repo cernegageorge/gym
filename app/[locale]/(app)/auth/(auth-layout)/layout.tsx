@@ -19,7 +19,7 @@ export default async function AuthLayout(props: LayoutParams<{}>) {
   const user = await auth.api.getSession({ headers: headerStore });
 
   if (user) {
-    redirect(`/${paths.root}`);
+    redirect(paths.root);
   }
 
   return (

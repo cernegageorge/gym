@@ -139,7 +139,7 @@ export const SignUpForm = () => {
         {t("commons.already_have_account")}{" "}
         <Link 
           className="underline underline-offset-4" 
-          href={`/${paths.signIn}${redirectUrl ? `?redirect=${encodeURIComponent(redirectUrl)}` : ""}`}
+          href={`${paths.signIn}${redirectUrl ? `?redirect=${encodeURIComponent(redirectUrl)}` : ""}`}
         >
           {t("commons.login")}
         </Link>

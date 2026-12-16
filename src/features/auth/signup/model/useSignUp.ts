@@ -29,9 +29,9 @@ export const useSignUp = () => {
 
     onSuccess: async () => {
       const redirectUrl = searchParams.get("redirect");
-      const destination = redirectUrl || "/profile";
+      const destination = redirectUrl || "/profil";
       window.location.href = destination;
-      // router.push(`/${paths.verifyEmail}?signin=true`);
+      // router.push(`${paths.verifyEmail}?signin=true`);
     },
 
     onError: (error: unknown) => {

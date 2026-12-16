@@ -150,7 +150,7 @@ export function WorkoutStepper() {
   const { showModal, openModal, closeModal } = useDonationModal();
 
   const goToProfile = () => {
-    router.push("/profile");
+    router.push("/profil");
   };
 
   const handleCongrats = () => {

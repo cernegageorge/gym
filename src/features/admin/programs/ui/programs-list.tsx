@@ -82,7 +82,7 @@ export async function ProgramsList() {
               </td>
               <td>
                 <div className="flex gap-1">
-                  <Link className="btn btn-ghost btn-xs" href={`/programs/${program.slug}`} target="_blank" title="Voir le programme">
+                  <Link className="btn btn-ghost btn-xs" href={`/programe/${program.slug}`} target="_blank" title="Voir le programme">
                     <Eye className="h-4 w-4" />
                   </Link>
                   <Link className="btn btn-ghost btn-xs" href={`/admin/programs/${program.id}/edit`} title="Gérer le programme">

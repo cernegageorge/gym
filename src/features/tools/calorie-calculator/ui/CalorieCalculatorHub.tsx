@@ -25,7 +25,7 @@ interface CalculatorFormula {
 const calculatorFormulas: CalculatorFormula[] = [
   {
     id: "mifflin-st-jeor",
-    href: "/tools/calorie-calculator/mifflin-st-jeor-calculator",
+    href: "/calculatoare/calorii/mifflin-st-jeor",
     icon: <AwardIcon className="w-6 h-6" />,
     year: "1990",
     popularity: 5,
@@ -38,7 +38,7 @@ const calculatorFormulas: CalculatorFormula[] = [
   },
   {
     id: "harris-benedict",
-    href: "/tools/calorie-calculator/harris-benedict-calculator",
+    href: "/calculatoare/calorii/harris-benedict",
     icon: <TrendingUpIcon className="w-6 h-6" />,
     year: "1984",
     popularity: 5,
@@ -51,7 +51,7 @@ const calculatorFormulas: CalculatorFormula[] = [
   },
   {
     id: "katch-mcardle",
-    href: "/tools/calorie-calculator/katch-mcardle-calculator",
+    href: "/calculatoare/calorii/katch-mcardle",
     icon: <TargetIcon className="w-6 h-6" />,
     year: "1996",
     popularity: 3,
@@ -64,7 +64,7 @@ const calculatorFormulas: CalculatorFormula[] = [
   },
   {
     id: "cunningham",
-    href: "/tools/calorie-calculator/cunningham-calculator",
+    href: "/calculatoare/calorii/cunningham",
     icon: <BrainIcon className="w-6 h-6" />,
     year: "1980",
     popularity: 2,
@@ -77,7 +77,7 @@ const calculatorFormulas: CalculatorFormula[] = [
   },
   {
     id: "oxford",
-    href: "/tools/calorie-calculator/oxford-calculator",
+    href: "/calculatoare/calorii/oxford",
     icon: <GlobeIcon className="w-6 h-6" />,
     year: "2005",
     popularity: 3,
@@ -90,7 +90,7 @@ const calculatorFormulas: CalculatorFormula[] = [
   },
   {
     id: "comparison",
-    href: "/tools/calorie-calculator/calorie-calculator-comparison",
+    href: "/calculatoare/calorii/comparatie",
     icon: <ChartBarIcon className="w-6 h-6" />,
     year: "all",
     popularity: 4,

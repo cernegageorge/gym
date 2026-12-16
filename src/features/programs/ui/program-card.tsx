@@ -93,7 +93,7 @@ export async function ProgramCard({ program, size = "medium", locale }: ProgramC
           shadow-sm hover:shadow-xl hover:shadow-slate-200/50 dark:hover:shadow-slate-900/50
           hover:scale-[1.02] hover:-translate-y-1
         `}
-        href={`/programs/${programSlug}`}
+        href={`/programe/${programSlug}`}
         itemScope
         itemType="https://schema.org/Course"
       >

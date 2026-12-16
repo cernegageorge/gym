@@ -105,7 +105,7 @@ export function RecipeLibrary({ readyRecipes, myRecipes, isSignedIn, onLoad, onD
       {tab === "mine" && !isSignedIn && (
         <div className="text-sm text-base-content/70">
           <p className="mb-3">{t("tools.food-calculator.login_to_save")}</p>
-          <Link className="btn btn-primary btn-sm rounded-lg" href={`/${paths.signIn}`}>
+          <Link className="btn btn-primary btn-sm rounded-lg" href={paths.signIn}>
             {t("tools.food-calculator.login")}
           </Link>
         </div>

@@ -1,4 +1,14 @@
+import type { Metadata } from "next";
+
+import { toPublicUrl } from "@/shared/lib/public-routes";
 import { getLocalizedMdx } from "@/shared/lib/mdx/load-mdx";
+import { SiteConfig } from "@/shared/config/site-config";
+
+export const metadata: Metadata = {
+  title: `Despre ${SiteConfig.title}`,
+  description: `Ce este ${SiteConfig.title}, cine îl face și de unde vin datele folosite.`,
+  alternates: { canonical: toPublicUrl(SiteConfig.prodUrl, "/about") },
+};
 
 type PageProps = {
   params: Promise<{ locale: string }>;

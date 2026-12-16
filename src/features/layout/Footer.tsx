@@ -1,4 +1,4 @@
-import { Github, Mail, Twitter } from "lucide-react";
+import { Mail } from "lucide-react";
 import { getI18n } from "locales/server";
 import { TFunction } from "locales/client";
 
@@ -7,7 +7,6 @@ import { paths } from "@/shared/constants/paths";
 import { SiteConfig } from "@/shared/config/site-config";
 import { WorkoutSessionTimer } from "@/features/workout-session/ui/workout-session-timer";
 import { Link } from "@/components/ui/link";
-import { DiscordSvg } from "@/components/svg/DiscordSvg";
 
 const SOCIAL_LINKS = [
   {
@@ -19,7 +18,7 @@ const SOCIAL_LINKS = [
 
 const NAVIGATION = (t: TFunction) => [
   { name: t("commons.donate"), href: "https://revolut.me/georgecernega" },
-  { name: t("commons.about"), href: "/about" },
+  { name: t("commons.about"), href: "/despre" },
   { name: t("commons.privacy"), href: paths.privacy, hideOnMobile: true },
 ];
 

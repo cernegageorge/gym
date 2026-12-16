@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t("tools.katch-mcardle.meta.description"),
     keywords: t("tools.katch-mcardle.meta.keywords").split(", "),
     locale,
-    canonical: `${getServerUrl()}/${locale}/tools/katch-mcardle-calculator`,
+    canonical: `${getServerUrl()}/calculatoare/calorii/katch-mcardle`,
     structuredData: {
       type: "Calculator",
       calculatorData: {
@@ -49,7 +49,7 @@ export default async function KatchMcArdleCalculatorPage({ params }: { params: P
   return (
     <>
       <SEOScripts
-        canonical={`${getServerUrl()}/${locale}/tools/katch-mcardle-calculator`}
+        canonical={`${getServerUrl()}/calculatoare/calorii/katch-mcardle`}
         description={t("tools.katch-mcardle.meta.description")}
         locale={locale}
         structuredData={{
@@ -80,7 +80,7 @@ export default async function KatchMcArdleCalculatorPage({ params }: { params: P
           {/* Back to hub */}
           <Link
             className="inline-flex items-center gap-2 text-sm text-base-content/60 hover:text-primary transition-colors mb-6"
-            href="/tools/calorie-calculator"
+            href="/calculatoare/calorii"
           >
             <ChevronLeftIcon className="w-4 h-4" />
             {t("tools.back_to_calculators")}

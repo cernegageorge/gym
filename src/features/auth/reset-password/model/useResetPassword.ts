@@ -37,7 +37,7 @@ export const useResetPassword = (): UseResetPasswordResult => {
       }
 
       brandedToast({ title: t("success.reset_password_success"), variant: "success" });
-      router.push(`/${paths.signIn}?reset=success`);
+      router.push(`${paths.signIn}?reset=success`);
     } catch (e) {
       console.error(e);
       brandedToast({ title: t("error.generic_error"), variant: "error" });

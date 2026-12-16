@@ -8,7 +8,7 @@ export const SignUpButton = async () => {
 
   return (
     <Button asChild variant="outline-black">
-      <Link href={"/auth/signup"}>{t("commons.register")}</Link>
+      <Link href={"/cont/inregistrare"}>{t("commons.register")}</Link>
     </Button>
   );
 };

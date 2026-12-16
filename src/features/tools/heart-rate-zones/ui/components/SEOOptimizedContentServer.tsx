@@ -337,14 +337,14 @@ export async function SEOOptimizedContentServer() {
           <div className="mt-12 grid md:grid-cols-2 gap-6 text-left">
             <Link
               className="block bg-white/10 backdrop-blur rounded-2xl p-6 hover:bg-white/20 transition-colors"
-              href="/tools/bmi-calculator"
+              href="/calculatoare/imc"
             >
               <h3 className="font-bold text-lg mb-2">{t("tools.heart-rate-zones.intern_links_bmi_title")}</h3>
               <p className="opacity-90">{t("tools.heart-rate-zones.intern_links_bmi_description")}</p>
             </Link>
             <Link
               className="block bg-white/10 backdrop-blur rounded-2xl p-6 hover:bg-white/20 transition-colors"
-              href="/tools/calorie-calculator"
+              href="/calculatoare/calorii"
             >
               <h3 className="font-bold text-lg mb-2">{t("tools.heart-rate-zones.intern_links_calorie_title")}</h3>
               <p className="opacity-90">{t("tools.heart-rate-zones.intern_links_calorie_description")}</p>

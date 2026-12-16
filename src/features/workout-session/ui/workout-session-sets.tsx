@@ -88,7 +88,7 @@ export function WorkoutSessionSets({
               startedAt={session.startedAt}
             />
           )}
-          <Button onClick={() => router.push("/profile")}>{t("commons.go_to_profile")}</Button>
+          <Button onClick={() => router.push("/profil")}>{t("commons.go_to_profile")}</Button>
         </div>
       </div>
     );

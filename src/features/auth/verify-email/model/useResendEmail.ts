@@ -27,7 +27,7 @@ export const useResendEmail = (email: string) => {
 
       const res = await authClient.sendVerificationEmail({
         email,
-        callbackURL: `${getServerUrl()}/${paths.root}`,
+        callbackURL: `${getServerUrl()}${paths.root}`,
       });
 
       if (res.error) brandedToast({ title: t(res.error.message as keyof typeof t), variant: "error" });

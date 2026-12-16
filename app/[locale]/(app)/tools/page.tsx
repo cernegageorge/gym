@@ -5,6 +5,7 @@ import { Metadata } from "next";
 import { CalculatorIcon, ScaleIcon, HeartIcon, DumbbellIcon, RepeatIcon, UtensilsIcon } from "lucide-react";
 import { getI18n } from "locales/server";
 
+import { toPublicUrl } from "@/shared/lib/public-routes";
 import { SiteConfig } from "@/shared/config/site-config";
 import { HorizontalBottomBanner, HorizontalTopBanner } from "@/modules/ads/ui";
 import { env } from "@/env";
@@ -26,7 +27,7 @@ const fitnessTools: FitnessTool[] = [
     emoji: "WorkoutCoolChief.png",
     gradientFrom: "from-[#4F8EF7]",
     gradientTo: "to-[#238BE6]",
-    href: "/tools/calorie-calculator",
+    href: "/calculatoare/calorii",
   },
   {
     id: "food-calculator",
@@ -34,7 +35,7 @@ const fitnessTools: FitnessTool[] = [
     emoji: "WorkoutCoolHappy.png",
     gradientFrom: "from-[#25CB78]",
     gradientTo: "to-[#4F8EF7]",
-    href: "/tools/food-calculator",
+    href: "/calculatoare/alimente",
   },
   {
     id: "bmi-calculator",
@@ -42,7 +43,7 @@ const fitnessTools: FitnessTool[] = [
     emoji: "WorkoutCoolLove.png",
     gradientFrom: "from-[#FF5722]",
     gradientTo: "to-[#EF4444]",
-    href: "/tools/bmi-calculator",
+    href: "/calculatoare/imc",
   },
   {
     id: "macro-calculator",
@@ -50,7 +51,7 @@ const fitnessTools: FitnessTool[] = [
     emoji: "WorkoutCoolBiceps.png",
     gradientFrom: "from-[#25CB78]",
     gradientTo: "to-[#22C55E]",
-    href: "/tools/macro-calculator",
+    href: "/calculatoare/macro-calculator",
     coming_soon: true,
   },
   {
@@ -59,7 +60,7 @@ const fitnessTools: FitnessTool[] = [
     emoji: "WorkoutCoolMedical.png",
     gradientFrom: "from-[#8B5CF6]",
     gradientTo: "to-[#7C3AED]",
-    href: "/tools/heart-rate-zones",
+    href: "/calculatoare/zone-puls",
   },
   {
     id: "one-rep-max",
@@ -67,7 +68,7 @@ const fitnessTools: FitnessTool[] = [
     emoji: "WorkoutCoolRich.png",
     gradientFrom: "from-[#F59E0B]",
     gradientTo: "to-[#EF4444]",
-    href: "/tools/one-rep-max",
+    href: "/calculatoare/one-rep-max",
     coming_soon: true,
   },
 ];
@@ -79,6 +80,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: t("tools.meta.title"),
     description: t("tools.meta.description"),
     keywords: t("tools.meta.keywords"),
+    alternates: { canonical: toPublicUrl(SiteConfig.prodUrl, "/tools") },
   };
 }
 

@@ -51,7 +51,7 @@ export function DownloadHero({ locale, copy, source, appStoreUrl, playStoreUrl }
 
       <p className="mt-8 text-sm text-gray-500 dark:text-gray-400">
         {copy.webHint}{" "}
-        <Link className="font-medium text-primary underline-offset-4 hover:underline" href={`/${locale}`}>
+        <Link className="font-medium text-primary underline-offset-4 hover:underline" href="/">
           {copy.webLink}
         </Link>
       </p>

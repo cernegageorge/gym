@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: SessionDetailPageProps): Prom
     openGraph: {
       title: sessionMetadata.title,
       description: sessionMetadata.description,
-      url: `${SiteConfig.prodUrl}/${locale}/programs/${slug}/session/${sessionSlug}`,
+      url: `${SiteConfig.prodUrl}/programe/${slug}/antrenament/${sessionSlug}`,
       siteName: SiteConfig.title,
       images: [
         {
@@ -60,15 +60,9 @@ export async function generateMetadata({ params }: SessionDetailPageProps): Prom
       creator: `@${SiteConfig.title}`,
     },
     alternates: {
-      canonical: `${SiteConfig.prodUrl}/${locale}/programs/${slug}/session/${sessionSlug}`,
+      canonical: `${SiteConfig.prodUrl}/programe/${slug}/antrenament/${sessionSlug}`,
       languages: {
-        "fr-FR": `${SiteConfig.prodUrl}/fr/programs/${slug}/session/${sessionSlug}`,
-        "en-US": `${SiteConfig.prodUrl}/en/programs/${slug}/session/${sessionSlug}`,
-        "es-ES": `${SiteConfig.prodUrl}/es/programs/${slug}/session/${sessionSlug}`,
-        "pt-PT": `${SiteConfig.prodUrl}/pt/programs/${slug}/session/${sessionSlug}`,
-        "ru-RU": `${SiteConfig.prodUrl}/ru/programs/${slug}/session/${sessionSlug}`,
-        "zh-CN": `${SiteConfig.prodUrl}/zh-CN/programs/${slug}/session/${sessionSlug}`,
-        "x-default": `${SiteConfig.prodUrl}/programs/${slug}/session/${sessionSlug}`,
+        "ro-RO": `${SiteConfig.prodUrl}/programe/${slug}/antrenament/${sessionSlug}`,
       },
     },
     robots: {
@@ -109,15 +103,15 @@ export default async function SessionDetailPage({ params }: SessionDetailPagePro
   const breadcrumbItems = [
     {
       label: t("breadcrumbs.home"),
-      href: `/${locale}`,
+      href: "/",
     },
     {
       label: t("programs.workout_programs"),
-      href: `/${locale}/programs`,
+      href: "/programe",
     },
     {
       label: programTitle,
-      href: `/${locale}/programs/${slug}`,
+      href: `/programe/${slug}`,
     },
     {
       label: sessionTitle,
@@ -131,7 +125,7 @@ export default async function SessionDetailPage({ params }: SessionDetailPagePro
     locale,
     title: `${sessionTitle} - ${programTitle}`,
     description: response.session.description || `${sessionTitle} workout session`,
-    url: `${SiteConfig.prodUrl}/${locale}/programs/${slug}/session/${sessionSlug}`,
+    url: `${SiteConfig.prodUrl}/programe/${slug}/antrenament/${sessionSlug}`,
     image: response.session.exercises[0]?.exercise.fullVideoImageUrl || undefined,
     sessionData: {
       duration: Math.round(response.session.exercises.length * 3), // Estimate 3 min per exercise

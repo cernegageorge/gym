@@ -86,14 +86,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
         },
       ],
     },
-    // The site serves one language: no hreflang alternates pointing at addresses that only redirect.
-    alternates: {
-      canonical: `${SiteConfig.prodUrl}/${locale}`,
-      languages: {
-        "ro-RO": `${SiteConfig.prodUrl}/ro`,
-        "x-default": `${SiteConfig.prodUrl}/ro`,
-      },
-    },
+    // No canonical here: pages inherit it, so each indexable page declares its own (toPublicUrl).
     authors: [{ name: SiteConfig.company.name, url: getServerUrl() }],
     creator: SiteConfig.company.name,
     publisher: SiteConfig.company.name,
@@ -178,7 +171,6 @@ export default async function RootLayout({ params, children }: RootLayoutProps) 
           <meta content="/android-chrome-192x192.png" name="msapplication-TileImage" />
 
           {/* PWA Manifest */}
-          <link href={`/${locale}/manifest.json`} rel="manifest" />
 
           <link as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="preload" />
 
