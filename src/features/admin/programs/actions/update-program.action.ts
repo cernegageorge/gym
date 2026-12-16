@@ -27,6 +27,6 @@ export async function updateProgram(programId: string, data: UpdateProgramData) 
     return updatedProgram;
   } catch (error) {
     console.error("Error updating program:", error);
-    throw new Error("Erreur lors de la mise à jour du programme");
+    throw new Error("Programul nu a putut fi actualizat");
   }
 }

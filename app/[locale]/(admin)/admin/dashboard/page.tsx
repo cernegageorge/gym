@@ -1,174 +1,192 @@
-import { Suspense } from "react";
-import Image from "next/image";
-import { Users, Target } from "lucide-react";
+import Link from "next/link";
+import { Activity, CalendarCheck, Dumbbell, ListChecks, UserPlus, Users } from "lucide-react";
 
-import { SiteConfig } from "@/shared/config/site-config";
-import { getDashboardStats } from "@/server/admin/admin-dashboard.repository";
-import { Skeleton } from "@/components/ui/skeleton";
+import {
+  getDailyActivity,
+  getDashboardStats,
+  getProgramEnrollmentCounts,
+  getRecentUsers,
+  getRecentWorkouts,
+  getTopExercises,
+} from "@/server/admin/admin-dashboard.repository";
+import { DailyBars, EmptyState, PageHeader, Panel, StatCard } from "@/features/admin/shared/ui/admin-ui";
+import { formatDate, formatDateTime, formatDuration, formatNumber } from "@/features/admin/shared/lib/format";
 
-async function DashboardStats() {
-  const stats = await getDashboardStats();
+export const dynamic = "force-dynamic";
 
-  return (
-    <div className="grid gap-4 md:gap-6">
-      <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
-        <div className="group col-span-3">
-          <div className="relative overflow-hidden rounded-2xl border border-gray-200 bg-gradient-to-br from-blue-50 to-blue-100 p-5 transition-all duration-200 ease-in-out hover:scale-[1.02] hover:border-blue-300 dark:border-gray-700 dark:from-blue-950/50 dark:to-blue-900/30 dark:hover:border-blue-600">
-            <div className="flex items-start justify-between">
-              <div>
-                <div className="mb-2 flex items-center space-x-2">
-                  <div className="rounded-xl bg-blue-500 p-2">
-                    <Users className="h-5 w-5 text-white" />
-                  </div>
-                  <span className="text-xs font-medium uppercase tracking-wider text-blue-600 dark:text-blue-400">Communauté</span>
-                </div>
-                <h3 className="text-3xl font-bold text-gray-900 dark:text-white">{stats.totalUsers.toLocaleString()}</h3>
-                <p className="text-sm text-gray-600 dark:text-gray-300">
-                  <p className="text-xs text-gray-600 dark:text-gray-300">Utilisateurs</p>
-                  <span className="font-semibold text-green-600 dark:text-green-400">+{stats.recentUsers}</span> cette semaine
-                </p>
-              </div>
-              <div className="transition-transform duration-200 group-hover:rotate-6">
-                <Image alt="Happy mascot" className="h-12 w-12" height={48} src="/images/emojis/WorkoutCoolHappy.png" width={48} />
-              </div>
-            </div>
-          </div>
-        </div>
+const VISIBILITY_LABELS = { DRAFT: "ciornă", PUBLISHED: "publicat", ARCHIVED: "arhivat" } as const;
 
-        {/* Workout Sessions Card */}
-        <div className="group col-span-2 md:col-span-1">
-          <div className="relative overflow-hidden rounded-2xl border border-gray-200 bg-gradient-to-br from-green-50 to-emerald-100 p-4 transition-all duration-200 ease-in-out hover:scale-[1.02] hover:border-green-300 dark:border-gray-700 dark:from-green-950/50 dark:to-emerald-900/30 dark:hover:border-green-600">
-            <div className="mb-3 flex items-center justify-between">
-              <div className="rounded-xl bg-green-500 p-2">
-                <Image
-                  alt="Swag mascot"
-                  className="h-8 w-8 transition-transform duration-200 group-hover:scale-110"
-                  height={32}
-                  src="/images/emojis/WorkoutCoolSwag.png"
-                  width={32}
-                />
-              </div>
-            </div>
-            <h3 className="text-2xl font-bold text-gray-900 dark:text-white">{stats.totalWorkoutSessions.toLocaleString()}</h3>
-            <p className="text-xs text-gray-600 dark:text-gray-300">Sessions</p>
-            <p className="text-xs text-green-600 dark:text-green-400">+{stats.recentWorkouts} cette semaine</p>
-          </div>
-        </div>
-      </div>
+const dayLabel = (day: string) => {
+  const [, month, date] = day.split("-");
+  return `${Number(date)}.${month}`;
+};
 
-      {/* Row 2 */}
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
-        {/* Programs Card */}
-        <div className="group">
-          <div className="relative overflow-hidden rounded-2xl border border-gray-200 bg-gradient-to-br from-amber-50 to-yellow-100 p-4 transition-all duration-200 ease-in-out hover:scale-[1.02] hover:border-amber-300 dark:border-gray-700 dark:from-amber-950/50 dark:to-yellow-900/30 dark:hover:border-amber-600">
-            <div className="mb-3 flex items-center justify-between">
-              <div className="rounded-xl bg-amber-500 p-2">
-                <Image
-                  alt="Wooow mascot"
-                  className="h-8 w-8 transition-transform duration-200 group-hover:scale-110"
-                  height={32}
-                  src="/images/emojis/WorkoutCoolWooow.png"
-                  width={32}
-                />
-              </div>
-            </div>
-            <h3 className="text-xl font-bold text-gray-900 dark:text-white">{stats.totalPrograms.toLocaleString()}</h3>
-            <p className="text-xs text-gray-600 dark:text-gray-300">Programmes</p>
-          </div>
-        </div>
+export default async function AdminDashboard() {
+  const [stats, daily, topExercises, programs, recentUsers, recentWorkouts] = await Promise.all([
+    getDashboardStats(),
+    getDailyActivity(30),
+    getTopExercises(30),
+    getProgramEnrollmentCounts(),
+    getRecentUsers(),
+    getRecentWorkouts(),
+  ]);
 
-        <div className="group">
-          <div className="relative overflow-hidden rounded-2xl border border-gray-200 bg-gradient-to-br from-purple-50 to-violet-100 p-4 transition-all duration-200 ease-in-out hover:scale-[1.02] hover:border-purple-300 dark:border-gray-700 dark:from-purple-950/50 dark:to-violet-900/30 dark:hover:border-purple-600">
-            <div className="mb-3 flex items-center justify-between">
-              <div className="rounded-xl bg-purple-500 p-2">
-                <Image
-                  alt="Love mascot"
-                  className="h-8 w-8 transition-transform duration-200 group-hover:scale-110"
-                  height={32}
-                  src="/images/emojis/WorkoutCoolBiceps.png"
-                  width={32}
-                />
-              </div>
-            </div>
-            <h3 className="text-2xl font-bold text-gray-900 dark:text-white">{stats.totalExercises.toLocaleString()}</h3>
-            <p className="text-xs text-gray-600 dark:text-gray-300">Exercices</p>
-          </div>
-        </div>
-
-        {/* Growth Card */}
-        <div className="group">
-          <div className="relative overflow-hidden rounded-2xl border border-gray-200 bg-gradient-to-br from-cyan-50 to-blue-100 p-4 transition-all duration-200 ease-in-out hover:scale-[1.02] hover:border-cyan-300 dark:border-gray-700 dark:from-cyan-950/50 dark:to-blue-900/30 dark:hover:border-cyan-600">
-            <div className="mb-3 flex items-center justify-between">
-              <div className="rounded-xl bg-cyan-500 p-2">
-                <Image
-                  alt="Teeth mascot"
-                  className="h-8 w-8 transition-transform duration-200 group-hover:scale-110"
-                  height={32}
-                  src="/images/emojis/WorkoutCoolTeeths.png"
-                  width={32}
-                />
-              </div>
-            </div>
-            <h3 className="text-xl font-bold text-gray-900 dark:text-white">{stats.activeSubscriptions}</h3>
-            <p className="text-xs text-gray-600 dark:text-gray-300">Abonnés</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function DashboardStatsLoading() {
-  return (
-    <div className="grid gap-4 md:gap-6">
-      <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
-        <div className="col-span-2 md:col-span-2">
-          <div className="rounded-2xl border border-gray-200 p-6 dark:border-gray-700">
-            <Skeleton className="mb-4 h-6 w-24" />
-            <Skeleton className="mb-2 h-8 w-20" />
-            <Skeleton className="h-4 w-32" />
-          </div>
-        </div>
-        <div className="rounded-2xl border border-gray-200 p-4 dark:border-gray-700">
-          <Skeleton className="mb-3 h-6 w-full" />
-          <Skeleton className="mb-2 h-6 w-16" />
-          <Skeleton className="h-3 w-20" />
-        </div>
-        <div className="rounded-2xl border border-gray-200 p-4 dark:border-gray-700">
-          <Skeleton className="mb-3 h-6 w-full" />
-          <Skeleton className="mb-2 h-6 w-16" />
-          <Skeleton className="h-3 w-20" />
-        </div>
-      </div>
-      <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
-        {Array.from({ length: 3 }).map((_, i) => (
-          <div className="rounded-2xl border border-gray-200 p-4 dark:border-gray-700" key={i}>
-            <Skeleton className="mb-3 h-6 w-full" />
-            <Skeleton className="mb-2 h-6 w-12" />
-            <Skeleton className="h-3 w-16" />
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-export default function AdminDashboard() {
   return (
     <div className="space-y-6">
-      <div className="flex items-center space-x-4">
-        <div className="rounded-2xl bg-gradient-to-r from-blue-500 to-purple-600 p-3">
-          <Target className="h-6 w-6 text-white" />
-        </div>
-        <div>
-          <h1 className="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Dashboard Admin</h1>
-          <p className="text-gray-600 dark:text-gray-300">{SiteConfig.title} Admin</p>
-        </div>
+      <PageHeader description="Ce se întâmplă pe site: utilizatori, antrenamente, programe." title="Tablou de bord" />
+
+      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
+        <StatCard
+          hint={`+${stats.users.newWeek} în 7 zile · +${stats.users.newMonth} în 30 de zile`}
+          href="/admin/users"
+          icon={Users}
+          label="Utilizatori"
+          value={formatNumber(stats.users.total)}
+        />
+        <StatCard
+          hint={`${stats.users.activeMonth} în ultimele 30 de zile`}
+          icon={Activity}
+          label="Activi în 7 zile"
+          tone="green"
+          value={formatNumber(stats.users.activeWeek)}
+        />
+        <StatCard
+          hint={`${stats.workouts.week} în 7 zile · ${stats.workouts.month} în 30 de zile · ${stats.workouts.finished} terminate`}
+          icon={Dumbbell}
+          label="Antrenamente"
+          tone="purple"
+          value={formatNumber(stats.workouts.total)}
+        />
+        <StatCard
+          hint={`${stats.enrollments.active} în curs · ${stats.enrollments.completed} terminate`}
+          href="/admin/programs"
+          icon={CalendarCheck}
+          label="Înscrieri în programe"
+          tone="amber"
+          value={formatNumber(stats.enrollments.total)}
+        />
+        <StatCard
+          hint={`${stats.programs.DRAFT} ciorne · ${stats.programs.ARCHIVED} arhivate`}
+          href="/admin/programs"
+          icon={ListChecks}
+          label="Programe publicate"
+          tone="slate"
+          value={stats.programs.PUBLISHED}
+        />
+        <StatCard
+          hint={`${formatNumber(stats.exercises.withoutMedia)} fără imagine sau clip`}
+          href="/admin/exercises"
+          icon={Dumbbell}
+          label="Exerciții"
+          tone="rose"
+          value={formatNumber(stats.exercises.total)}
+        />
       </div>
 
-      <Suspense fallback={<DashboardStatsLoading />}>
-        <DashboardStats />
-      </Suspense>
+      <div className="grid gap-4 lg:grid-cols-2">
+        <Panel title="Antrenamente pe zi (ultimele 30 de zile)">
+          <DailyBars data={daily.map((point) => ({ label: dayLabel(point.day), value: point.workouts }))} />
+        </Panel>
+        <Panel title="Conturi noi pe zi (ultimele 30 de zile)">
+          <DailyBars color="bg-emerald-500" data={daily.map((point) => ({ label: dayLabel(point.day), value: point.signups }))} />
+        </Panel>
+      </div>
+
+      <div className="grid gap-4 lg:grid-cols-2">
+        <Panel
+          actions={
+            <Link className="text-xs text-blue-600 hover:underline" href="/admin/users">
+              Toți utilizatorii
+            </Link>
+          }
+          title="Conturi noi"
+        >
+          {recentUsers.length === 0 ? (
+            <EmptyState>Niciun cont încă.</EmptyState>
+          ) : (
+            <ul className="divide-y divide-gray-100 dark:divide-gray-800">
+              {recentUsers.map((user) => (
+                <li className="flex items-center justify-between gap-2 py-2 text-sm" key={user.id}>
+                  <Link className="min-w-0 hover:underline" href={`/admin/users/${user.id}`}>
+                    <div className="truncate font-medium text-gray-900 dark:text-white">{user.name || "(fără nume)"}</div>
+                    <div className="truncate text-xs text-gray-500">{user.email}</div>
+                  </Link>
+                  <span className="shrink-0 text-xs text-gray-500">{formatDate(user.createdAt)}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </Panel>
+
+        <Panel title="Ultimele antrenamente">
+          {recentWorkouts.length === 0 ? (
+            <EmptyState>Niciun antrenament încă.</EmptyState>
+          ) : (
+            <ul className="divide-y divide-gray-100 dark:divide-gray-800">
+              {recentWorkouts.map((workout) => (
+                <li className="flex items-center justify-between gap-2 py-2 text-sm" key={workout.id}>
+                  <Link className="min-w-0 hover:underline" href={`/admin/users/${workout.user.id}`}>
+                    <div className="truncate font-medium text-gray-900 dark:text-white">{workout.user.name || workout.user.email}</div>
+                    <div className="text-xs text-gray-500">
+                      {workout._count.exercises} exerciții · {formatDuration(workout.duration)}
+                      {!workout.endedAt && " · neterminat"}
+                    </div>
+                  </Link>
+                  <span className="shrink-0 text-xs text-gray-500">{formatDateTime(workout.startedAt)}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </Panel>
+      </div>
+
+      <div className="grid gap-4 lg:grid-cols-2">
+        <Panel title="Cele mai făcute exerciții (30 de zile)">
+          {topExercises.length === 0 ? (
+            <EmptyState>Niciun antrenament în ultimele 30 de zile.</EmptyState>
+          ) : (
+            <ol className="space-y-2 text-sm">
+              {topExercises.map((exercise, index) => (
+                <li className="flex justify-between gap-2" key={exercise.id ?? index}>
+                  <span className="truncate">
+                    {index + 1}. {exercise.nameRo ?? exercise.name}
+                  </span>
+                  <span className="shrink-0 font-semibold">{exercise.count}</span>
+                </li>
+              ))}
+            </ol>
+          )}
+        </Panel>
+
+        <Panel
+          actions={
+            <Link className="text-xs text-blue-600 hover:underline" href="/admin/programs">
+              Gestionează programele
+            </Link>
+          }
+          title="Programe și înscrieri"
+        >
+          {programs.length === 0 ? (
+            <EmptyState>Niciun program.</EmptyState>
+          ) : (
+            <ul className="space-y-2 text-sm">
+              {programs.map((program) => (
+                <li className="flex justify-between gap-2" key={program.id}>
+                  <span className="truncate">
+                    {program.titleEn} <span className="text-xs text-gray-500">({VISIBILITY_LABELS[program.visibility]})</span>
+                  </span>
+                  <span className="shrink-0 font-semibold">{program._count.enrollments}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </Panel>
+      </div>
+
+      <p className="text-xs text-gray-500">
+        <UserPlus className="mr-1 inline h-3 w-3" />
+        Zilele sunt calculate în ora României.
+      </p>
     </div>
   );
 }

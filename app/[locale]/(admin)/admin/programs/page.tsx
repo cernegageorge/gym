@@ -1,20 +1,21 @@
 import { Suspense } from "react";
 
+import { PageHeader } from "@/features/admin/shared/ui/admin-ui";
 import { ProgramsList } from "@/features/admin/programs/ui/programs-list";
 import { CreateProgramButton } from "@/features/admin/programs/ui/create-program-button";
+
+export const dynamic = "force-dynamic";
 
 export default function AdminPrograms() {
   return (
     <div className="space-y-6">
-      <div className="flex items-center justify-between">
-        <div>
-          <h1 className="text-3xl font-bold tracking-tight">Programs</h1>
-          <p className="text-muted-foreground">Create, edit, view and delete programs.</p>
-        </div>
-        <CreateProgramButton />
-      </div>
+      <PageHeader
+        actions={<CreateProgramButton />}
+        description="Creează, editează și publică programe. Un program apare pe site doar când starea lui e „Publicat”."
+        title="Programe"
+      />
 
-      <Suspense fallback={<div>Loading programs...</div>}>
+      <Suspense fallback={<div className="text-sm text-gray-500">Se încarcă programele…</div>}>
         <ProgramsList />
       </Suspense>
     </div>

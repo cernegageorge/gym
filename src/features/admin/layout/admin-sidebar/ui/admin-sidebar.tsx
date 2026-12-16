@@ -2,40 +2,12 @@
 
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { Users, LayoutDashboard, BarChart3, Settings } from "lucide-react";
 
 import version from "../../../../../../package.json";
+import { ADMIN_NAVIGATION, isActivePath } from "./admin-nav";
 
 import { cn } from "@/shared/lib/utils";
 import { SiteConfig } from "@/shared/config/site-config";
-
-
-const navigation = [
-  {
-    name: "Dashboard",
-    href: "/admin/dashboard",
-    icon: LayoutDashboard,
-    description: "Overview of the statistics.",
-  },
-  {
-    name: "Users",
-    href: "/admin/users",
-    icon: Users,
-    description: "Manage users.",
-  },
-  {
-    name: "Programs",
-    href: "/admin/programs",
-    icon: BarChart3,
-    description: "Manage programs.",
-  },
-  {
-    name: "Settings",
-    href: "/admin/settings",
-    icon: Settings,
-    description: "Configuration of the system.",
-  },
-];
 
 export const AdminSidebar = () => {
   const pathname = usePathname();
@@ -45,11 +17,11 @@ export const AdminSidebar = () => {
       <div className="flex flex-1 flex-col pt-6">
         <nav className="flex-1 space-y-2 px-4">
           <div className="mb-6">
-            <h2 className="px-3 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Navigation</h2>
+            <h2 className="px-3 text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400">Meniu</h2>
           </div>
 
-          {navigation.map((item) => {
-            const isActive = pathname === item.href || pathname.startsWith(item.href + "/");
+          {ADMIN_NAVIGATION.map((item) => {
+            const isActive = isActivePath(pathname, item.href);
             const Icon = item.icon;
 
             return (
@@ -84,7 +56,7 @@ export const AdminSidebar = () => {
         <div className="border-t border-gray-200 p-4 dark:border-gray-700">
           <div className="text-xs text-gray-500 dark:text-gray-400">
             <p>{SiteConfig.title} Admin</p>
-            <p className="mt-1">Version {version.version}</p>
+            <p className="mt-1">Versiunea {version.version}</p>
           </div>
         </div>
       </div>

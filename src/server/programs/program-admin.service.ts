@@ -42,7 +42,7 @@ export interface ProgramInput extends LocalizedTexts {
   emoji?: string;
 }
 
-const PROGRAM_NAME_TAKEN = "Un programme avec ce nom existe déjà dans une des langues";
+const PROGRAM_NAME_TAKEN = "Există deja un program cu acest nume.";
 
 function programSlugs(data: LocalizedTexts): repo.ProgramSlugs {
   return {
@@ -110,11 +110,11 @@ export async function deleteProgram(programId: string) {
   const program = await repo.findProgramWithEnrollmentFlag(programId);
 
   if (!program) {
-    throw new ServerError("NOT_FOUND", "Program not found");
+    throw new ServerError("NOT_FOUND", "Programul nu a fost găsit.");
   }
 
   if (program.hasEnrollments) {
-    throw new ServerError("BAD_REQUEST", "Cannot delete program with active enrollments");
+    throw new ServerError("BAD_REQUEST", "Programul nu se poate șterge: are utilizatori înscriși. Arhivează-l doar după ce nu mai e nimeni înscris.");
   }
 
   await repo.deleteProgram(programId);
@@ -124,11 +124,11 @@ export async function setProgramVisibility(programId: string, visibility: Progra
   const program = await repo.findProgramWithEnrollmentFlag(programId);
 
   if (!program) {
-    throw new ServerError("NOT_FOUND", "Program not found");
+    throw new ServerError("NOT_FOUND", "Programul nu a fost găsit.");
   }
 
   if (visibility === ProgramVisibility.ARCHIVED && program.hasEnrollments) {
-    throw new ServerError("BAD_REQUEST", "Cannot archive a program with active enrollments");
+    throw new ServerError("BAD_REQUEST", "Programul nu se poate arhiva: are utilizatori înscriși.");
   }
 
   return repo.updateProgramVisibility(programId, visibility);
@@ -189,7 +189,7 @@ function weekFields(data: WeekInput) {
 
 export async function addWeek(data: WeekInput & { programId: string; weekNumber: number }) {
   if (await repo.findWeek(data.programId, data.weekNumber)) {
-    throw new ServerError("BAD_REQUEST", `La semaine ${data.weekNumber} existe déjà`);
+    throw new ServerError("BAD_REQUEST", `Săptămâna ${data.weekNumber} există deja.`);
   }
 
   return repo.createWeek({ programId: data.programId, weekNumber: data.weekNumber, ...weekFields(data) });
@@ -235,7 +235,7 @@ function sessionFields(data: SessionInput) {
 
 export async function addSession(data: SessionInput & { weekId: string; sessionNumber: number }) {
   if (await repo.findSessionInWeek(data.weekId, data.sessionNumber)) {
-    throw new ServerError("BAD_REQUEST", `La séance ${data.sessionNumber} existe déjà dans cette semaine`);
+    throw new ServerError("BAD_REQUEST", `Sesiunea ${data.sessionNumber} există deja în această săptămână.`);
   }
 
   return repo.createSession({ weekId: data.weekId, sessionNumber: data.sessionNumber, ...sessionFields(data) });
@@ -246,7 +246,7 @@ export async function updateSession(data: SessionInput & { sessionId: string }) 
   const current = await repo.findSessionWeekId(data.sessionId);
 
   if (!current) {
-    throw new ServerError("NOT_FOUND", "SESSION_NOT_FOUND");
+    throw new ServerError("NOT_FOUND", "Sesiunea nu a fost găsită.");
   }
 
   const uniqueSlug = async (baseSlug: string, field: keyof repo.ProgramSlugs) => {
@@ -300,7 +300,7 @@ export async function addExerciseToSession(data: {
   suggestedSets: SuggestedSetInput[];
 }) {
   if (await repo.findSessionExerciseAt(data.sessionId, data.order)) {
-    throw new ServerError("BAD_REQUEST", `Un exercice existe déjà à la position ${data.order}`);
+    throw new ServerError("BAD_REQUEST", `Există deja un exercițiu pe poziția ${data.order}.`);
   }
 
   return repo.createSessionExercise({

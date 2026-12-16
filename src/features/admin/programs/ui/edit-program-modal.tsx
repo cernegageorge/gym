@@ -6,26 +6,19 @@ import { X, Plus, Trash2 } from "lucide-react";
 import { useI18n } from "locales/client";
 import { ProgramLevel, ExerciseAttributeValueEnum } from "@prisma/client";
 
+import { descriptionInAllLanguages, romanianText, titleInAllLanguages } from "../lib/romanian-text";
+import { PROGRAM_EQUIPMENT_VALUES, PROGRAM_LEVELS, PROGRAM_TYPE_VALUES } from "../lib/program-options";
 import { updateProgram } from "../actions/update-program.action";
 
-import { allEquipmentValues, getEquipmentTranslation } from "@/shared/lib/workout-session/equipments";
-
+import { getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
 
 interface EditProgramModalProps {
   program: {
     id: string;
     title: string;
     titleEn: string;
-    titleEs: string;
-    titlePt: string;
-    titleRu: string;
-    titleZhCn: string;
     description: string;
     descriptionEn: string;
-    descriptionEs: string;
-    descriptionPt: string;
-    descriptionRu: string;
-    descriptionZhCn: string;
     category: string;
     image: string;
     level: ProgramLevel;
@@ -49,20 +42,9 @@ interface EditProgramModalProps {
 export function EditProgramModal({ program, open, onOpenChange }: EditProgramModalProps) {
   const router = useRouter();
   const t = useI18n();
-  const [activeTab, setActiveTab] = useState("fr");
   const [formData, setFormData] = useState({
-    title: program.title,
-    titleEn: program.titleEn,
-    titleEs: program.titleEs,
-    titlePt: program.titlePt,
-    titleRu: program.titleRu,
-    titleZhCn: program.titleZhCn,
-    description: program.description,
-    descriptionEn: program.descriptionEn,
-    descriptionEs: program.descriptionEs,
-    descriptionPt: program.descriptionPt,
-    descriptionRu: program.descriptionRu,
-    descriptionZhCn: program.descriptionZhCn,
+    title: romanianText({ en: program.titleEn, base: program.title }),
+    description: romanianText({ en: program.descriptionEn, base: program.description }),
     category: program.category,
     image: program.image,
     level: program.level,
@@ -79,20 +61,22 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
   const handleSave = async () => {
     setIsSaving(true);
     try {
-      await updateProgram(program.id, formData);
-      setActiveTab("fr");
+      await updateProgram(program.id, {
+        ...formData,
+        ...titleInAllLanguages(formData.title),
+        ...descriptionInAllLanguages(formData.description),
+      });
       onOpenChange(false);
       router.refresh();
     } catch (error) {
       console.error("Error saving program:", error);
-      alert(error instanceof Error ? error.message : "Erreur lors de la sauvegarde");
+      alert(error instanceof Error ? error.message : "Programul nu a putut fi salvat");
     } finally {
       setIsSaving(false);
     }
   };
 
   const handleClose = () => {
-    setActiveTab("fr");
     onOpenChange(false);
   };
 
@@ -125,214 +109,44 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
     <div className="modal modal-open modal-middle !mt-0">
       <div className="modal-box max-w-4xl overflow-y-auto">
         <div className="flex items-center justify-between mb-6">
-          <h3 className="font-bold text-lg">Éditer le programme</h3>
+          <h3 className="font-bold text-lg">Editează programul</h3>
           <button className="btn btn-sm btn-circle btn-ghost" onClick={handleClose}>
             <X className="h-4 w-4" />
           </button>
         </div>
 
         <div className="space-y-6">
-          {/* Language Tabs */}
-          <div className="tabs tabs-boxed">
-            <button className={`tab ${activeTab === "fr" ? "tab-active" : ""}`} onClick={() => setActiveTab("fr")} type="button">
-              🇫🇷 FR
-            </button>
-            <button className={`tab ${activeTab === "en" ? "tab-active" : ""}`} onClick={() => setActiveTab("en")} type="button">
-              🇺🇸 EN
-            </button>
-            <button className={`tab ${activeTab === "es" ? "tab-active" : ""}`} onClick={() => setActiveTab("es")} type="button">
-              🇪🇸 ES
-            </button>
-            <button className={`tab ${activeTab === "pt" ? "tab-active" : ""}`} onClick={() => setActiveTab("pt")} type="button">
-              🇵🇹 PT
-            </button>
-            <button className={`tab ${activeTab === "ru" ? "tab-active" : ""}`} onClick={() => setActiveTab("ru")} type="button">
-              🇷🇺 RU
-            </button>
-            <button className={`tab ${activeTab === "zh" ? "tab-active" : ""}`} onClick={() => setActiveTab("zh")} type="button">
-              🇨🇳 ZH
-            </button>
+          <div className="space-y-4">
+            <div>
+              <label className="label">
+                <span className="label-text">Titlu</span>
+              </label>
+              <input
+                className="input input-bordered w-full"
+                disabled={isSaving}
+                onChange={(e) => setFormData({ ...formData, title: e.target.value })}
+                type="text"
+                value={formData.title}
+              />
+            </div>
+            <div>
+              <label className="label">
+                <span className="label-text">Descriere</span>
+              </label>
+              <textarea
+                className="textarea textarea-bordered w-full h-24"
+                disabled={isSaving}
+                onChange={(e) => setFormData({ ...formData, description: e.target.value })}
+                value={formData.description}
+              />
+            </div>
           </div>
 
-          {/* French Fields */}
-          {activeTab === "fr" && (
-            <div className="space-y-4">
-              <div>
-                <label className="label">
-                  <span className="label-text">Titre (Français)</span>
-                </label>
-                <input
-                  className="input input-bordered w-full"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, title: e.target.value })}
-                  type="text"
-                  value={formData.title}
-                />
-              </div>
-              <div>
-                <label className="label">
-                  <span className="label-text">Description (Français)</span>
-                </label>
-                <textarea
-                  className="textarea textarea-bordered w-full h-24"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-                  value={formData.description}
-                />
-              </div>
-            </div>
-          )}
-
-          {/* English Fields */}
-          {activeTab === "en" && (
-            <div className="space-y-4">
-              <div>
-                <label className="label">
-                  <span className="label-text">Title (English)</span>
-                </label>
-                <input
-                  className="input input-bordered w-full"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, titleEn: e.target.value })}
-                  type="text"
-                  value={formData.titleEn}
-                />
-              </div>
-              <div>
-                <label className="label">
-                  <span className="label-text">Description (English)</span>
-                </label>
-                <textarea
-                  className="textarea textarea-bordered w-full h-24"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, descriptionEn: e.target.value })}
-                  value={formData.descriptionEn}
-                />
-              </div>
-            </div>
-          )}
-
-          {/* Spanish Fields */}
-          {activeTab === "es" && (
-            <div className="space-y-4">
-              <div>
-                <label className="label">
-                  <span className="label-text">Título (Español)</span>
-                </label>
-                <input
-                  className="input input-bordered w-full"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, titleEs: e.target.value })}
-                  type="text"
-                  value={formData.titleEs}
-                />
-              </div>
-              <div>
-                <label className="label">
-                  <span className="label-text">Descripción (Español)</span>
-                </label>
-                <textarea
-                  className="textarea textarea-bordered w-full h-24"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, descriptionEs: e.target.value })}
-                  value={formData.descriptionEs}
-                />
-              </div>
-            </div>
-          )}
-
-          {/* Portuguese Fields */}
-          {activeTab === "pt" && (
-            <div className="space-y-4">
-              <div>
-                <label className="label">
-                  <span className="label-text">Título (Português)</span>
-                </label>
-                <input
-                  className="input input-bordered w-full"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, titlePt: e.target.value })}
-                  type="text"
-                  value={formData.titlePt}
-                />
-              </div>
-              <div>
-                <label className="label">
-                  <span className="label-text">Descrição (Português)</span>
-                </label>
-                <textarea
-                  className="textarea textarea-bordered w-full h-24"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, descriptionPt: e.target.value })}
-                  value={formData.descriptionPt}
-                />
-              </div>
-            </div>
-          )}
-
-          {/* Russian Fields */}
-          {activeTab === "ru" && (
-            <div className="space-y-4">
-              <div>
-                <label className="label">
-                  <span className="label-text">Название (Русский)</span>
-                </label>
-                <input
-                  className="input input-bordered w-full"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, titleRu: e.target.value })}
-                  type="text"
-                  value={formData.titleRu}
-                />
-              </div>
-              <div>
-                <label className="label">
-                  <span className="label-text">Описание (Русский)</span>
-                </label>
-                <textarea
-                  className="textarea textarea-bordered w-full h-24"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, descriptionRu: e.target.value })}
-                  value={formData.descriptionRu}
-                />
-              </div>
-            </div>
-          )}
-
-          {/* Chinese Fields */}
-          {activeTab === "zh" && (
-            <div className="space-y-4">
-              <div>
-                <label className="label">
-                  <span className="label-text">标题 (中文)</span>
-                </label>
-                <input
-                  className="input input-bordered w-full"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, titleZhCn: e.target.value })}
-                  type="text"
-                  value={formData.titleZhCn}
-                />
-              </div>
-              <div>
-                <label className="label">
-                  <span className="label-text">描述 (中文)</span>
-                </label>
-                <textarea
-                  className="textarea textarea-bordered w-full h-24"
-                  disabled={isSaving}
-                  onChange={(e) => setFormData({ ...formData, descriptionZhCn: e.target.value })}
-                  value={formData.descriptionZhCn}
-                />
-              </div>
-            </div>
-          )}
-
-          {/* Image et emoji */}
+          {/* Imagine */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label className="label">
-                <span className="label-text">Image URL</span>
+                <span className="label-text">Adresa imaginii</span>
               </label>
               <input
                 className="input input-bordered w-full"
@@ -344,11 +158,11 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
             </div>
           </div>
 
-          {/* Métadonnées */}
+          {/* Date generale */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div>
               <label className="label">
-                <span className="label-text">Catégorie</span>
+                <span className="label-text">Categorie</span>
               </label>
               <input
                 className="input input-bordered w-full"
@@ -360,7 +174,7 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
             </div>
             <div>
               <label className="label">
-                <span className="label-text">Niveau</span>
+                <span className="label-text">Nivel</span>
               </label>
               <select
                 className="select select-bordered w-full"
@@ -368,9 +182,11 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
                 onChange={(e) => setFormData({ ...formData, level: e.target.value as ProgramLevel })}
                 value={formData.level}
               >
-                <option value="BEGINNER">Débutant</option>
-                <option value="INTERMEDIATE">Intermédiaire</option>
-                <option value="ADVANCED">Avancé</option>
+                {PROGRAM_LEVELS.map((level) => (
+                  <option key={level.value} value={level.value}>
+                    {level.label}
+                  </option>
+                ))}
               </select>
             </div>
             <div>
@@ -383,20 +199,20 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
                 onChange={(e) => setFormData({ ...formData, type: e.target.value as ExerciseAttributeValueEnum })}
                 value={formData.type}
               >
-                <option value="BODYWEIGHT">Poids du corps</option>
-                <option value="DUMBBELL">Haltères</option>
-                <option value="BARBELL">Barre</option>
-                <option value="KETTLEBELLS">Kettlebells</option>
-                <option value="RESISTANCE_BAND">Élastiques</option>
+                {PROGRAM_TYPE_VALUES.map((value) => (
+                  <option key={value} value={value}>
+                    {getAttributeValueLabel(value, t)}
+                  </option>
+                ))}
               </select>
             </div>
           </div>
 
-          {/* Paramètres du programme */}
+          {/* Setările programului */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div>
               <label className="label">
-                <span className="label-text">Durée (semaines)</span>
+                <span className="label-text">Durată (săptămâni)</span>
               </label>
               <input
                 className="input input-bordered w-full"
@@ -409,7 +225,7 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
             </div>
             <div>
               <label className="label">
-                <span className="label-text">Séances/semaine</span>
+                <span className="label-text">Sesiuni/săptămână</span>
               </label>
               <input
                 className="input input-bordered w-full"
@@ -422,7 +238,7 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
             </div>
             <div>
               <label className="label">
-                <span className="label-text">Durée séance (min)</span>
+                <span className="label-text">Durată sesiune (min)</span>
               </label>
               <input
                 className="input input-bordered w-full"
@@ -435,27 +251,24 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
             </div>
           </div>
 
-          {/* Équipement */}
+          {/* Echipament */}
           <div>
             <label className="label">
-              <span className="label-text">Équipement requis</span>
+              <span className="label-text">Echipament necesar</span>
             </label>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
-              {allEquipmentValues.map((equipment) => {
-                const translation = getEquipmentTranslation(equipment, t);
-                return (
-                  <label className="label cursor-pointer justify-start gap-2" key={equipment}>
-                    <input
-                      checked={formData.equipment.includes(equipment)}
-                      className="checkbox checkbox-sm"
-                      disabled={isSaving}
-                      onChange={() => handleEquipmentChange(equipment)}
-                      type="checkbox"
-                    />
-                    <span className="label-text text-sm">{translation.label}</span>
-                  </label>
-                );
-              })}
+              {PROGRAM_EQUIPMENT_VALUES.map((equipment) => (
+                <label className="label cursor-pointer justify-start gap-2" key={equipment}>
+                  <input
+                    checked={formData.equipment.includes(equipment)}
+                    className="checkbox checkbox-sm"
+                    disabled={isSaving}
+                    onChange={() => handleEquipmentChange(equipment)}
+                    type="checkbox"
+                  />
+                  <span className="label-text text-sm">{getAttributeValueLabel(equipment, t)}</span>
+                </label>
+              ))}
             </div>
           </div>
 
@@ -469,43 +282,43 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
                 onChange={(e) => setFormData({ ...formData, isPremium: e.target.checked })}
                 type="checkbox"
               />
-              <span className="label-text">Programme Premium</span>
+              <span className="label-text">Program Premium</span>
             </label>
           </div>
 
-          {/* Coachs */}
+          {/* Antrenori */}
           <div>
             <div className="flex items-center justify-between mb-4">
               <label className="label">
-                <span className="label-text font-medium">Coachs du programme</span>
+                <span className="label-text font-medium">Antrenorii programului</span>
               </label>
               <button className="btn btn-sm btn-primary" disabled={isSaving} onClick={addCoach} type="button">
                 <Plus className="h-4 w-4 mr-1" />
-                Ajouter
+                Adaugă
               </button>
             </div>
             <div className="space-y-4">
               {formData.coaches.length === 0 ? (
-                <p className="text-base-content/60 text-center py-8">Aucun coach ajouté. Cliquez sur &quot;Ajouter&quot; pour commencer.</p>
+                <p className="text-base-content/60 text-center py-8">x</p>
               ) : (
                 formData.coaches.map((coach, index) => (
                   <div className="flex gap-4 items-end" key={index}>
                     <div className="flex-1 form-control">
                       <label className="label" htmlFor={`coach-name-${index}`}>
-                        <span className="label-text">Nom</span>
+                        <span className="label-text">Nume</span>
                       </label>
                       <input
                         className="input input-bordered"
                         disabled={isSaving}
                         id={`coach-name-${index}`}
                         onChange={(e) => updateCoach(index, "name", e.target.value)}
-                        placeholder="Nom du coach"
+                        placeholder="Numele antrenorului"
                         value={coach.name}
                       />
                     </div>
                     <div className="flex-1 form-control">
                       <label className="label" htmlFor={`coach-image-${index}`}>
-                        <span className="label-text">URL de l&apos;image</span>
+                        <span className="label-text">Adresa imaginii</span>
                       </label>
                       <input
                         className="input input-bordered"
@@ -528,16 +341,16 @@ export function EditProgramModal({ program, open, onOpenChange }: EditProgramMod
 
         <div className="modal-action">
           <button className="btn btn-ghost" disabled={isSaving} onClick={handleClose}>
-            Annuler
+            Anulează
           </button>
           <button className="btn btn-primary" disabled={isSaving} onClick={handleSave}>
             {isSaving ? (
               <>
                 <span className="loading loading-spinner loading-sm"></span>
-                Sauvegarde...
+                Se salvează...
               </>
             ) : (
-              "Sauvegarder"
+              "Salvează"
             )}
           </button>
         </div>

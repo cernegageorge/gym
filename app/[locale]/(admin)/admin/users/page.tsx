@@ -1,55 +1,123 @@
-import { redirect } from "next/navigation";
+import Link from "next/link";
 import { UserRole } from "@prisma/client";
 
-import { UsersTable } from "@/features/admin/users/list/ui/users-table";
-import { getUsersAction } from "@/entities/user/model/get-users.actions";
-import { serverRequiredUser } from "@/entities/user/model/get-server-session-user";
+import { listUsers, type AdminUserSort } from "@/server/admin/admin-users.repository";
+import { EmptyState, PageHeader, Pagination, pageFrom } from "@/features/admin/shared/ui/admin-ui";
+import { formatDate, formatRelative } from "@/features/admin/shared/lib/format";
 
-export default async function AdminUsersPage() {
-  try {
-    const user = await serverRequiredUser();
+export const dynamic = "force-dynamic";
 
-    if (user.role !== UserRole.admin) {
-      redirect("/");
-    }
+const PAGE_SIZE = 25;
+const SORTS: Record<AdminUserSort, string> = {
+  newest: "Cele mai noi conturi",
+  oldest: "Cele mai vechi conturi",
+  name: "Nume (A–Z)",
+  workouts: "Cele mai multe antrenamente",
+};
 
-    // Call the action with proper error handling
-    const result = await getUsersAction({
-      page: 1,
-      limit: 10,
-    });
+interface AdminUsersPageProps {
+  searchParams: Promise<{ q?: string; role?: string; sort?: string; page?: string }>;
+}
 
-    // Check if the action was successful
-    if (!result || !result.data) {
-      throw new Error("Impossible de charger les utilisateurs");
-    }
+export default async function AdminUsersPage({ searchParams }: AdminUsersPageProps) {
+  const params = await searchParams;
+  const sort = (params.sort && params.sort in SORTS ? params.sort : "newest") as AdminUserSort;
+  const role = params.role === UserRole.admin || params.role === UserRole.user ? params.role : undefined;
+  const page = pageFrom(params.page);
 
-    return (
-      <div className="space-y-6">
-        <div>
-          <h1 className="text-3xl font-bold tracking-tight">Utilisateurs</h1>
-          <p className="text-muted-foreground">Gestion et administration des comptes utilisateurs</p>
+  const { total, users } = await listUsers({ search: params.q, role, sort, page, pageSize: PAGE_SIZE });
+
+  const filters = { q: params.q, role, sort: sort === "newest" ? undefined : sort };
+  const exportQuery = new URLSearchParams(Object.entries({ q: params.q, role }).filter(([, v]) => v) as [string, string][]).toString();
+
+  return (
+    <div className="space-y-6">
+      <PageHeader
+        actions={
+          <a className="btn btn-sm" href={`/api/admin/users/export${exportQuery ? `?${exportQuery}` : ""}`}>
+            Exportă CSV
+          </a>
+        }
+        description="Toate conturile, cu antrenamentele și programele lor. Apasă pe un utilizator ca să-i vezi istoricul."
+        title="Utilizatori"
+      />
+
+      <form className="flex flex-wrap items-end gap-2" method="get">
+        <label className="form-control min-w-[220px] flex-1">
+          <span className="label-text mb-1 text-xs">Caută după nume sau email</span>
+          <input className="input input-sm input-bordered" defaultValue={params.q} name="q" placeholder="ex. maria@" />
+        </label>
+        <label className="form-control">
+          <span className="label-text mb-1 text-xs">Rol</span>
+          <select className="select select-sm select-bordered" defaultValue={role ?? ""} name="role">
+            <option value="">Toți</option>
+            <option value={UserRole.user}>Utilizatori</option>
+            <option value={UserRole.admin}>Administratori</option>
+          </select>
+        </label>
+        <label className="form-control">
+          <span className="label-text mb-1 text-xs">Ordine</span>
+          <select className="select select-sm select-bordered" defaultValue={sort} name="sort">
+            {Object.entries(SORTS).map(([value, label]) => (
+              <option key={value} value={value}>
+                {label}
+              </option>
+            ))}
+          </select>
+        </label>
+        <button className="btn btn-sm btn-primary" type="submit">
+          Filtrează
+        </button>
+        {(params.q || role || params.sort) && (
+          <Link className="btn btn-sm btn-ghost" href="/admin/users">
+            Șterge filtrele
+          </Link>
+        )}
+      </form>
+
+      {users.length === 0 ? (
+        <EmptyState>Niciun utilizator nu se potrivește.</EmptyState>
+      ) : (
+        <div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700">
+          <table className="table table-sm">
+            <thead>
+              <tr>
+                <th>Utilizator</th>
+                <th>Cont creat</th>
+                <th className="text-right">Antrenamente</th>
+                <th>Ultimul antrenament</th>
+                <th className="text-right">Programe</th>
+                <th>Stare</th>
+              </tr>
+            </thead>
+            <tbody>
+              {users.map((user) => (
+                <tr className="hover" key={user.id}>
+                  <td>
+                    <Link className="block hover:underline" href={`/admin/users/${user.id}`}>
+                      <div className="font-medium">{user.name || "(fără nume)"}</div>
+                      <div className="text-xs text-gray-500">{user.email}</div>
+                    </Link>
+                  </td>
+                  <td className="whitespace-nowrap">{formatDate(user.createdAt)}</td>
+                  <td className="text-right font-semibold">{user._count.WorkoutSession}</td>
+                  <td className="whitespace-nowrap">{formatRelative(user.lastWorkoutAt)}</td>
+                  <td className="text-right">{user._count.programEnrollments}</td>
+                  <td>
+                    <div className="flex flex-wrap gap-1">
+                      {user.role === UserRole.admin && <span className="badge badge-sm badge-primary">admin</span>}
+                      {user.banned && <span className="badge badge-sm badge-error">blocat</span>}
+                      {!user.emailVerified && <span className="badge badge-sm badge-ghost">email neconfirmat</span>}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
-        <UsersTable initialUsers={result} />
-      </div>
-    );
-  } catch (error) {
-    console.error("Error in admin users page:", error);
+      )}
 
-    return (
-      <div className="space-y-6">
-        <div>
-          <h1 className="text-3xl font-bold tracking-tight">Utilisateurs</h1>
-          <p className="text-muted-foreground">Gestion et administration des comptes utilisateurs</p>
-        </div>
-        <div className="rounded-lg border border-red-200 bg-red-50 p-6 dark:border-red-800 dark:bg-red-950">
-          <h2 className="text-lg font-semibold text-red-800 dark:text-red-200">Erreur de chargement</h2>
-          <p className="mt-2 text-sm text-red-700 dark:text-red-300">
-            Impossible de charger la liste des utilisateurs. Veuillez réessayer plus tard.
-          </p>
-          <p className="mt-1 text-xs text-red-600 dark:text-red-400">{error instanceof Error ? error.message : "Erreur inconnue"}</p>
-        </div>
-      </div>
-    );
-  }
+      <Pagination basePath="/admin/users" page={page} pageSize={PAGE_SIZE} params={filters} total={total} />
+    </div>
+  );
 }

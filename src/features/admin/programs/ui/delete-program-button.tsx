@@ -24,7 +24,7 @@ export function DeleteProgramButton({ programId, programTitle }: DeleteProgramBu
       router.refresh();
     } catch (error) {
       console.error("Error deleting program:", error);
-      alert(error instanceof Error ? error.message : "Erreur lors de la suppression");
+      alert(error instanceof Error ? error.message : "Programul nu a putut fi șters");
     } finally {
       setIsDeleting(false);
     }
@@ -39,11 +39,9 @@ export function DeleteProgramButton({ programId, programTitle }: DeleteProgramBu
       {isModalOpen && (
         <div className="modal modal-open">
           <div className="modal-box">
-            <h3 className="font-bold text-lg">Confirmer la suppression</h3>
+            <h3 className="font-bold text-lg">Confirmă ștergerea</h3>
             <p className="py-4">
-              Êtes-vous sûr de vouloir supprimer le programme <strong>{programTitle}</strong> ? Cette action est irréversible. Au bout de 30
-              jours, tu ne pourras plus accéder à ton compte, ni à tes données. Tu devras créer un nouveau compte si tu veux continuer à
-              utiliser l&apos;application.
+              Sigur vrei să ștergi programul <strong>{programTitle}</strong>? Acțiunea nu poate fi anulată.
             </p>
             {/* Warning if program has enrollments */}
             <div className="alert alert-warning">
@@ -55,20 +53,20 @@ export function DeleteProgramButton({ programId, programTitle }: DeleteProgramBu
                   strokeWidth="2"
                 />
               </svg>
-              <span>Cette action supprimera toutes les semaines, séances et exercices associés.</span>
+              <span>Se șterg și toate săptămânile, sesiunile și exercițiile programului.</span>
             </div>
             <div className="modal-action">
               <button className="btn btn-outline" disabled={isDeleting} onClick={() => setIsModalOpen(false)}>
-                Annuler
+                Anulează
               </button>
               <button className="btn btn-error" disabled={isDeleting} onClick={handleDelete}>
                 {isDeleting ? (
                   <>
                     <span className="loading loading-spinner loading-sm"></span>
-                    Suppression...
+                    Se șterge...
                   </>
                 ) : (
-                  "Supprimer"
+                  "Șterge"
                 )}
               </button>
             </div>

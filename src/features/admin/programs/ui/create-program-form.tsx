@@ -4,42 +4,37 @@ import { z } from "zod";
 import { useForm } from "react-hook-form";
 import { useState } from "react";
 import { Plus, Trash2 } from "lucide-react";
+import { useI18n } from "locales/client";
 import { ProgramLevel, ExerciseAttributeValueEnum } from "@prisma/client";
 import { zodResolver } from "@hookform/resolvers/zod";
 
+import { descriptionInAllLanguages, titleInAllLanguages } from "../lib/romanian-text";
+import { PROGRAM_EQUIPMENT_VALUES, PROGRAM_LEVELS, PROGRAM_TYPE_VALUES } from "../lib/program-options";
 import { createProgram } from "../actions/create-program.action";
 
+import { getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
+
 const programSchema = z.object({
-  // Step 1: Basic info
-  title: z.string().min(1, "Le titre est requis"),
-  titleEn: z.string().min(1, "Le titre en anglais est requis"),
-  titleEs: z.string().min(1, "Le titre en espagnol est requis"),
-  titlePt: z.string().min(1, "Le titre en portugais est requis"),
-  titleRu: z.string().min(1, "Le titre en russe est requis"),
-  titleZhCn: z.string().min(1, "Le titre en chinois est requis"),
-  description: z.string().min(1, "La description est requise"),
-  descriptionEn: z.string().min(1, "La description en anglais est requise"),
-  descriptionEs: z.string().min(1, "La description en espagnol est requise"),
-  descriptionPt: z.string().min(1, "La description en portugais est requise"),
-  descriptionRu: z.string().min(1, "La description en russe est requise"),
-  descriptionZhCn: z.string().min(1, "La description en chinois est requise"),
-  category: z.string().min(1, "La catégorie est requise"),
-  image: z.string().url("URL d'image invalide"),
+  // Pasul 1: informații generale
+  title: z.string().min(1, "Titlul este obligatoriu"),
+  description: z.string().min(1, "Descrierea este obligatorie"),
+  category: z.string().min(1, "Categoria este obligatorie"),
+  image: z.string().url("Adresa imaginii nu este validă"),
   level: z.nativeEnum(ProgramLevel),
   type: z.nativeEnum(ExerciseAttributeValueEnum),
 
-  // Step 2: Configuration
-  durationWeeks: z.number().min(1, "Au moins 1 semaine"),
-  sessionsPerWeek: z.number().min(1, "Au moins 1 séance par semaine"),
-  sessionDurationMin: z.number().min(5, "Au moins 5 minutes"),
+  // Pasul 2: configurare
+  durationWeeks: z.number().min(1, "Cel puțin o săptămână"),
+  sessionsPerWeek: z.number().min(1, "Cel puțin o sesiune pe săptămână"),
+  sessionDurationMin: z.number().min(5, "Cel puțin 5 minute"),
   equipment: z.array(z.nativeEnum(ExerciseAttributeValueEnum)),
   isPremium: z.boolean(),
 
-  // Step 3: Coaches
+  // Pasul 3: antrenori
   coaches: z.array(
     z.object({
-      name: z.string().min(1, "Le nom est requis"),
-      image: z.string().url("URL d'image invalide"),
+      name: z.string().min(1, "Numele este obligatoriu"),
+      image: z.string().url("Adresa imaginii nu este validă"),
       order: z.number(),
     }),
   ),
@@ -54,29 +49,11 @@ interface CreateProgramFormProps {
   onCancel: () => void;
 }
 
-const EQUIPMENT_OPTIONS = [
-  { value: ExerciseAttributeValueEnum.BODY_ONLY, label: "Poids du corps" },
-  { value: ExerciseAttributeValueEnum.DUMBBELL, label: "Haltères" },
-  { value: ExerciseAttributeValueEnum.BARBELL, label: "Barre" },
-  { value: ExerciseAttributeValueEnum.KETTLEBELLS, label: "Kettlebells" },
-  { value: ExerciseAttributeValueEnum.BANDS, label: "Élastiques" },
-  { value: ExerciseAttributeValueEnum.MACHINE, label: "Machines" },
-  { value: ExerciseAttributeValueEnum.CABLE, label: "Câbles" },
-];
-
-const TYPE_OPTIONS = [
-  { value: ExerciseAttributeValueEnum.STRENGTH, label: "Musculation" },
-  { value: ExerciseAttributeValueEnum.CARDIO, label: "Cardio" },
-  { value: ExerciseAttributeValueEnum.BODYWEIGHT, label: "Poids du corps" },
-  { value: ExerciseAttributeValueEnum.STRETCHING, label: "Étirements" },
-  { value: ExerciseAttributeValueEnum.CALISTHENIC, label: "Callisthénie" },
-];
-
 export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCancel }: CreateProgramFormProps) {
+  const t = useI18n();
   const [isLoading, setIsLoading] = useState(false);
   const [selectedEquipment, setSelectedEquipment] = useState<ExerciseAttributeValueEnum[]>([]);
-  const [activeTab, setActiveTab] = useState("fr");
-
+  
   const {
     register,
     handleSubmit,
@@ -95,17 +72,9 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
       equipment: [],
       coaches: [],
       title: "",
-      titleEn: "",
-      titleEs: "",
-      titlePt: "",
-      titleRu: "",
-      titleZhCn: "",
       description: "",
-      descriptionEn: "",
-      descriptionEs: "",
-      descriptionPt: "",
-      descriptionRu: "",
-      descriptionZhCn: "",
+      category: "",
+      image: "",
     },
   });
 
@@ -138,11 +107,11 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
 
     setIsLoading(true);
     try {
-      await createProgram(data);
+      await createProgram({ ...data, ...titleInAllLanguages(data.title), ...descriptionInAllLanguages(data.description) });
       onSuccess();
     } catch (error) {
       console.error("Error creating program:", error);
-      alert("Erreur lors de la création du programme");
+      alert("Programul nu a putut fi creat");
     } finally {
       setIsLoading(false);
     }
@@ -151,162 +120,34 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
   const renderStep1 = () => (
     <div className="card bg-base-100 shadow-xl">
       <div className="card-body">
-        <h2 className="card-title">Informations générales</h2>
-        
-        {/* Language Tabs */}
-        <div className="tabs tabs-boxed mb-6">
-          <button className={`tab ${activeTab === "fr" ? "tab-active" : ""}`} onClick={() => setActiveTab("fr")} type="button">
-            🇫🇷 FR
-          </button>
-          <button className={`tab ${activeTab === "en" ? "tab-active" : ""}`} onClick={() => setActiveTab("en")} type="button">
-            🇺🇸 EN
-          </button>
-          <button className={`tab ${activeTab === "es" ? "tab-active" : ""}`} onClick={() => setActiveTab("es")} type="button">
-            🇪🇸 ES
-          </button>
-          <button className={`tab ${activeTab === "pt" ? "tab-active" : ""}`} onClick={() => setActiveTab("pt")} type="button">
-            🇵🇹 PT
-          </button>
-          <button className={`tab ${activeTab === "ru" ? "tab-active" : ""}`} onClick={() => setActiveTab("ru")} type="button">
-            🇷🇺 RU
-          </button>
-          <button className={`tab ${activeTab === "zh" ? "tab-active" : ""}`} onClick={() => setActiveTab("zh")} type="button">
-            🇨🇳 ZH
-          </button>
-        </div>
-
+        <h2 className="card-title">Informații generale</h2>
         <div className="space-y-4">
-          {/* French Fields */}
-          {activeTab === "fr" && (
-            <div className="space-y-4">
-              <div className="form-control">
-                <label className="label" htmlFor="title">
-                  <span className="label-text">Titre (Français)</span>
-                </label>
-                <input className="input input-bordered" id="title" {...register("title")} />
-                {errors.title && <div className="text-sm text-error mt-1">{errors.title.message}</div>}
-              </div>
-              <div className="form-control">
-                <label className="label" htmlFor="description">
-                  <span className="label-text">Description (Français)</span>
-                </label>
-                <textarea className="textarea textarea-bordered h-24" id="description" {...register("description")} />
-                {errors.description && <div className="text-sm text-error mt-1">{errors.description.message}</div>}
-              </div>
-            </div>
-          )}
-
-          {/* English Fields */}
-          {activeTab === "en" && (
-            <div className="space-y-4">
-              <div className="form-control">
-                <label className="label" htmlFor="titleEn">
-                  <span className="label-text">Title (English)</span>
-                </label>
-                <input className="input input-bordered" id="titleEn" {...register("titleEn")} />
-                {errors.titleEn && <div className="text-sm text-error mt-1">{errors.titleEn.message}</div>}
-              </div>
-              <div className="form-control">
-                <label className="label" htmlFor="descriptionEn">
-                  <span className="label-text">Description (English)</span>
-                </label>
-                <textarea className="textarea textarea-bordered h-24" id="descriptionEn" {...register("descriptionEn")} />
-                {errors.descriptionEn && <div className="text-sm text-error mt-1">{errors.descriptionEn.message}</div>}
-              </div>
-            </div>
-          )}
-
-          {/* Spanish Fields */}
-          {activeTab === "es" && (
-            <div className="space-y-4">
-              <div className="form-control">
-                <label className="label" htmlFor="titleEs">
-                  <span className="label-text">Título (Español)</span>
-                </label>
-                <input className="input input-bordered" id="titleEs" {...register("titleEs")} />
-                {errors.titleEs && <div className="text-sm text-error mt-1">{errors.titleEs.message}</div>}
-              </div>
-              <div className="form-control">
-                <label className="label" htmlFor="descriptionEs">
-                  <span className="label-text">Descripción (Español)</span>
-                </label>
-                <textarea className="textarea textarea-bordered h-24" id="descriptionEs" {...register("descriptionEs")} />
-                {errors.descriptionEs && <div className="text-sm text-error mt-1">{errors.descriptionEs.message}</div>}
-              </div>
-            </div>
-          )}
-
-          {/* Portuguese Fields */}
-          {activeTab === "pt" && (
-            <div className="space-y-4">
-              <div className="form-control">
-                <label className="label" htmlFor="titlePt">
-                  <span className="label-text">Título (Português)</span>
-                </label>
-                <input className="input input-bordered" id="titlePt" {...register("titlePt")} />
-                {errors.titlePt && <div className="text-sm text-error mt-1">{errors.titlePt.message}</div>}
-              </div>
-              <div className="form-control">
-                <label className="label" htmlFor="descriptionPt">
-                  <span className="label-text">Descrição (Português)</span>
-                </label>
-                <textarea className="textarea textarea-bordered h-24" id="descriptionPt" {...register("descriptionPt")} />
-                {errors.descriptionPt && <div className="text-sm text-error mt-1">{errors.descriptionPt.message}</div>}
-              </div>
-            </div>
-          )}
-
-          {/* Russian Fields */}
-          {activeTab === "ru" && (
-            <div className="space-y-4">
-              <div className="form-control">
-                <label className="label" htmlFor="titleRu">
-                  <span className="label-text">Название (Русский)</span>
-                </label>
-                <input className="input input-bordered" id="titleRu" {...register("titleRu")} />
-                {errors.titleRu && <div className="text-sm text-error mt-1">{errors.titleRu.message}</div>}
-              </div>
-              <div className="form-control">
-                <label className="label" htmlFor="descriptionRu">
-                  <span className="label-text">Описание (Русский)</span>
-                </label>
-                <textarea className="textarea textarea-bordered h-24" id="descriptionRu" {...register("descriptionRu")} />
-                {errors.descriptionRu && <div className="text-sm text-error mt-1">{errors.descriptionRu.message}</div>}
-              </div>
-            </div>
-          )}
-
-          {/* Chinese Fields */}
-          {activeTab === "zh" && (
-            <div className="space-y-4">
-              <div className="form-control">
-                <label className="label" htmlFor="titleZhCn">
-                  <span className="label-text">标题 (中文)</span>
-                </label>
-                <input className="input input-bordered" id="titleZhCn" {...register("titleZhCn")} />
-                {errors.titleZhCn && <div className="text-sm text-error mt-1">{errors.titleZhCn.message}</div>}
-              </div>
-              <div className="form-control">
-                <label className="label" htmlFor="descriptionZhCn">
-                  <span className="label-text">描述 (中文)</span>
-                </label>
-                <textarea className="textarea textarea-bordered h-24" id="descriptionZhCn" {...register("descriptionZhCn")} />
-                {errors.descriptionZhCn && <div className="text-sm text-error mt-1">{errors.descriptionZhCn.message}</div>}
-              </div>
-            </div>
-          )}
+          <div className="form-control">
+            <label className="label" htmlFor="title">
+              <span className="label-text">Titlu</span>
+            </label>
+            <input className="input input-bordered" id="title" {...register("title")} />
+            {errors.title && <div className="text-sm text-error mt-1">{errors.title.message}</div>}
+          </div>
+          <div className="form-control">
+            <label className="label" htmlFor="description">
+              <span className="label-text">Descriere</span>
+            </label>
+            <textarea className="textarea textarea-bordered h-24" id="description" {...register("description")} />
+            {errors.description && <div className="text-sm text-error mt-1">{errors.description.message}</div>}
+          </div>
 
           <div className="grid grid-cols-2 gap-4">
             <div className="form-control">
               <label className="label" htmlFor="category">
-                <span className="label-text">Catégorie</span>
+                <span className="label-text">Categorie</span>
               </label>
-              <input className="input input-bordered" id="category" {...register("category")} placeholder="ex: Musculation" />
+              <input className="input input-bordered" id="category" {...register("category")} placeholder="ex: Forță" />
               {errors.category && <div className="text-sm text-error mt-1">{errors.category.message}</div>}
             </div>
             <div className="form-control">
               <label className="label" htmlFor="image">
-                <span className="label-text">URL de l&apos;image</span>
+                <span className="label-text">Adresa imaginii</span>
               </label>
               <input className="input input-bordered" id="image" {...register("image")} placeholder="https://..." />
               {errors.image && <div className="text-sm text-error mt-1">{errors.image.message}</div>}
@@ -316,17 +157,18 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
           <div className="grid grid-cols-3 gap-4">
             <div className="form-control">
               <label className="label" htmlFor="level">
-                <span className="label-text">Niveau</span>
+                <span className="label-text">Nivel</span>
               </label>
               <select
                 className="select select-bordered"
                 defaultValue={ProgramLevel.BEGINNER}
                 onChange={(e) => setValue("level", e.target.value as ProgramLevel)}
               >
-                <option value={ProgramLevel.BEGINNER}>Débutant</option>
-                <option value={ProgramLevel.INTERMEDIATE}>Intermédiaire</option>
-                <option value={ProgramLevel.ADVANCED}>Avancé</option>
-                <option value={ProgramLevel.EXPERT}>Expert</option>
+                {PROGRAM_LEVELS.map((level) => (
+                  <option key={level.value} value={level.value}>
+                    {level.label}
+                  </option>
+                ))}
               </select>
             </div>
             <div className="form-control">
@@ -338,9 +180,9 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
                 defaultValue={ExerciseAttributeValueEnum.STRENGTH}
                 onChange={(e) => setValue("type", e.target.value as ExerciseAttributeValueEnum)}
               >
-                {TYPE_OPTIONS.map((option) => (
-                  <option key={option.value} value={option.value}>
-                    {option.label}
+                {PROGRAM_TYPE_VALUES.map((value) => (
+                  <option key={value} value={value}>
+                    {getAttributeValueLabel(value, t)}
                   </option>
                 ))}
               </select>
@@ -354,12 +196,12 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
   const renderStep2 = () => (
     <div className="card bg-base-100 shadow-xl">
       <div className="card-body">
-        <h2 className="card-title">Configuration du programme</h2>
+        <h2 className="card-title">Configurarea programului</h2>
         <div className="space-y-6">
           <div className="grid grid-cols-3 gap-4">
             <div className="form-control">
               <label className="label" htmlFor="durationWeeks">
-                <span className="label-text">Durée (semaines)</span>
+                <span className="label-text">Durată (săptămâni)</span>
               </label>
               <input
                 className="input input-bordered"
@@ -372,7 +214,7 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
             </div>
             <div className="form-control">
               <label className="label" htmlFor="sessionsPerWeek">
-                <span className="label-text">Séances/semaine</span>
+                <span className="label-text">Sesiuni/săptămână</span>
               </label>
               <input
                 className="input input-bordered"
@@ -385,7 +227,7 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
             </div>
             <div className="form-control">
               <label className="label" htmlFor="sessionDurationMin">
-                <span className="label-text">Durée séance (min)</span>
+                <span className="label-text">Durată sesiune (min)</span>
               </label>
               <input
                 className="input input-bordered"
@@ -400,16 +242,16 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
 
           <div>
             <label className="label">
-              <span className="label-text">Équipement requis</span>
+              <span className="label-text">Echipament necesar</span>
             </label>
             <div className="flex flex-wrap gap-2 mt-2">
-              {EQUIPMENT_OPTIONS.map((option) => (
+              {PROGRAM_EQUIPMENT_VALUES.map((value) => (
                 <div
-                  className={`badge cursor-pointer ${selectedEquipment.includes(option.value) ? "badge-primary" : "badge-outline"}`}
-                  key={option.value}
-                  onClick={() => toggleEquipment(option.value)}
+                  className={`badge cursor-pointer ${selectedEquipment.includes(value) ? "badge-primary" : "badge-outline"}`}
+                  key={value}
+                  onClick={() => toggleEquipment(value)}
                 >
-                  {option.label}
+                  {getAttributeValueLabel(value, t)}
                 </div>
               ))}
             </div>
@@ -424,7 +266,7 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
                 onChange={(e) => setValue("isPremium", e.target.checked)}
                 type="checkbox"
               />
-              <span className="label-text">Programme premium</span>
+              <span className="label-text">Program Premium</span>
             </label>
           </div>
         </div>
@@ -436,32 +278,32 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
     <div className="card bg-base-100 shadow-xl">
       <div className="card-body">
         <div className="flex items-center justify-between mb-4">
-          <h2 className="card-title">Coachs du programme</h2>
+          <h2 className="card-title">Antrenorii programului</h2>
           <button className="btn btn-sm btn-primary" onClick={addCoach} type="button">
             <Plus className="h-4 w-4 mr-1" />
-            Ajouter
+            Adaugă
           </button>
         </div>
         <div className="space-y-4">
           {coaches.length === 0 ? (
-            <p className="text-base-content/60 text-center py-8">Aucun coach ajouté. Cliquez sur &quot;Ajouter&quot; pour commencer.</p>
+            <p className="text-base-content/60 text-center py-8">Niciun antrenor adăugat. Apasă pe &quot;Adaugă&quot; ca să începi.</p>
           ) : (
             coaches.map((_, index) => (
               <div className="flex gap-4 items-end" key={index}>
                 <div className="flex-1 form-control">
                   <label className="label" htmlFor={`coach-name-${index}`}>
-                    <span className="label-text">Nom</span>
+                    <span className="label-text">Nume</span>
                   </label>
                   <input
                     className="input input-bordered"
                     id={`coach-name-${index}`}
                     {...register(`coaches.${index}.name`)}
-                    placeholder="Nom du coach"
+                    placeholder="Numele antrenorului"
                   />
                 </div>
                 <div className="flex-1 form-control">
                   <label className="label" htmlFor={`coach-image-${index}`}>
-                    <span className="label-text">URL de l&apos;image</span>
+                    <span className="label-text">Adresa imaginii</span>
                   </label>
                   <input
                     className="input input-bordered"
@@ -489,10 +331,10 @@ export function CreateProgramForm({ currentStep, onStepComplete, onSuccess, onCa
 
       <div className="flex justify-between pt-6 border-t border-base-300">
         <button className="btn btn-outline" onClick={onCancel} type="button">
-          Annuler
+          Anulează
         </button>
         <button className="btn btn-primary" disabled={isLoading} type="submit">
-          {currentStep === 3 ? (isLoading ? "Création..." : "Créer le programme") : "Suivant"}
+          {currentStep === 3 ? (isLoading ? "Se creează..." : "Creează programul") : "Continuă"}
         </button>
       </div>
     </form>

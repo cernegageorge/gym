@@ -45,24 +45,3 @@ export async function changePassword(userId: string, currentPassword: string, ne
 
   return repo.updateAccountPassword(userId, id, hashStringWithSalt(newPassword, env.BETTER_AUTH_SECRET));
 }
-
-export async function listUsers(params: {
-  page: number;
-  limit: number;
-  search?: string;
-  sortBy: "createdAt" | "email";
-  sortOrder: "asc" | "desc";
-}) {
-  const { page, limit, search, sortBy, sortOrder } = params;
-  const { totalCount, users } = await repo.findUsersPage({ search, sortBy, sortOrder, skip: (page - 1) * limit, take: limit });
-
-  return {
-    users: users.map((user) => ({ ...user, createdAt: user.createdAt.toISOString() })),
-    pagination: {
-      total: totalCount,
-      pages: Math.ceil(totalCount / limit),
-      page,
-      limit,
-    },
-  };
-}

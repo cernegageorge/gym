@@ -17,6 +17,6 @@ export async function updateWeek(weekId: string, data: WeekInput) {
     return updatedWeek;
   } catch (error) {
     console.error("Error updating week:", error);
-    throw new Error("Erreur lors de la mise à jour de la semaine");
+    throw new Error("Săptămâna nu a putut fi actualizată");
   }
 }

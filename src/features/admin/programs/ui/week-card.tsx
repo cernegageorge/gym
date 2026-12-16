@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Plus, Clock, ChevronDown, ChevronRight, Edit } from "lucide-react";
 
 import { WeekWithSessions } from "../types/program.types";
+import { romanianText } from "../lib/romanian-text";
 import { SessionCard } from "./session-card";
 import { EditWeekModal } from "./edit-week-modal";
 import { AddSessionModal } from "./add-session-modal";
@@ -19,7 +20,7 @@ export function WeekCard({ week }: WeekCardProps) {
 
   return (
     <div className="card bg-base-100 shadow-xl">
-      {/* Header avec boutons séparés du collapse */}
+      {/* Antet, cu butoanele separate de zona care se desface */}
       <div className="card-body">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -28,37 +29,37 @@ export function WeekCard({ week }: WeekCardProps) {
             </button>
             <div>
               <h3 className="text-lg font-bold">
-                Semaine {week.weekNumber}: {week.title}
+                Săptămâna {week.weekNumber}: {romanianText({ en: week.titleEn, base: week.title })}
               </h3>
-              <p className="text-sm text-base-content/60 mt-1">{week.description}</p>
+              <p className="text-sm text-base-content/60 mt-1">{romanianText({ en: week.descriptionEn, base: week.description })}</p>
             </div>
           </div>
           <div className="flex items-center gap-2">
             <div className="badge badge-outline">
-              {week.sessions.length} séance{week.sessions.length !== 1 ? "s" : ""}
+              {week.sessions.length} {week.sessions.length === 1 ? "sesiune" : "sesiuni"}
             </div>
-            <button className="btn btn-sm btn-ghost" onClick={() => setIsEditWeekModalOpen(true)} title="Éditer la semaine">
+            <button className="btn btn-sm btn-ghost" onClick={() => setIsEditWeekModalOpen(true)} title="Editează săptămâna">
               <Edit className="h-4 w-4" />
             </button>
             <button className="btn btn-sm btn-primary" onClick={() => setIsAddSessionModalOpen(true)}>
               <Plus className="h-4 w-4 mr-1" />
-              Séance
+              Sesiune
             </button>
           </div>
         </div>
       </div>
 
-      {/* Contenu collapsible */}
+      {/* Conținutul care se desface */}
       {isExpanded && (
         <div className="card-body pt-0">
           <div className="divider my-2"></div>
           {week.sessions.length === 0 ? (
             <div className="text-center py-8 border-2 border-dashed border-base-300 rounded-lg">
               <Clock className="h-8 w-8 text-base-content/60 mx-auto mb-2" />
-              <p className="text-base-content/60 mb-3">Aucune séance dans cette semaine</p>
+              <p className="text-base-content/60 mb-3">Nicio sesiune în această săptămână</p>
               <button className="btn btn-sm btn-primary" onClick={() => setIsAddSessionModalOpen(true)}>
                 <Plus className="h-4 w-4 mr-1" />
-                Ajouter la première séance
+                Adaugă prima sesiune
               </button>
             </div>
           ) : (

@@ -9,14 +9,14 @@ import { zodResolver } from "@hookform/resolvers/zod";
 
 
 import { ExerciseWithAttributes } from "../types/program.types";
+import { romanianText } from "../lib/romanian-text";
 import { addExerciseToSession, getExercises } from "../actions/add-exercise.action";
 
 import { CreateSuggestedSetData, SUGGESTED_SET_TEMPLATES } from "@/features/programs/lib/suggested-sets-helpers";
 
 const exerciseSchema = z.object({
-  exerciseId: z.string().min(1, "Veuillez sélectionner un exercice"),
-  instructions: z.string().min(1, "Les instructions sont requises"),
-  instructionsEn: z.string().min(1, "Les instructions en anglais sont requises"),
+  exerciseId: z.string().min(1, "Alege un exercițiu"),
+  instructions: z.string().min(1, "Instrucțiunile sunt obligatorii"),
   suggestedSets: z.array(
     z.object({
       setIndex: z.number(),
@@ -135,7 +135,7 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
         exerciseId: data.exerciseId,
         order: nextOrder,
         instructions: data.instructions,
-        instructionsEn: data.instructionsEn,
+        instructionsEn: data.instructions,
         suggestedSets: data.suggestedSets,
       });
 
@@ -143,7 +143,7 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
       window.location.reload(); // Refresh to show new exercise
     } catch (error) {
       console.error("Error adding exercise:", error);
-      alert("Erreur lors de l'ajout de l'exercice");
+      alert("Exercițiul nu a putut fi adăugat");
     } finally {
       setIsLoading(false);
     }
@@ -167,7 +167,7 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
         <div className="modal modal-open">
           <div className="modal-box w-11/12 max-w-4xl h-full max-h-[90vh] flex flex-col">
             <div className="flex justify-between items-center mb-4">
-              <h3 className="font-bold text-lg">Ajouter un exercice</h3>
+              <h3 className="font-bold text-lg">Adaugă un exercițiu</h3>
               <button className="btn btn-sm btn-circle btn-ghost" onClick={handleClose}>
                 ✕
               </button>
@@ -178,14 +178,14 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
               {!selectedExercise && (
                 <div className="card bg-base-100 h-full">
                   <div className="card-body">
-                    <h2 className="card-title">Sélectionner un exercice</h2>
+                    <h2 className="card-title">Alege un exercițiu</h2>
                     <div className="space-y-4 h-full">
                       <div className="relative">
                         <Search className="absolute left-3 top-3 h-4 w-4 text-base-content/60" />
                         <input
                           className="input input-bordered w-full pl-10"
                           onChange={(e) => setSearchTerm(e.target.value)}
-                          placeholder="Rechercher un exercice..."
+                          placeholder="Caută un exercițiu..."
                           value={searchTerm}
                         />
                       </div>
@@ -198,10 +198,9 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                             onClick={() => selectExercise(exercise)}
                           >
                             <div>
-                              <h4 className="font-medium">{exercise.name}</h4>
-                              <p className="text-sm text-base-content/60">{exercise.nameEn}</p>
+                              <h4 className="font-medium">{romanianText({ en: exercise.nameEn, base: exercise.name })}</h4>
                             </div>
-                            <button className="btn btn-sm btn-primary">Sélectionner</button>
+                            <button className="btn btn-sm btn-primary">Alege</button>
                           </div>
                         ))}
                       </div>
@@ -218,11 +217,10 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                     <div className="card-body">
                       <div className="flex items-center justify-between">
                         <div>
-                          <h2 className="card-title">{selectedExercise.name}</h2>
-                          <p className="text-sm text-base-content/60">{selectedExercise.nameEn}</p>
+                          <h2 className="card-title">{romanianText({ en: selectedExercise.nameEn, base: selectedExercise.name })}</h2>
                         </div>
                         <button className="btn btn-outline" onClick={() => setSelectedExercise(null)} type="button">
-                          Changer
+                          Schimbă
                         </button>
                       </div>
                     </div>
@@ -231,33 +229,20 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                   {/* Instructions */}
                   <div className="card bg-base-100 shadow-xl">
                     <div className="card-body h-full">
-                      <h2 className="card-title">Instructions</h2>
+                      <h2 className="card-title">Instrucțiuni</h2>
                       <div className="space-y-4">
                         <div className="form-control">
                           <label className="label" htmlFor="instructions">
-                            <span className="label-text">Instructions (FR)</span>
+                            <span className="label-text">Instrucțiuni</span>
                           </label>
                           <textarea
                             className="textarea textarea-bordered"
                             id="instructions"
                             {...register("instructions")}
-                            placeholder="Instructions spécifiques pour cet exercice dans ce programme..."
+                            placeholder="Indicații pentru acest exercițiu în acest program..."
                             rows={3}
                           />
                           {errors.instructions && <div className="text-sm text-error mt-1">{errors.instructions.message}</div>}
-                        </div>
-                        <div className="form-control">
-                          <label className="label" htmlFor="instructionsEn">
-                            <span className="label-text">Instructions (EN)</span>
-                          </label>
-                          <textarea
-                            className="textarea textarea-bordered"
-                            id="instructionsEn"
-                            {...register("instructionsEn")}
-                            placeholder="Specific instructions for this exercise in this program..."
-                            rows={3}
-                          />
-                          {errors.instructionsEn && <div className="text-sm text-error mt-1">{errors.instructionsEn.message}</div>}
                         </div>
                       </div>
                     </div>
@@ -267,20 +252,20 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                   <div className="card bg-base-100 shadow-xl">
                     <div className="card-body">
                       <div className="flex items-center justify-between mb-4">
-                        <h2 className="card-title">Séries suggérées</h2>
+                        <h2 className="card-title">Serii sugerate</h2>
                         <div className="flex gap-2">
                           <button className="btn btn-sm btn-outline" onClick={strengthTemplate} type="button">
-                            Musculation
+                            Forță
                           </button>
                           <button className="btn btn-sm btn-outline" onClick={bodyweightTemplate} type="button">
-                            Poids du corps
+                            Greutatea corpului
                           </button>
                           <button className="btn btn-sm btn-outline" onClick={timedTemplate} type="button">
-                            Chronométré
+                            Cronometrat
                           </button>
                           <button className="btn btn-sm btn-primary" onClick={addSet} type="button">
                             <Plus className="h-4 w-4 mr-1" />
-                            Ajouter
+                            Adaugă
                           </button>
                         </div>
                       </div>
@@ -307,19 +292,19 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                                   }}
                                   value={set.types?.[0] || ""}
                                 >
-                                  <option value="">Sélectionner</option>
-                                  <option value={WorkoutSetType.WEIGHT}>Poids + Reps</option>
-                                  <option value={WorkoutSetType.REPS}>Répétitions seules</option>
-                                  <option value={WorkoutSetType.TIME}>Temps</option>
-                                  <option value={WorkoutSetType.BODYWEIGHT}>Poids du corps</option>
+                                  <option value="">Alege</option>
+                                  <option value={WorkoutSetType.WEIGHT}>Greutate + repetări</option>
+                                  <option value={WorkoutSetType.REPS}>Doar repetări</option>
+                                  <option value={WorkoutSetType.TIME}>Timp</option>
+                                  <option value={WorkoutSetType.BODYWEIGHT}>Greutatea corpului</option>
                                 </select>
                               </div>
                               
-                              {/* Poids field - only show if WEIGHT type is selected */}
+                              {/* Weight field - only show if WEIGHT type is selected */}
                               {set.types?.includes(WorkoutSetType.WEIGHT) && (
                                 <div className="form-control">
                                   <label className="label">
-                                    <span className="label-text text-xs">Poids</span>
+                                    <span className="label-text text-xs">Greutate</span>
                                   </label>
                                   <input
                                     className="input input-bordered input-sm"
@@ -344,7 +329,7 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                               {(set.types?.includes(WorkoutSetType.REPS) || set.types?.includes(WorkoutSetType.WEIGHT)) && (
                                 <div className="form-control">
                                   <label className="label">
-                                    <span className="label-text text-xs">Répétitions</span>
+                                    <span className="label-text text-xs">Repetări</span>
                                   </label>
                                   <input
                                     className="input input-bordered input-sm"
@@ -357,7 +342,7 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                                         updateSet(index, "valuesInt", [repsValue]);
                                       }
                                     }}
-                                    placeholder="reps"
+                                    placeholder="repetări"
                                     type="number"
                                     value={set.types?.includes(WorkoutSetType.WEIGHT) ? set.valuesInt?.[1] || "" : set.valuesInt?.[0] || ""}
                                   />
@@ -368,7 +353,7 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                               {set.types?.includes(WorkoutSetType.BODYWEIGHT) && (
                                 <div className="form-control">
                                   <label className="label">
-                                    <span className="label-text text-xs">Poids du corps</span>
+                                    <span className="label-text text-xs">Greutatea corpului</span>
                                   </label>
                                   <input
                                     className="input input-bordered input-sm"
@@ -383,12 +368,12 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                               {set.types?.includes(WorkoutSetType.TIME) && (
                                 <div className="form-control">
                                   <label className="label">
-                                    <span className="label-text text-xs">Temps (sec)</span>
+                                    <span className="label-text text-xs">Timp (secunde)</span>
                                   </label>
                                   <input
                                     className="input input-bordered input-sm"
                                     onChange={(e) => updateSet(index, "valuesSec", [parseInt(e.target.value) || 0])}
-                                    placeholder="secondes"
+                                    placeholder="secunde"
                                     type="number"
                                     value={set.valuesSec?.[0] || ""}
                                   />
@@ -399,14 +384,14 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
                               {set.types?.includes(WorkoutSetType.WEIGHT) && (
                                 <div className="form-control">
                                   <label className="label">
-                                    <span className="label-text text-xs">Unité</span>
+                                    <span className="label-text text-xs">Unitate</span>
                                   </label>
                                   <select
                                     className="select select-bordered select-sm"
                                     onChange={(e) => updateSet(index, "units", [e.target.value])}
                                     value={set.units?.[0] || ""}
                                   >
-                                    <option value="">Sélectionner</option>
+                                    <option value="">Alege</option>
                                     <option value={WorkoutSetUnit.kg}>kg</option>
                                     <option value={WorkoutSetUnit.lbs}>lbs</option>
                                   </select>
@@ -421,10 +406,10 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
 
                         {suggestedSets.length === 0 && (
                           <div className="text-center py-8 border-2 border-dashed border-base-300 rounded-lg">
-                            <p className="text-base-content/60 mb-3">Aucune série configurée</p>
+                            <p className="text-base-content/60 mb-3">Nicio serie configurată</p>
                             <button className="btn btn-sm btn-primary" onClick={addSet} type="button">
                               <Plus className="h-4 w-4 mr-1" />
-                              Ajouter la première série
+                              Adaugă prima serie
                             </button>
                           </div>
                         )}
@@ -434,10 +419,10 @@ export function AddExerciseModal({ open, onOpenChange, sessionId, nextOrder }: A
 
                   <div className="flex justify-end gap-2 pt-4">
                     <button className="btn btn-outline" onClick={handleClose} type="button">
-                      Annuler
+                      Anulează
                     </button>
                     <button className="btn btn-primary" disabled={isLoading} type="submit">
-                      {isLoading ? "Ajout..." : "Ajouter l'exercice"}
+                      {isLoading ? "Se adaugă..." : "Adaugă exercițiul"}
                     </button>
                   </div>
                 </form>

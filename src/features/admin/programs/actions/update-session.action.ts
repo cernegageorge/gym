@@ -11,7 +11,7 @@ interface UpdateSessionData extends SessionInput {
 }
 
 export async function updateSession(data: UpdateSessionData) {
-  await requireAdmin("UNAUTHORIZED");
+  await requireAdmin();
 
   const updatedSession = await saveSession(data);
 

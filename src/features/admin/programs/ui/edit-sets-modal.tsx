@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { X, Plus, Minus, Trash2 } from "lucide-react";
 import { ProgramSessionExercise, ProgramSuggestedSet } from "@prisma/client";
 
+import { romanianText } from "../lib/romanian-text";
 import { updateExerciseSets } from "../actions/update-exercise-sets.action";
 
 import { AVAILABLE_WORKOUT_SET_TYPES, MAX_WORKOUT_SET_COLUMNS, WORKOUT_SET_UNITS_TUPLE } from "@/shared/constants/workout-set-types";
@@ -13,7 +14,7 @@ import { WorkoutSetType, WorkoutSetUnit } from "@/features/workout-session/types
 
 interface EditSetsModalProps {
   exercise: ProgramSessionExercise & {
-    exercise: { name: string };
+    exercise: { name: string; nameEn: string | null };
     suggestedSets: ProgramSuggestedSet[];
   };
   open: boolean;
@@ -213,7 +214,7 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
       router.refresh();
     } catch (error) {
       console.error("Error saving sets:", error);
-      alert(error instanceof Error ? error.message : "Erreur lors de la sauvegarde");
+      alert(error instanceof Error ? error.message : "Seriile nu au putut fi salvate");
     } finally {
       setIsSaving(false);
     }
@@ -221,10 +222,10 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
 
   const getTypeLabel = (type: WorkoutSetType): string => {
     const labels: Record<WorkoutSetType, string> = {
-      TIME: "Temps",
-      WEIGHT: "Poids",
-      REPS: "Répétitions",
-      BODYWEIGHT: "Poids du corps",
+      TIME: "Timp",
+      WEIGHT: "Greutate",
+      REPS: "Repetări",
+      BODYWEIGHT: "Greutatea corpului",
       NA: "N/A",
     };
     return labels[type];
@@ -237,7 +238,7 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
       <div className="modal-box max-w-6xl max-h-[90vh] overflow-y-auto">
         <div className="flex items-center justify-between mb-6">
           <h3 className="font-bold text-lg">
-            Éditer les séries - {exercise.exercise.name}
+            Editează seriile - {romanianText({ en: exercise.exercise.nameEn, base: exercise.exercise.name })}
           </h3>
           <button className="btn btn-sm btn-circle btn-ghost" onClick={() => onOpenChange(false)}>
             <X className="h-4 w-4" />
@@ -250,7 +251,7 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
               <div className="card-body p-4">
                 <div className="flex items-center justify-between mb-4">
                   <div className="badge badge-primary font-semibold">
-                    SÉRIE {setIndex + 1}
+                    SERIA {setIndex + 1}
                   </div>
                   <button
                     className="btn btn-sm btn-error btn-outline"
@@ -305,7 +306,7 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
                       onClick={() => addColumn(setIndex)}
                     >
                       <Plus className="h-4 w-4 mr-2" />
-                      Ajouter une colonne
+                      Adaugă o coloană
                     </button>
                   )}
                 </div>
@@ -315,7 +316,7 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
 
           <button className="btn btn-outline w-full" onClick={addSet}>
             <Plus className="h-4 w-4 mr-2" />
-            Ajouter une série
+            Adaugă o serie
           </button>
         </div>
 
@@ -325,7 +326,7 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
             disabled={isSaving}
             onClick={() => onOpenChange(false)}
           >
-            Annuler
+            Anulează
           </button>
           <button 
             className="btn btn-primary" 
@@ -335,10 +336,10 @@ export function EditSetsModal({ exercise, open, onOpenChange }: EditSetsModalPro
             {isSaving ? (
               <>
                 <span className="loading loading-spinner loading-sm"></span>
-                Sauvegarde...
+                Se salvează...
               </>
             ) : (
-              "Sauvegarder"
+              "Salvează"
             )}
           </button>
         </div>
