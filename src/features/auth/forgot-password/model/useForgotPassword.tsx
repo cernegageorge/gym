@@ -17,7 +17,7 @@ export const useForgotPassword = () => {
     try {
       const { error } = await authClient.forgetPassword({
         email,
-        redirectTo: `${getServerUrl()}/${paths.resetPassword}`,
+        redirectTo: `${getServerUrl()}${paths.resetPassword}`,
       });
 
       if (error) {

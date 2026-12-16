@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { toPublicUrl } from "@/shared/lib/public-routes";
 import { SiteConfig } from "@/shared/config/site-config";
 import { WorkoutStepper } from "@/features/workout-builder";
 
@@ -24,6 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       "jurnal de antrenament",
       "antrenament gratuit",
     ],
+    alternates: { canonical: toPublicUrl(SiteConfig.prodUrl, "/") },
     openGraph: {
       title: `${title} | ${SiteConfig.title}`,
       description,

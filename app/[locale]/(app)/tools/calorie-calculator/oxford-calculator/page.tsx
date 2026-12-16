@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t("tools.oxford.meta.description"),
     keywords: t("tools.oxford.meta.keywords").split(", "),
     locale,
-    canonical: `${getServerUrl()}/${locale}/tools/oxford-calculator`,
+    canonical: `${getServerUrl()}/calculatoare/calorii/oxford`,
     structuredData: {
       type: "Calculator",
       calculatorData: {
@@ -49,7 +49,7 @@ export default async function OxfordCalculatorPage({ params }: { params: Promise
   return (
     <>
       <SEOScripts
-        canonical={`${getServerUrl()}/${locale}/tools/oxford-calculator`}
+        canonical={`${getServerUrl()}/calculatoare/calorii/oxford`}
         description={t("tools.oxford.meta.description")}
         locale={locale}
         structuredData={{
@@ -78,7 +78,7 @@ export default async function OxfordCalculatorPage({ params }: { params: Promise
           {/* Back to hub */}
           <Link
             className="inline-flex items-center gap-2 text-sm text-base-content/60 hover:text-primary transition-colors mb-6"
-            href="/tools/calorie-calculator"
+            href="/calculatoare/calorii"
           >
             <ChevronLeftIcon className="w-4 h-4" />
             {t("tools.back_to_calculators")}

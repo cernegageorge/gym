@@ -1,6 +1,15 @@
+import type { Metadata } from "next";
+
+import { toPublicUrl } from "@/shared/lib/public-routes";
 import { getLocalizedMdx } from "@/shared/lib/mdx/load-mdx";
 import { SiteConfig } from "@/shared/config/site-config";
 import { Typography } from "@/components/ui/typography";
+
+export const metadata: Metadata = {
+  title: "Politica de confidențialitate",
+  description: `Cum colectează, folosește și protejează ${SiteConfig.title} datele tale personale.`,
+  alternates: { canonical: toPublicUrl(SiteConfig.prodUrl, "/legal/privacy") },
+};
 
 type PageProps = {
   params: Promise<{ locale: string }>;

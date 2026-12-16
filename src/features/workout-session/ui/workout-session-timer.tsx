@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Play, Pause, RotateCcw } from "lucide-react";
-import { useCurrentLocale } from "locales/client";
 
 import { cn } from "@/shared/lib/utils";
 import { useWorkoutSession } from "@/features/workout-builder";
@@ -15,11 +14,10 @@ export function WorkoutSessionTimer() {
 
   const [resetCount, setResetCount] = useState(0);
   const pathname = usePathname();
-  const locale = useCurrentLocale();
 
   // The rest timer belongs to the session screens (workout builder home, program session).
   // Elsewhere it stays mounted, so a running count survives a detour, but hidden.
-  const isOnSessionScreen = pathname === "/" || pathname === `/${locale}` || pathname.includes("/session/");
+  const isOnSessionScreen = pathname === "/" || pathname.includes("/antrenament/");
 
   const handleReset = () => {
     resetTimer();

@@ -45,6 +45,8 @@ export const ATTRIBUTE_VALUE_TRANSLATION_KEYS: Record<ExerciseAttributeValueEnum
   HIP_FLEXOR: "workout_builder.attribute_value.hip_flexor",
   ACHILLES_TENDON: "workout_builder.attribute_value.achilles_tendon",
   FINGERS: "workout_builder.attribute_value.fingers",
+  BREATHING: "workout_builder.attribute_value.breathing",
+  PELVIC_FLOOR: "workout_builder.attribute_value.pelvic_floor",
 
   // equipment
   DUMBBELL: "workout_builder.equipment.dumbbell.label",

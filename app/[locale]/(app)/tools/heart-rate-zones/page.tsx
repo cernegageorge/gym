@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: L
     description: metadata.description,
     keywords: metadata.keywords,
     locale,
-    canonical: `${getServerUrl()}/${locale}/tools/heart-rate-zones`,
+    canonical: `${getServerUrl()}/calculatoare/zone-puls`,
     structuredData: {
       type: "Calculator",
       calculatorData: {
@@ -64,9 +64,9 @@ export default async function HeartRateZonesPage({ params }: { params: Promise<{
   return (
     <>
       <SEOScripts
-        canonical={`${getServerUrl()}/${locale}/tools/heart-rate-zones`}
+        canonical={`${getServerUrl()}/calculatoare/zone-puls`}
         description={seoContent.description}
-        hreflangPath="/tools/heart-rate-zones"
+        hreflangPath="/calculatoare/zone-puls"
         locale={locale}
         ogImage={`${getServerUrl()}/images/screenshots/heart-rate-zones/og.jpg`}
         structuredData={{
@@ -161,7 +161,7 @@ export default async function HeartRateZonesPage({ params }: { params: Promise<{
             },
             mainEntityOfPage: {
               "@type": "WebPage",
-              "@id": `${getServerUrl()}/${locale}/tools/heart-rate-zones`,
+              "@id": `${getServerUrl()}/calculatoare/zone-puls`,
             },
             articleSection: "Health & Fitness",
             keywords: seoContent.keywords,

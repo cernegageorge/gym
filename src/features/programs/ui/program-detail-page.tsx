@@ -73,11 +73,11 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
   const breadcrumbItems = [
     {
       label: t("breadcrumbs.home"),
-      href: `/${currentLocale}`,
+      href: "/",
     },
     {
       label: t("programs.workout_programs"),
-      href: `/${currentLocale}/programs`,
+      href: "/programe",
     },
     {
       label: localizedTitle,
@@ -138,7 +138,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
 
   const handleCTAClick = () => {
     if (isAuthenticated && hasJoinedProgram) {
-      router.push(`/programs/${program.slug}/?tab=sessions`);
+      router.push(`/programe/${program.slug}/?tab=sessions`);
     } else {
       setShowWelcomeModal(true);
     }
@@ -147,7 +147,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
   const handleJoinProgram = async () => {
     setShowWelcomeModal(false);
 
-    router.push(`/programs/${program.slug}/?tab=sessions`);
+    router.push(`/programe/${program.slug}/?tab=sessions`);
 
     // if (isAuthenticated && hasJoinedProgram) {
     //   // Navigate to current session if user has already joined
@@ -156,13 +156,13 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
 
     //   if (currentSession) {
     //     const sessionSlug = getSlugForLocale(currentSession, currentLocale);
-    //     window.location.href = `/${currentLocale}/programs/${program.slug}/session/${sessionSlug}`;
+    //     window.location.href = `/programe/${program.slug}/antrenament/${sessionSlug}`;
     //   } else {
     //     // Fallback to first session if current session not found
     //     const firstSession = program.weeks[0]?.sessions[0];
     //     if (firstSession) {
     //       const sessionSlug = getSlugForLocale(firstSession, currentLocale);
-    //       window.location.href = `/${currentLocale}/programs/${program.slug}/session/${sessionSlug}`;
+    //       window.location.href = `/programe/${program.slug}/antrenament/${sessionSlug}`;
     //     }
     //   }
     // } else {
@@ -171,7 +171,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
     //   const firstSession = program.weeks[0]?.sessions[0];
     //   if (firstSession) {
     //     const sessionSlug = getSlugForLocale(firstSession, currentLocale);
-    //     window.location.href = `/${currentLocale}/programs/${program.slug}/session/${sessionSlug}`;
+    //     window.location.href = `/programe/${program.slug}/antrenament/${sessionSlug}`;
     //   }
     // }
   };
@@ -465,7 +465,7 @@ export function ProgramDetailPage({ program, isAuthenticated }: ProgramDetailPag
                           }`}
                           key={session.id}
                           onClick={() => {
-                            window.location.href = `/${currentLocale}/programs/${program.slug}/session/${sessionSlug}`;
+                            window.location.href = `/programe/${program.slug}/antrenament/${sessionSlug}`;
                           }}
                         >
                           {/* Session Number Badge */}

@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       "BMI accuracy",
     ],
     locale,
-    canonical: `${getServerUrl()}/${locale}/tools/bmi-calculator`,
+    canonical: `${getServerUrl()}/calculatoare/imc`,
     structuredData: {
       type: "Calculator",
       calculatorData: {
@@ -73,7 +73,7 @@ export default async function BmiCalculatorPage({ params }: { params: Promise<{ 
   return (
     <>
       <SEOScripts
-        canonical={`${getServerUrl()}/${locale}/tools/bmi-calculator`}
+        canonical={`${getServerUrl()}/calculatoare/imc`}
         description={t("tools.bmi-calculator-hub.meta.description")}
         locale={locale}
         structuredData={{
@@ -119,8 +119,8 @@ export default async function BmiCalculatorPage({ params }: { params: Promise<{ 
           <RelatedTools
             heading={t("tools.related_title")}
             tools={[
-              { href: `/${locale}/tools/calorie-calculator`, label: t("tools.calorie-calculator.title") },
-              { href: `/${locale}/tools/heart-rate-zones`, label: t("tools.heart-rate-calculator.title") },
+              { href: "/calculatoare/calorii", label: t("tools.calorie-calculator.title") },
+              { href: "/calculatoare/zone-puls", label: t("tools.heart-rate-calculator.title") },
             ]}
           />
         </div>

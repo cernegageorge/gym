@@ -60,3 +60,7 @@ product-development/
 # review spreadsheets kept locally
 /traduceri-romana.xlsx
 /import-wger-aprobare.xlsx
+/alimente-scoase.xlsx
+
+# Tesseract language data cached by local OCR runs
+*.traineddata

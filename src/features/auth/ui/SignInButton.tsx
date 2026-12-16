@@ -9,7 +9,7 @@ export const SignInButton = () => {
 
   return (
     <Button asChild size="large" variant="link">
-      <Link href={"/auth/signin?callbackUrl=/"}>{t("commons.login")}</Link>
+      <Link href={"/cont/autentificare?callbackUrl=/"}>{t("commons.login")}</Link>
     </Button>
   );
 };

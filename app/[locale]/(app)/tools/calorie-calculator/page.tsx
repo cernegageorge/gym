@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t("tools.calorie-calculator-hub.meta.description"),
     keywords: t("tools.calorie-calculator-hub.meta.keywords").split(", "),
     locale,
-    canonical: `${getServerUrl()}/${locale}/tools/calorie-calculator`,
+    canonical: `${getServerUrl()}/calculatoare/calorii`,
     structuredData: {
       type: "Calculator",
       calculatorData: {
@@ -44,7 +44,7 @@ export default async function CalorieCalculatorPage({ params }: { params: Promis
   return (
     <>
       <SEOScripts
-        canonical={`${getServerUrl()}/${locale}/tools/calorie-calculator`}
+        canonical={`${getServerUrl()}/calculatoare/calorii`}
         description={t("tools.calorie-calculator-hub.meta.description")}
         locale={locale}
         structuredData={{
@@ -74,8 +74,8 @@ export default async function CalorieCalculatorPage({ params }: { params: Promis
           <RelatedTools
             heading={t("tools.related_title")}
             tools={[
-              { href: `/${locale}/tools/bmi-calculator`, label: t("tools.bmi-calculator.title") },
-              { href: `/${locale}/tools/heart-rate-zones`, label: t("tools.heart-rate-calculator.title") },
+              { href: "/calculatoare/imc", label: t("tools.bmi-calculator.title") },
+              { href: "/calculatoare/zone-puls", label: t("tools.heart-rate-calculator.title") },
             ]}
           />
         </div>

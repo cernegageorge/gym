@@ -3,6 +3,7 @@
 import React from "react";
 
 import { getServerUrl } from "@/shared/lib/server-url";
+import { toPublicUrl } from "@/shared/lib/public-routes";
 import { SiteConfig } from "@/shared/config/site-config";
 import { getLocalizedMetadata } from "@/shared/config/localized-metadata";
 
@@ -713,7 +714,7 @@ export function generateStructuredData({
                       : "计算卡路里",
           target: url || baseUrl,
         },
-        sameAs: calculatorData.relatedCalculators?.map((calc) => `${baseUrl}/tools/${calc}`) || [],
+        sameAs: calculatorData.relatedCalculators?.map((calc) => toPublicUrl(baseUrl, `/tools/${calc}`)) || [],
       };
 
     default:

@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import Image from "next/image";
-import { useCurrentLocale, useI18n } from "locales/client";
+import { useI18n } from "locales/client";
 
 import { getSessionAccess, type AccessControlContext } from "@/shared/lib/access-control";
 import { Button } from "@/components/ui/button";
@@ -30,7 +30,6 @@ export function SessionAccessGuard({
 }: SessionAccessGuardProps) {
   const t = useI18n();
   const router = useRouter();
-  const locale = useCurrentLocale();
   const accessAction = getSessionAccess(context);
 
   // User can access the session - show content
@@ -62,9 +61,9 @@ export function SessionAccessGuard({
               className="w-full bg-blue-600 hover:bg-blue-700 text-white"
               onClick={() => {
                 const redirectUrl = sessionSlug
-                  ? `/${locale}/programs/${programSlug}/session/${sessionSlug}`
-                  : `/${locale}/programs/${programSlug}`;
-                router.push(`/auth/signin?redirect=${encodeURIComponent(redirectUrl)}`);
+                  ? `/programe/${programSlug}/antrenament/${sessionSlug}`
+                  : `/programe/${programSlug}`;
+                router.push(`/cont/autentificare?redirect=${encodeURIComponent(redirectUrl)}`);
               }}
               size="large"
             >
@@ -74,15 +73,15 @@ export function SessionAccessGuard({
               className="w-full bg-green-600 hover:bg-green-700 text-white"
               onClick={() => {
                 const redirectUrl = sessionSlug
-                  ? `/${locale}/programs/${programSlug}/session/${sessionSlug}`
-                  : `/${locale}/programs/${programSlug}`;
-                router.push(`/auth/signup?redirect=${encodeURIComponent(redirectUrl)}`);
+                  ? `/programe/${programSlug}/antrenament/${sessionSlug}`
+                  : `/programe/${programSlug}`;
+                router.push(`/cont/inregistrare?redirect=${encodeURIComponent(redirectUrl)}`);
               }}
               size="large"
             >
               {t("programs.signup_to_continue")}
             </Button>
-            <Button className="w-full" onClick={() => router.push(`/programs/${programSlug}`)} size="large" variant="outline">
+            <Button className="w-full" onClick={() => router.push(`/programe/${programSlug}`)} size="large" variant="outline">
               {t("programs.back_to_program")}
             </Button>
           </div>
@@ -116,15 +115,15 @@ export function SessionAccessGuard({
               onClick={() => {
                 // Redirect to premium page with the current session as return URL
                 const returnUrl = sessionSlug
-                  ? `/${locale}/programs/${programSlug}/session/${sessionSlug}`
-                  : `/${locale}/programs/${programSlug}`;
-                router.push(`/${locale}/premium?return=${encodeURIComponent(returnUrl)}`);
+                  ? `/programe/${programSlug}/antrenament/${sessionSlug}`
+                  : `/programe/${programSlug}`;
+                router.push(`/premium?return=${encodeURIComponent(returnUrl)}`);
               }}
               size="large"
             >
               {t("programs.upgrade_to_premium")}
             </Button>
-            <Button className="w-full" onClick={() => router.push(`/programs/${programSlug}`)} size="large" variant="outline">
+            <Button className="w-full" onClick={() => router.push(`/programe/${programSlug}`)} size="large" variant="outline">
               {t("programs.back_to_program")}
             </Button>
           </div>

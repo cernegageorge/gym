@@ -74,8 +74,8 @@ export function generateSEOMetadata({
     alternates: {
       canonical: finalCanonical,
       languages: {
-        "ro-RO": `${baseUrl}/ro`,
-        "x-default": `${baseUrl}/ro`,
+        "ro-RO": finalCanonical,
+        "x-default": finalCanonical,
       },
     },
     openGraph: {
@@ -115,7 +115,7 @@ export function generateSEOMetadata({
 interface SEOScriptsProps extends SEOHeadProps {
   children?: React.ReactNode;
   // Add hreflang support
-  hreflangPath?: string; // e.g., "/tools/heart-rate-zones"
+  hreflangPath?: string; // e.g., "/calculatoare/zone-puls"
 }
 
 export function SEOScripts({
@@ -151,8 +151,8 @@ export function SEOScripts({
   // Generate hreflang tags if path is provided
   const hreflangTags = hreflangPath ? (
     <>
-      <link href={`${baseUrl}/ro${hreflangPath}`} hrefLang="ro-RO" rel="alternate" />
-      <link href={`${baseUrl}/ro${hreflangPath}`} hrefLang="x-default" rel="alternate" />
+      <link href={`${baseUrl}${hreflangPath}`} hrefLang="ro-RO" rel="alternate" />
+      <link href={`${baseUrl}${hreflangPath}`} hrefLang="x-default" rel="alternate" />
     </>
   ) : null;
 

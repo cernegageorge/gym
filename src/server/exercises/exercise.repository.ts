@@ -13,35 +13,40 @@ export interface AttributeNameIds {
   primaryMuscle: string;
   secondaryMuscle: string;
   equipment: string;
+  type: string;
 }
 
 /** Ids of the attribute names the exercise filters use. Null when the database was not seeded with them. */
 export async function findAttributeNameIds(): Promise<AttributeNameIds | null> {
-  const [primaryMuscle, secondaryMuscle, equipment] = await Promise.all([
+  const [primaryMuscle, secondaryMuscle, equipment, type] = await Promise.all([
     prisma.exerciseAttributeName.findUnique({ where: { name: ExerciseAttributeNameEnum.PRIMARY_MUSCLE } }),
     prisma.exerciseAttributeName.findUnique({ where: { name: ExerciseAttributeNameEnum.SECONDARY_MUSCLE } }),
     prisma.exerciseAttributeName.findUnique({ where: { name: ExerciseAttributeNameEnum.EQUIPMENT } }),
+    prisma.exerciseAttributeName.findUnique({ where: { name: ExerciseAttributeNameEnum.TYPE } }),
   ]);
 
-  if (!primaryMuscle || !secondaryMuscle || !equipment) {
+  if (!primaryMuscle || !secondaryMuscle || !equipment || !type) {
     return null;
   }
 
-  return { primaryMuscle: primaryMuscle.id, secondaryMuscle: secondaryMuscle.id, equipment: equipment.id };
+  return { primaryMuscle: primaryMuscle.id, secondaryMuscle: secondaryMuscle.id, equipment: equipment.id, type: type.id };
 }
 
 export interface MuscleExerciseFilter {
-  /** Attribute name id of the muscle role: primary or secondary. */
+  /** Attribute name id holding `muscle`: primary or secondary muscle, or the exercise type. */
   muscleAttributeNameId: string;
   muscle: ExerciseAttributeValueEnum;
   equipmentAttributeNameId: string;
-  equipment: ExerciseAttributeValueEnum[];
+  /** One of these is required; null for no equipment filter. */
+  equipment: ExerciseAttributeValueEnum[] | null;
+  /** Stretching exercises are left out unless this is true. */
+  includeStretching?: boolean;
   excludeIds?: string[];
   take?: number;
   orderBy?: Prisma.ExerciseOrderByWithRelationInput;
 }
 
-/** Exercises working `muscle` in the given role, doable with one of `equipment`. Stretching exercises are left out. */
+/** Exercises with `muscle` in the given attribute, doable with one of `equipment`. Stretching is left out by default. */
 export function findExercisesForMuscle(filter: MuscleExerciseFilter) {
   return prisma.exercise.findMany({
     where: {
@@ -52,12 +57,18 @@ export function findExercisesForMuscle(filter: MuscleExerciseFilter) {
             some: { attributeNameId: filter.muscleAttributeNameId, attributeValue: { value: filter.muscle } },
           },
         },
-        {
-          attributes: {
-            some: { attributeNameId: filter.equipmentAttributeNameId, attributeValue: { value: { in: filter.equipment } } },
-          },
-        },
-        { NOT: { attributes: { some: { attributeValue: { value: ExerciseAttributeValueEnum.STRETCHING } } } } },
+        ...(filter.equipment
+          ? [
+              {
+                attributes: {
+                  some: { attributeNameId: filter.equipmentAttributeNameId, attributeValue: { value: { in: filter.equipment } } },
+                },
+              },
+            ]
+          : []),
+        ...(filter.includeStretching
+          ? []
+          : [{ NOT: { attributes: { some: { attributeValue: { value: ExerciseAttributeValueEnum.STRETCHING } } } } }]),
       ],
     },
     include: withAttributes,

@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t("tools.calorie-calculator-comparison.meta.description"),
     keywords: t("tools.calorie-calculator-comparison.meta.keywords").split(", "),
     locale,
-    canonical: `${getServerUrl()}/${locale}/tools/calorie-calculator-comparison`,
+    canonical: `${getServerUrl()}/calculatoare/calorii/comparatie`,
     structuredData: {
       type: "Calculator",
       calculatorData: {
@@ -48,7 +48,7 @@ export default async function CalorieCalculatorComparisonPage({ params }: { para
   return (
     <>
       <SEOScripts
-        canonical={`${getServerUrl()}/${locale}/tools/calorie-calculator-comparison`}
+        canonical={`${getServerUrl()}/calculatoare/calorii/comparatie`}
         description={t("tools.calorie-calculator-comparison.meta.description")}
         locale={locale}
         structuredData={{
@@ -80,7 +80,7 @@ export default async function CalorieCalculatorComparisonPage({ params }: { para
           {/* Back to hub */}
           <Link
             className="inline-flex items-center gap-2 text-sm text-base-content/60 hover:text-primary transition-colors mb-6"
-            href="/tools/calorie-calculator"
+            href="/calculatoare/calorii"
           >
             <ChevronLeftIcon className="w-4 h-4" />
             {t("tools.back_to_calculators")}

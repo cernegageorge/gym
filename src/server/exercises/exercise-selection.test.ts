@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { ExerciseAttributeValueEnum as V } from "@prisma/client";
 
-import { selectExercises, type Shuffle } from "./exercise-selection";
+import { planMuscleQuery, selectExercises, type Shuffle } from "./exercise-selection";
 
 // Keeps order, so the picks are predictable.
 const noShuffle: Shuffle = (items) => [...items];
@@ -42,5 +43,24 @@ describe("selectExercises", () => {
   it("returns what exists when there are fewer exercises than the limit", () => {
     expect(selectExercises(exercises("p", 1), [], 3, noShuffle)).toHaveLength(1);
     expect(selectExercises([], [], 3, noShuffle)).toEqual([]);
+  });
+});
+
+describe("planMuscleQuery", () => {
+  it("keeps the selected equipment and leaves stretching out for ordinary muscles", () => {
+    expect(planMuscleQuery(V.CHEST, [V.DUMBBELL])).toEqual({ attribute: "muscle", equipment: [V.DUMBBELL], includeStretching: false });
+  });
+
+  it("ignores equipment for breathing and pelvic floor exercises", () => {
+    expect(planMuscleQuery(V.BREATHING, [V.BARBELL])).toEqual({ attribute: "muscle", equipment: null, includeStretching: true });
+    expect(planMuscleQuery(V.PELVIC_FLOOR, [])).toEqual({ attribute: "muscle", equipment: null, includeStretching: true });
+  });
+
+  it("looks stretching up by type, with the selected equipment or none", () => {
+    expect(planMuscleQuery(V.STRETCHING, [V.FOAM_ROLL, V.BODY_ONLY])).toEqual({
+      attribute: "type",
+      equipment: [V.FOAM_ROLL, V.BODY_ONLY, V.NONE],
+      includeStretching: true,
+    });
   });
 });

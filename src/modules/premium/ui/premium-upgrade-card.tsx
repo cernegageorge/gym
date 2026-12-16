@@ -84,8 +84,8 @@ export function PremiumUpgradeCard() {
       storePendingCheckout(planId);
 
       // Redirect to sign-in with return URL to premium page
-      const returnUrl = `/${locale}/premium`;
-      router.push(`/auth/signin?redirect=${encodeURIComponent(returnUrl)}`);
+      const returnUrl = "/premium";
+      router.push(`/cont/autentificare?redirect=${encodeURIComponent(returnUrl)}`);
       return;
     }
 

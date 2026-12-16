@@ -71,7 +71,7 @@ export const ForgotPasswordForm = () => {
       </Form>
 
       <div className="text-center text-sm">
-        <Link className="text-primary hover:underline" href={`/${paths.signIn}`}>
+        <Link className="text-primary hover:underline" href={paths.signIn}>
           {t("commons.back_to_login")}
         </Link>
       </div>

@@ -4,7 +4,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { defaultLocale } from "locales/types";
 import { getSessionCookie } from "better-auth/cookies";
 
-import { retiredLocaleRedirectPath } from "@/shared/lib/locale-redirect";
+import { routeRequest } from "@/shared/lib/public-routes";
 import { trackFromProxy } from "@/shared/lib/analytics/proxy";
 import { resolveDownloadRedirect } from "@/modules/mobile-app/lib/download-redirect";
 
@@ -32,24 +32,22 @@ export async function proxy(request: NextRequest) {
 
     return NextResponse.redirect(storeRedirect.url, 307);
   }
-  const retiredRedirect = retiredLocaleRedirectPath(pathname);
+  // Public addresses are Romanian and have no language prefix: old ones (/ro/..., /en/..., /tools/...)
+  // move permanently, public ones are served from their route folder (see public-routes.ts).
+  const routing = routeRequest(pathname);
 
-  if (retiredRedirect) {
+  if ("redirect" in routing) {
     const url = request.nextUrl.clone();
-    url.pathname = retiredRedirect;
+    url.pathname = routing.redirect;
 
-    return NextResponse.redirect(url, 308);
+    return NextResponse.redirect(url, 301);
   }
 
-  if (pathname === "/") {
-    const url = request.nextUrl.clone();
-    url.pathname = `/${SERVED_LOCALE}`;
+  const routedUrl = request.nextUrl.clone();
+  routedUrl.pathname = routing.rewrite;
 
-    return NextResponse.redirect(url);
-  }
-
-  // Normal i18n middleware processing
-  const response = I18nMiddleware(request);
+  // Normal i18n middleware processing: it adds the language to the route path without changing the address
+  const response = I18nMiddleware(routing.rewrite === pathname ? request : new NextRequest(routedUrl, request));
 
   // Set Content-Language header for SEO
   response.headers.set("Content-Language", SERVED_LOCALE);
@@ -70,6 +68,6 @@ export async function proxy(request: NextRequest) {
 
 export const config = {
   matcher: [
-    "/((?!api|static|_next|manifest.json|favicon.ico|robots.txt|sw.js|apple-touch-icon.png|android-chrome-.*\\.png|images|logo|icons|sitemap.xml|ads.txt).*)",
+    "/((?!api|static|_next|favicon.ico|robots.txt|sw.js|apple-touch-icon.png|android-chrome-.*\\.png|images|logo|icons|sitemap.xml|ads.txt).*)",
   ],
 };

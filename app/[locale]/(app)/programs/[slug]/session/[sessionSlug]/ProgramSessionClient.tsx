@@ -166,9 +166,9 @@ export function ProgramSessionClient({ program, week, session, isAuthenticated, 
       setShowCongrats(true);
 
       if (isCompleted) {
-        router.push(`/programs/${programSlug}?completed=true&refresh=${Date.now()}`);
+        router.push(`/programe/${programSlug}?completed=true&refresh=${Date.now()}`);
       } else {
-        router.push(`/programs/${programSlug}?week=${nextWeek}&session=${nextSession}&refresh=${Date.now()}`);
+        router.push(`/programe/${programSlug}?week=${nextWeek}&session=${nextSession}&refresh=${Date.now()}`);
       }
     } catch (error) {
       console.error("Failed to complete session:", error);
@@ -207,7 +207,7 @@ export function ProgramSessionClient({ program, week, session, isAuthenticated, 
           <div className="flex items-center gap-4 mb-2">
             <Button
               className="text-white hover:bg-white/20"
-              onClick={() => router.push(`/programs/${programSlug}`)}
+              onClick={() => router.push(`/programe/${programSlug}`)}
               size="icon"
               variant="ghost"
             >

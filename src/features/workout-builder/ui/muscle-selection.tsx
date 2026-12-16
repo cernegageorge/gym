@@ -2,6 +2,7 @@ import { useI18n } from "locales/client";
 import { ExerciseAttributeValueEnum } from "@prisma/client";
 
 import { cn } from "@/shared/lib/utils";
+import { SpecialCategorySelection } from "@/features/workout-builder/ui/special-category-selection";
 import { TricepsGroup } from "@/features/workout-builder/ui/muscles/triceps-group";
 import { TrapsGroup } from "@/features/workout-builder/ui/muscles/traps-group";
 import { ShouldersGroup } from "@/features/workout-builder/ui/muscles/shoulders-group";
@@ -41,9 +42,9 @@ const MuscleIllustration = ({
   return (
     <svg
       // From md up, the figure is capped to the height left once the header, the stepper, the
-      // sticky buttons, the footer and the bottom nav are counted (28.5rem), so the whole step
-      // fits the viewport without scrolling. Never under 18rem, so muscles stay easy to click.
-      className="h-auto w-full md:max-h-[max(18rem,calc(100dvh-28.5rem))]"
+      // sticky buttons, the special category buttons, the footer and the bottom nav are counted (33rem),
+      // so the whole step fits the viewport without scrolling. Never under 16rem, so muscles stay easy to click.
+      className="h-auto w-full md:max-h-[max(16rem,calc(100dvh-33rem))]"
       id="muscle-illustration"
       viewBox="0 0 535 462"
       xmlns="http://www.w3.org/2000/svg"
@@ -1222,6 +1223,7 @@ export function MuscleSelection({ onToggleMuscle, selectedMuscles }: MuscleSelec
         <MuscleIllustration onToggleMuscle={onToggleMuscle} selectedMuscles={selectedMuscles} />
       </div>
 
+      <SpecialCategorySelection onToggleMuscle={onToggleMuscle} selectedMuscles={selectedMuscles} />
     </div>
   );
 }

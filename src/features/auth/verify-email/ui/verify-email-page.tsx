@@ -14,7 +14,7 @@ import { Button } from "@/components/ui/button";
 export const VerifyEmailPage = () => {
   const t = useI18n();
   const user = useCurrentUser();
-  const logout = useLogout(`/${paths.signIn}`);
+  const logout = useLogout(paths.signIn);
 
   const { resend, isDisabled, countdown } = useResendEmail(user?.email ?? "");
 

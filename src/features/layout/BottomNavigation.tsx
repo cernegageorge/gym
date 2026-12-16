@@ -3,7 +3,7 @@
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Dumbbell, Grid, Hammer, Crown, Activity, Trophy } from "lucide-react";
-import { useCurrentLocale, useI18n } from "locales/client";
+import { useI18n } from "locales/client";
 
 import { cn } from "@/shared/lib/utils";
 import { paths } from "@/shared/constants/paths";
@@ -12,7 +12,6 @@ import { SiteConfig } from "@/shared/config/site-config";
 export function BottomNavigation() {
   const pathname = usePathname();
   const t = useI18n();
-  const locale = useCurrentLocale();
 
   const tabs = [
     {
@@ -24,7 +23,7 @@ export function BottomNavigation() {
       icon: Dumbbell,
       emoji: "WorkoutCoolHappy.png",
       description: t("bottom_navigation.workouts_tooltip"),
-      isActive: pathname === paths.root || pathname === `/${locale}`,
+      isActive: pathname === paths.root,
     },
     {
       id: "programs",
@@ -42,28 +41,28 @@ export function BottomNavigation() {
       label: t("bottom_navigation.statistics"),
       shortLabel: t("bottom_navigation.statistics"),
       mobileLabel: t("bottom_navigation.statistics"),
-      href: `/${locale}/statistics`,
+      href: "/statistici",
       icon: Activity,
       emoji: "WorkoutCoolBiceps.png",
       description: t("bottom_navigation.statistics_tooltip"),
-      isActive: pathname.includes("/statistics"),
+      isActive: pathname.includes("/statistici"),
     },
     {
       id: "tools",
       label: t("bottom_navigation.tools"),
       shortLabel: t("bottom_navigation.tools"),
       mobileLabel: t("bottom_navigation.tools"),
-      href: `/${locale}/tools`,
+      href: "/calculatoare",
       icon: Hammer,
       description: t("bottom_navigation.tools_tooltip"),
-      isActive: pathname.includes("/tools"),
+      isActive: pathname.includes("/calculatoare"),
     },
     {
       id: "leaderboard",
       label: t("bottom_navigation.leaderboard"),
       shortLabel: t("bottom_navigation.leaderboard"),
       mobileLabel: t("bottom_navigation.leaderboard"),
-      href: `/${locale}${paths.leaderboard}`,
+      href: paths.leaderboard,
       icon: Trophy,
       description: t("bottom_navigation.leaderboard_tooltip"),
       isActive: pathname.includes(paths.leaderboard),
@@ -76,7 +75,7 @@ export function BottomNavigation() {
             label: t("bottom_navigation.premium"),
             shortLabel: t("bottom_navigation.premium"),
             mobileLabel: t("bottom_navigation.premium"),
-            href: `/${locale}/premium`,
+            href: "/premium",
             icon: Crown,
             emoji: "WorkoutCoolRich.png",
             description: t("bottom_navigation.premium_tooltip"),

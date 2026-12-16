@@ -37,6 +37,7 @@ model User {
   WorkoutSession    WorkoutSession[]
   FavoriteExercises UserFavoriteExercise[]
   Recipes           Recipe[]
+  Foods             UserFood[]
 
   // Subscription fields
   subscriptions Subscription[]
@@ -287,6 +288,9 @@ enum ExerciseAttributeValueEnum {
   HIP_FLEXOR
   ACHILLES_TENDON
   FINGERS
+  // Categorii speciale (nu sunt mușchi pe figură): respirație și planșeu pelvin
+  BREATHING
+  PELVIC_FLOOR
 
   // Équipements
   DUMBBELL
@@ -770,4 +774,32 @@ enum ProgramVisibility {
   DRAFT
   PUBLISHED
   ARCHIVED
+}
+
+// Packaged products a user added by scanning a barcode or reading a label photo, after checking the values
+model UserFood {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  barcode      String?
+  name         String
+  brand        String?
+  // Per 100 g
+  kcal         Float
+  protein      Float
+  carbs        Float
+  fat          Float
+  sugars       Float?
+  fibre        Float?
+  satFat       Float?
+  salt         Float?
+  servingGrams Float?
+  // "openfoodfacts" or "label"
+  source       String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([userId, barcode])
+  @@index([userId])
+  @@map("user_foods")
 }

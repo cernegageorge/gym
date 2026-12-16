@@ -5,6 +5,8 @@ import { Locale } from "locales/types";
 import { getI18n } from "locales/server";
 
 import { generateStructuredData, StructuredDataScript } from "@/shared/lib/structured-data";
+import { toPublicUrl } from "@/shared/lib/public-routes";
+import { SiteConfig } from "@/shared/config/site-config";
 import { getLocalizedMetadata } from "@/shared/config/localized-metadata";
 import { ProgramDetailPage } from "@/features/programs/ui/program-detail-page";
 import { getProgramDescription, getProgramTitle } from "@/features/programs/lib/translations-mapper";
@@ -34,6 +36,7 @@ export async function generateMetadata({ params }: ProgramDetailPageProps): Prom
     title: `${localizedTitle} - ${localizedData.title}`,
     description: localizedDescription,
     keywords: seoKeywords,
+    alternates: { canonical: toPublicUrl(SiteConfig.prodUrl, `/programs/${slug}`) },
     openGraph: {
       title: `${localizedTitle} - ${localizedData.title}`,
       description: localizedDescription,

@@ -15,7 +15,7 @@ export default async function RootLayout({ children }: RootLayoutProps) {
   const auth = await serverRequiredUser();
 
   if (auth.emailVerified) {
-    redirect(`${getServerUrl()}/${paths.root}`);
+    redirect(`${getServerUrl()}${paths.root}`);
   }
 
   return children;
