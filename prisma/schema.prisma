@@ -30,15 +30,17 @@ model User {
   accounts      Account[]
   feedbacks     Feedbacks[]
 
-  role              UserRole?              @default(user)
-  banned            Boolean?               @default(false)
-  banReason         String?
-  banExpires        DateTime?
-  WorkoutSession    WorkoutSession[]
-  FavoriteExercises UserFavoriteExercise[]
-  Recipes           Recipe[]
-  Foods             UserFood[]
-  BodyMeasurements  BodyMeasurement[]
+  role                   UserRole?              @default(user)
+  banned                 Boolean?               @default(false)
+  banReason              String?
+  banExpires             DateTime?
+  WorkoutSession         WorkoutSession[]
+  FavoriteExercises      UserFavoriteExercise[]
+  Recipes                Recipe[]
+  Foods                  UserFood[]
+  BodyMeasurements       BodyMeasurement[]
+  ProgressPhotos         ProgressPhoto[]
+  progressPhotoConsentAt DateTime?
 
   // Subscription fields
   subscriptions Subscription[]
@@ -831,4 +833,17 @@ model BodyMeasurement {
 
   @@index([userId, measuredAt])
   @@map("body_measurements")
+}
+
+model ProgressPhoto {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  storageKey String   @unique
+  takenAt    DateTime @db.Date
+  note       String?  @db.Text
+  createdAt  DateTime @default(now())
+
+  @@index([userId, takenAt])
+  @@map("progress_photos")
 }

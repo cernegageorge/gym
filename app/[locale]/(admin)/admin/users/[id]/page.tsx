@@ -6,6 +6,8 @@ import { getI18n } from "locales/server";
 import type { TFunction } from "locales/client";
 
 import { getAttributeValueLabel } from "@/shared/lib/attribute-value-translation";
+import { listPhotos } from "@/server/progress-photos/progress-photo.service";
+import { isMediaConfigured } from "@/server/progress-photos/media-signing";
 import { listMeasurements } from "@/server/body-measurements/body-measurement.service";
 import { toMeasurementRows } from "@/server/body-measurements/body-measurement.fields";
 import {
@@ -16,6 +18,7 @@ import {
   findUserWorkouts,
   findUserWorkoutTotals,
 } from "@/server/admin/admin-users.repository";
+import { ProgressPhotos } from "@/features/body-progress/ui/progress-photos";
 import { BodyProgress } from "@/features/body-progress/ui/body-progress";
 import { UserAdminActions } from "@/features/admin/users/ui/user-admin-actions";
 import { EmptyState, PageHeader, Pagination, Panel, StatCard, pageFrom } from "@/features/admin/shared/ui/admin-ui";
@@ -45,7 +48,7 @@ interface AdminUserPageProps {
 export default async function AdminUserPage({ params, searchParams }: AdminUserPageProps) {
   const { id } = await params;
   const page = pageFrom((await searchParams).page);
-  const [admin, user, totals, workouts, enrollments, favorites, measurements, topExercises, t] = await Promise.all([
+  const [admin, user, totals, workouts, enrollments, favorites, measurements, photos, topExercises, t] = await Promise.all([
     serverRequiredUser(),
     findUserProfile(id),
     findUserWorkoutTotals(id),
@@ -53,6 +56,7 @@ export default async function AdminUserPage({ params, searchParams }: AdminUserP
     findUserEnrollments(id),
     findUserFavoriteExercises(id),
     listMeasurements(id),
+    listPhotos(id),
     findUserTopExercises(id),
     getI18n(),
   ]);
@@ -203,6 +207,10 @@ export default async function AdminUserPage({ params, searchParams }: AdminUserP
 
       <Panel title={`Măsurători corporale (${measurements.length})`}>
         <BodyProgress readOnly rows={toMeasurementRows(measurements)} />
+      </Panel>
+
+      <Panel title={`Poze de progres (${photos.length})`}>
+        <ProgressPhotos enabled={isMediaConfigured()} photos={photos} readOnly />
       </Panel>
 
       <Panel title={`Antrenamente (${user._count.WorkoutSession})`}>

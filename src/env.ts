@@ -24,6 +24,9 @@ export const env = createEnv({
     SMTP_USER: z.string().optional(),
     SMTP_PASS: z.string().optional(),
     SMTP_FROM: z.string().optional(),
+    // Progress photos on the media server (brand/media-server/media.php); photos are off while either is missing
+    MEDIA_URL: z.string().url().optional(),
+    MEDIA_SECRET: z.string().min(32).optional(),
     //issue fixed in zod 4. See https://github.com/colinhacks/zod/issues/3906
     SMTP_SECURE: booleanString.default("false"),
 
