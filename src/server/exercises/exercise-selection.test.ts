@@ -33,11 +33,18 @@ describe("selectExercises", () => {
     expect(picked.map((e) => e.id)).toEqual(["p1", "p2", "s1"]);
   });
 
-  it("leaves no room for secondary exercises at a limit of 3, the default", () => {
-    // 70% of 3 rounds up to 3 primary slots: a muscle with few primary exercises gets no secondary ones.
+  it("fills with secondary exercises when there are too few primary ones, at the default limit of 3", () => {
+    // 70% of 3 rounds up to 3 primary slots; the missing ones come from the secondary exercises.
     const picked = selectExercises(exercises("p", 1), exercises("s", 5), 3, noShuffle);
+    expect(picked.map((e) => e.id)).toEqual(["p1", "s1", "s2"]);
 
-    expect(picked.map((e) => e.id)).toEqual(["p1"]);
+    const onlySecondary = selectExercises([], exercises("s", 5), 3, noShuffle);
+    expect(onlySecondary.map((e) => e.id)).toEqual(["s1", "s2", "s3"]);
+  });
+
+  it("still takes only primary exercises at the default limit when there are enough", () => {
+    const picked = selectExercises(exercises("p", 5), exercises("s", 5), 3, noShuffle);
+    expect(picked.map((e) => e.id)).toEqual(["p1", "p2", "p3"]);
   });
 
   it("returns what exists when there are fewer exercises than the limit", () => {

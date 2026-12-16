@@ -17,7 +17,8 @@ const PRIMARY_RATIO = 0.7;
 
 /**
  * Picks `limit` exercises for one muscle: about 70% where it is the primary muscle,
- * the rest where it is secondary, topped up with more primary ones when secondaries run out.
+ * the rest where it is secondary. When one kind runs short, the other fills the gap: more primary
+ * ones first, then more secondary ones, so a muscle with few primary exercises still gets `limit`.
  */
 export function selectExercises<T extends { id: string }>(
   primary: readonly T[],
@@ -32,16 +33,9 @@ export function selectExercises<T extends { id: string }>(
   const targetPrimary = Math.ceil(limit * PRIMARY_RATIO);
   const targetSecondary = limit - targetPrimary;
 
-  const selected = shuffledPrimary.slice(0, targetPrimary);
-
-  if (selected.length < limit) {
-    selected.push(...shuffledSecondary.slice(0, targetSecondary));
-
-    const stillNeeded = limit - selected.length;
-    if (stillNeeded > 0) {
-      selected.push(...shuffledPrimary.slice(targetPrimary, targetPrimary + stillNeeded));
-    }
-  }
+  const selected = [...shuffledPrimary.slice(0, targetPrimary), ...shuffledSecondary.slice(0, targetSecondary)];
+  const spare = [...shuffledPrimary.slice(targetPrimary), ...shuffledSecondary.slice(targetSecondary)];
+  selected.push(...spare.slice(0, Math.max(0, limit - selected.length)));
 
   // Final shuffle so primary exercises don't always come first.
   return shuffleFn(selected).slice(0, limit);
