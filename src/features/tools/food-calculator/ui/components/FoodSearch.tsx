@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import { useI18n } from "locales/client";
 import { useQuery } from "@tanstack/react-query";
@@ -16,7 +16,17 @@ async function fetchFoods(query: string): Promise<Food[]> {
   return data.foods;
 }
 
-export function FoodSearch({ onSelect }: { onSelect: (food: Food) => void }) {
+const NO_FOODS: Food[] = [];
+
+function normalize(text: string): string {
+  return text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
+/** Finds foods in the catalogue; `ownFoods` (the user's saved products) that match are listed first. */
+export function FoodSearch({ onSelect, ownFoods = NO_FOODS }: { onSelect: (food: Food) => void; ownFoods?: Food[] }) {
   const t = useI18n();
   const inputId = useId();
   const [text, setText] = useState("");
@@ -28,12 +38,18 @@ export function FoodSearch({ onSelect }: { onSelect: (food: Food) => void }) {
     return () => clearTimeout(timer);
   }, [text]);
 
-  const { data: foods = [], isFetching } = useQuery({
+  const { data: catalogFoods = [], isFetching } = useQuery({
     queryKey: ["foods", query],
     queryFn: () => fetchFoods(query),
     enabled: query.length >= 2,
     staleTime: 60 * 60 * 1000,
   });
+
+  const foods = useMemo(() => {
+    const words = normalize(query).split(/\s+/).filter(Boolean);
+    const own = words.length === 0 ? [] : ownFoods.filter((food) => words.every((word) => normalize(food.name).includes(word)));
+    return [...own, ...catalogFoods];
+  }, [query, ownFoods, catalogFoods]);
 
   const select = (food: Food) => {
     onSelect(food);
@@ -75,6 +91,7 @@ export function FoodSearch({ onSelect }: { onSelect: (food: Food) => void }) {
                 >
                   <span className="block text-sm font-medium text-base-content">{food.name}</span>
                   <span className="block text-xs text-base-content/60">
+                    {food.id.startsWith("user-") && `${t("tools.food-calculator.scan.my_products")} · `}
                     {t("tools.food-calculator.per_100g_short", { kcal: formatNumber(food.kcal) })}
                   </span>
                 </button>

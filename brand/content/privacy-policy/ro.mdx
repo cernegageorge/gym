@@ -21,6 +21,7 @@ Această politică explică ce date personale colectează **gym.cernega.ro** (�
 - nota și comentariul opțional dat unei sesiuni;
 - programele la care te-ai înscris și progresul în ele;
 - exercițiile favorite, preferințele de antrenament și rețetele salvate în calculatorul de alimente;
+- produsele ambalate pe care le păstrezi în „Produsele mele” (numele, marca, codul de bare și valorile nutriționale);
 - mesajele de feedback pe care ni le trimiți.
 
 **Datele tehnice ale sesiunii de autentificare**: adresa IP și tipul de browser și dispozitiv, păstrate cât timp ești autentificat, ca să îți protejăm contul.
@@ -30,12 +31,17 @@ Această politică explică ce date personale colectează **gym.cernega.ro** (�
 **Ce NU colectăm:**
 
 - datele introduse în calculatoarele de calorii, IMC și zone de puls (vârstă, greutate, înălțime) **nu sunt trimise și nu sunt salvate** pe serverele noastre: calculul se face în browserul tău;
+- **pozele etichetelor** pe care le faci în calculatorul de alimente nu sunt trimise nicăieri: textul este citit direct în browserul tău; la fel imaginea camerei când scanezi un cod de bare;
 - nu colectăm date de plată: serviciul este gratuit.
+
+**Căutarea unui cod de bare:** când scanezi sau scrii un cod de bare, serverul nostru caută produsul în baza de date publică [Open Food Facts](https://world.openfoodfacts.org). Trimitem doar codul de bare, nu adresa ta IP sau alte date despre tine.
+
+**Fișierele pentru scanare:** programele care citesc codurile de bare (ZXing) și textul din poze (Tesseract) se descarcă în browserul tău, prima dată când le folosești, de pe serviciul public jsDelivr. Ca la orice descărcare, jsDelivr vede adresa IP a dispozitivului tău.
 
 ## 3. De ce folosim datele și pe ce temei legal
 
 - **Crearea contului și autentificarea** (datele contului, datele sesiunii). Temei: executarea contractului (art. 6 alin. 1 lit. b).
-- **Salvarea antrenamentelor, programelor, statisticilor și rețetelor** (datele de antrenament). Temei: executarea contractului (art. 6 alin. 1 lit. b).
+- **Salvarea antrenamentelor, programelor, statisticilor, rețetelor și produselor** (datele de antrenament). Temei: executarea contractului (art. 6 alin. 1 lit. b).
 - **E-mailuri despre cont (confirmare, resetare parolă)** (adresa de e-mail). Temei: executarea contractului (art. 6 alin. 1 lit. b).
 - **Afișarea în clasament** (nume, fotografie, seria de antrenamente). Temei: interes legitim (art. 6 alin. 1 lit. f): motivarea comunității; poți cere oricând să nu apari.
 - **Securitatea contului și prevenirea abuzurilor** (datele sesiunii). Temei: interes legitim (art. 6 alin. 1 lit. f).
@@ -54,6 +60,8 @@ Folosim doar furnizori care prelucrează datele în numele nostru, pentru funcț
 - **Google**: autentificarea cu contul Google, dacă o alegi;
 - **furnizorul de e-mail** prin care trimitem mesajele despre cont;
 - **OpenPanel**: statisticile de utilizare fără cookie-uri.
+
+Mai primesc câteva date, ca servicii independente (nu în numele nostru): **Open Food Facts** (doar codul de bare căutat) și **jsDelivr** (adresa IP, la descărcarea fișierelor pentru scanare).
 
 Pentru transferurile în afara Spațiului Economic European (de exemplu către Vercel, în SUA), furnizorii folosesc garanțiile prevăzute de GDPR: Cadrul UE–SUA privind confidențialitatea datelor sau clauzele contractuale standard aprobate de Comisia Europeană.
 

@@ -2,18 +2,21 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { useAction } from "next-safe-action/hooks";
-import { Save, FilePlus2 } from "lucide-react";
+import { Save, FilePlus2, ScanBarcode, X } from "lucide-react";
 import { useI18n } from "locales/client";
 
 import type { Food, RecipeView } from "@/entities/food/types/food.types";
 
+import { ScanProductDialog } from "@/features/tools/food-calculator/ui/components/scan/ScanProductDialog";
 import { RecipeLibrary } from "@/features/tools/food-calculator/ui/components/RecipeLibrary";
 import { NutritionSummary } from "@/features/tools/food-calculator/ui/components/NutritionSummary";
 import { IngredientRow } from "@/features/tools/food-calculator/ui/components/IngredientRow";
 import { FoodSearch } from "@/features/tools/food-calculator/ui/components/FoodSearch";
 import { itemGrams, itemsFromRecipe, newItem, type CalculatorItem } from "@/features/tools/food-calculator/lib/food-calculator";
 import { saveRecipeAction } from "@/features/tools/food-calculator/actions/save-recipe.action";
+import { getUserFoodsAction } from "@/features/tools/food-calculator/actions/get-user-foods.action";
 import { getRecipesAction } from "@/features/tools/food-calculator/actions/get-recipes.action";
+import { deleteUserFoodAction } from "@/features/tools/food-calculator/actions/delete-user-food.action";
 import { deleteRecipeAction } from "@/features/tools/food-calculator/actions/delete-recipe.action";
 import { useCurrentUser } from "@/entities/user/model/useCurrentUser";
 import { sumNutrition } from "@/entities/food/lib/nutrition";
@@ -32,12 +35,28 @@ export function FoodCalculatorClient({ readyRecipes }: { readyRecipes: RecipeVie
   /** The ready-made recipe shown below the calculator, with its method */
   const [shownRecipe, setShownRecipe] = useState<RecipeView | null>(null);
   const [myRecipes, setMyRecipes] = useState<RecipeView[]>([]);
+  /** Packaged products the user saved from a barcode or a label photo */
+  const [myProducts, setMyProducts] = useState<Food[]>([]);
+  const [scanOpen, setScanOpen] = useState(false);
 
   const { execute: loadMyRecipes } = useAction(getRecipesAction, { onSuccess: ({ data }) => setMyRecipes(data ?? []) });
+  const { execute: loadMyProducts } = useAction(getUserFoodsAction, { onSuccess: ({ data }) => setMyProducts(data ?? []) });
   const userId = user?.id;
   useEffect(() => {
-    if (userId) loadMyRecipes();
-  }, [userId, loadMyRecipes]);
+    if (userId) {
+      loadMyRecipes();
+      loadMyProducts();
+    }
+  }, [userId, loadMyRecipes, loadMyProducts]);
+
+  const deleteProduct = useAction(deleteUserFoodAction, {
+    onSuccess: ({ data }) => {
+      if (!data) return;
+      setMyProducts((products) => products.filter((product) => product.id !== data.id));
+      brandedToast({ title: t("tools.food-calculator.scan.product_deleted"), variant: "success" });
+    },
+    onError: ({ error }) => brandedToast({ title: error.serverError ?? t("tools.food-calculator.save_error"), variant: "error" }),
+  });
 
   const saveRecipe = useAction(saveRecipeAction, {
     onSuccess: ({ data }) => {
@@ -82,6 +101,17 @@ export function FoodCalculatorClient({ readyRecipes }: { readyRecipes: RecipeVie
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const addScannedProduct = (food: Food, saved: boolean) => {
+    if (saved) setMyProducts((products) => [food, ...products.filter((product) => product.id !== food.id)]);
+    addFood(food);
+  };
+
+  const removeProduct = (food: Food) => {
+    if (window.confirm(t("tools.food-calculator.scan.delete_product_confirm", { name: food.name }))) {
+      deleteProduct.execute({ id: food.id });
+    }
+  };
+
   const removeRecipe = (recipe: RecipeView) => {
     if (window.confirm(t("tools.food-calculator.delete_confirm", { name: recipe.name }))) {
       deleteRecipe.execute({ id: recipe.id });
@@ -109,7 +139,37 @@ export function FoodCalculatorClient({ readyRecipes }: { readyRecipes: RecipeVie
     <div className="max-w-5xl mx-auto grid gap-6">
       <div className="grid gap-6 lg:grid-cols-[1fr_minmax(0,22rem)] items-start">
         <div className="rounded-3xl border border-base-content/5 bg-base-100/50 dark:bg-base-200/20 p-5 sm:p-6 shadow-xl space-y-5">
-          <FoodSearch onSelect={addFood} />
+          <FoodSearch onSelect={addFood} ownFoods={myProducts} />
+
+          <div className="space-y-2">
+            <button className="btn btn-outline btn-sm rounded-xl" onClick={() => setScanOpen(true)} type="button">
+              <ScanBarcode className="w-4 h-4" />
+              {t("tools.food-calculator.scan.scan_button")}
+            </button>
+            {myProducts.length > 0 && (
+              <div>
+                <p className="text-xs font-semibold text-base-content/70 mb-1">{t("tools.food-calculator.scan.my_products")}</p>
+                <ul className="flex flex-wrap gap-2">
+                  {myProducts.map((product) => (
+                    <li className="flex items-center rounded-full border border-base-content/10 bg-base-100 text-xs" key={product.id}>
+                      <button className="pl-3 pr-1 py-1 hover:underline" onClick={() => addFood(product)} type="button">
+                        {product.name}
+                      </button>
+                      <button
+                        aria-label={t("tools.food-calculator.scan.delete_product", { name: product.name })}
+                        className="p-1 pr-2 text-base-content/50 hover:text-error"
+                        onClick={() => removeProduct(product)}
+                        title={t("tools.food-calculator.delete")}
+                        type="button"
+                      >
+                        <X className="w-3 h-3" />
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+          </div>
 
           <div>
             <h2 className="text-lg font-bold text-base-content mb-1">{t("tools.food-calculator.ingredients_title")}</h2>
@@ -191,6 +251,8 @@ export function FoodCalculatorClient({ readyRecipes }: { readyRecipes: RecipeVie
           </ol>
         </section>
       )}
+
+      <ScanProductDialog isSignedIn={Boolean(user)} onConfirmed={addScannedProduct} onOpenChange={setScanOpen} open={scanOpen} />
 
       <RecipeLibrary
         isSignedIn={Boolean(user)}

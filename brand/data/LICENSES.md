@@ -10,5 +10,8 @@
 | `foods-ro.json` (`ciqual-*` ids) | [ANSES CIQUAL 2020](https://ciqual.anses.fr) food composition table, English version from [Zenodo record 4770202](https://zenodo.org/records/4770202) | CC-BY 4.0 | **required**: shown under the food calculator and on the About page. Romanian names, search keywords and portions are our own; 12 duplicate or wrong entries dropped, alcoholic energy checked |
 | `foods-ro.json` (`usda-*` ids) | [USDA FoodData Central](https://fdc.nal.usda.gov), SR Legacy (2018-04): wheat flours, cornmeal, ground pork, sauerkraut, cottage cheese, whey powder, yeast | public domain (CC0) | not required, credited on the About page |
 | `recipes-ro.json` | Recipes written for this project; ingredients point to `foods-ro.json` | own work | – |
+| (none: looked up live) Barcode products, `/api/foods/barcode/[code]` | [Open Food Facts](https://world.openfoodfacts.org) product API, cached 24 h; only the products a user saves are stored, in their account (`user_foods`) | ODbL 1.0 (database), DbCL (contents) | **required**: shown in the scan dialog with a link to the product, and on the About page |
 
 Fitwill content: not used. Using it needs the written agreement of Fitwill, stored here before any import.
+
+Libraries used for scanning, loaded in the browser: `barcode-detector` (MIT, ZXing-C++ WebAssembly, Apache-2.0) and `tesseract.js` (Apache-2.0); both download their WebAssembly and language files from jsDelivr.

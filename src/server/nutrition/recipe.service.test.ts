@@ -17,6 +17,16 @@ vi.mock("@/server/nutrition/food-catalog", () => ({
       : null,
 }));
 
+vi.mock("@/server/nutrition/user-food.service", () => ({
+  // Only Alice has a scanned product of her own.
+  getUserFoodMap: async (userId: string) =>
+    new Map(
+      userId === "user-alice"
+        ? [["user-yogurt", { id: "user-yogurt", name: "Iaurt", group: "", kcal: 60, protein: 4, carbs: 5, fat: 2, sugars: 5, fibre: 0, satFat: 1, salt: 0.1, portions: [] }]]
+        : [],
+    ),
+}));
+
 import { MAX_RECIPES_PER_USER, deleteRecipeForUser, getRecipesForUser, saveRecipeForUser } from "./recipe.service";
 
 const ALICE = "user-alice";
@@ -92,5 +102,25 @@ describe("getRecipesForUser", () => {
     ]);
     const [recipe] = await getRecipesForUser(ALICE);
     expect(recipe.ingredients).toHaveLength(1);
+  });
+});
+
+describe("recipes with the user's own products", () => {
+  it("accepts a product the user scanned", async () => {
+    repoMock.countRecipesByUser.mockResolvedValue(0);
+    repoMock.createRecipe.mockResolvedValue(
+      record({ ingredients: [{ id: "i1", recipeId: "recipe-1", foodId: "user-yogurt", grams: 150, order: 0 }] }),
+    );
+
+    const view = await saveRecipeForUser(ALICE, { ...input, ingredients: [{ foodId: "user-yogurt", grams: 150 }] });
+
+    expect(view.ingredients[0].food.name).toBe("Iaurt");
+  });
+
+  it("refuses another user's product", async () => {
+    await expect(saveRecipeForUser(MALLORY, { ...input, ingredients: [{ foodId: "user-yogurt", grams: 150 }] })).rejects.toMatchObject({
+      code: "BAD_REQUEST",
+    });
+    expect(repoMock.createRecipe).not.toHaveBeenCalled();
   });
 });
