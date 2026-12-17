@@ -1,13 +1,11 @@
-import { useRouter } from "next/navigation";
 import { Play, Repeat2, Trash2 } from "lucide-react";
 import { useCurrentLocale, useI18n } from "locales/client";
-import { ExerciseAttributeNameEnum } from "@prisma/client";
 
 import { useWorkoutSessionService } from "@/shared/lib/workout-session/use-workout-session.service";
 import { useWorkoutFeedback } from "@/shared/hooks/use-workout-feedback";
+import { paths } from "@/shared/constants/paths";
 import { useWorkoutSessions } from "@/features/workout-session/model/use-workout-sessions";
-import { useWorkoutBuilderStore } from "@/features/workout-builder/model/workout-builder.store";
-import { getExerciseAttributesValueOf, getPrimaryMuscle, getAttributeValue } from "@/entities/exercise/shared/muscles";
+import { useRepeatWorkoutSession } from "@/features/workout-session/model/use-repeat-workout-session";
 import { getExerciseName } from "@/entities/exercise/shared/exercise-name";
 import { Link } from "@/components/ui/link";
 import { Button } from "@/components/ui/button";
@@ -24,8 +22,7 @@ const BADGE_COLORS = [
 export function WorkoutSessionList() {
   const locale = useCurrentLocale();
   const t = useI18n();
-  const router = useRouter();
-  const loadFromSession = useWorkoutBuilderStore((s) => s.loadFromSession);
+  const repeatSession = useRepeatWorkoutSession();
   const { remove } = useWorkoutSessionService();
   const feedback = useWorkoutFeedback();
 
@@ -48,54 +45,8 @@ export function WorkoutSessionList() {
   };
 
   const handleRepeat = (id: string) => {
-    feedback.onNextExercise();
     const sessionToCopy = sessions.find((s) => s.id === id);
-    if (!sessionToCopy) return;
-
-    const allEquipment = Array.from(
-      new Set(
-        sessionToCopy.exercises.flatMap((ex) => getExerciseAttributesValueOf(ex, ExerciseAttributeNameEnum.EQUIPMENT)).filter(Boolean),
-      ),
-    );
-
-    // Utilise les muscles stockés dans la session, sinon fallback sur les muscles primaires des exercices
-    const allMuscles =
-      sessionToCopy.muscles && sessionToCopy.muscles.length > 0
-        ? sessionToCopy.muscles
-        : Array.from(
-            new Set(
-              sessionToCopy.exercises
-                .flatMap((ex) => getExerciseAttributesValueOf(ex, ExerciseAttributeNameEnum.PRIMARY_MUSCLE))
-                .filter(Boolean),
-            ),
-          );
-
-    const exercisesByMuscle = allMuscles.map((muscle) => ({
-      muscle,
-      exercises: sessionToCopy.exercises
-        .filter((ex) => {
-          const primaryMuscle = getPrimaryMuscle(ex.attributes || []);
-          return primaryMuscle && getAttributeValue(primaryMuscle) === muscle;
-        })
-        .map((ex) => ({
-          ...ex,
-          id: ex.id,
-          workoutSessionId: sessionToCopy.id,
-          exerciseId: ex.id,
-          order: ex.order,
-        })),
-    }));
-
-    const exercisesOrder = sessionToCopy.exercises.map((ex) => ex.id);
-
-    // 5. inject in the builder and go step 3
-    loadFromSession({
-      equipment: allEquipment,
-      muscles: allMuscles,
-      exercisesByMuscle,
-      exercisesOrder,
-    });
-    router.push("/?fromSession=1");
+    if (sessionToCopy) repeatSession(sessionToCopy);
   };
 
   return (
@@ -164,7 +115,7 @@ export function WorkoutSessionList() {
               </div>
               <div className="flex gap-2 items-center mt-2 sm:mt-0">
                 {isActive && (
-                  <Link className="w-auto flex items-center gap-2 flex-col" href="/" variant="nav">
+                  <Link className="w-auto flex items-center gap-2 flex-col" href={paths.workoutBuilder} variant="nav">
                     <Play className="w-7 h-7 text-blue-500 dark:text-blue-400" />
                     <span className="sr-only">{t("workout_builder.session.back_to_workout")}</span>
                     <span>{t("workout_builder.session.back_to_workout")}</span>

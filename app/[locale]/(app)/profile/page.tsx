@@ -52,7 +52,7 @@ export default function ProfilePage() {
       </div>
       <WorkoutSessionList />
       <div className="mt-8 flex justify-center">
-        <Button onClick={() => router.push("/")} size="large">
+        <Button onClick={() => router.push(paths.workoutBuilder)} size="large">
           {t("profile.new_workout")}
         </Button>
       </div>

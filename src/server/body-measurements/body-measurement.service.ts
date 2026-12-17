@@ -37,3 +37,10 @@ export async function addMeasurement(userId: string, input: MeasurementInput) {
 export async function removeMeasurement(userId: string, id: string) {
   if ((await repo.deleteMeasurement(userId, id)) === 0) throw new ServerError("NOT_FOUND", "Înregistrarea nu a fost găsită.");
 }
+
+/** The most recent weight the user logged, or null when they never logged one. */
+export async function getLatestWeight(userId: string): Promise<{ kg: number; measuredAt: string } | null> {
+  const withWeight = (await repo.findMeasurements(userId)).filter((record) => record.weightKg != null);
+  const last = withWeight.at(-1);
+  return last ? { kg: last.weightKg as number, measuredAt: last.measuredAt.toISOString().slice(0, 10) } : null;
+}
