@@ -49,7 +49,7 @@ export function ProgressPhotos({ photos, enabled, hasConsent = false, readOnly =
   const [note, setNote] = useState("");
 
   if (!enabled) {
-    return readOnly ? <p className="text-sm text-gray-500">Pozele nu sunt activate.</p> : null;
+    return <p className="rounded-xl border border-gray-200 p-4 text-sm text-gray-500 dark:border-gray-700">Pozele de progres nu sunt activate încă.</p>;
   }
 
   const upload = async (event: React.FormEvent) => {
