@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useMemo } from "react";
-import { useQueryState } from "nuqs";
+import { parseAsString, useQueryStates } from "nuqs";
 import { useRouter } from "next/navigation";
 import Image from "next/image";
 import { useI18n } from "locales/client";
@@ -35,7 +35,10 @@ export function WorkoutStepper() {
 
   const t = useI18n();
   const router = useRouter();
-  const [fromSession, setFromSession] = useQueryState("fromSession");
+  const [{ fromSession }, setBuilderQuery] = useQueryStates({ fromSession: parseAsString, antrenament: parseAsString });
+  // Leaving a repeated session's exercises keeps the builder in the address (?antrenament=1), so a refresh
+  // stays here instead of going to "Azi" (app/[locale]/(app)/page.tsx).
+  const leaveRepeatedSession = () => setBuilderQuery({ fromSession: null, antrenament: "1" });
   const {
     currentStep,
     selectedEquipment,
@@ -163,17 +166,17 @@ export function WorkoutStepper() {
 
   const handleToggleEquipment = (equipment: ExerciseAttributeValueEnum) => {
     toggleEquipment(equipment);
-    if (fromSession) setFromSession(null);
+    if (fromSession) leaveRepeatedSession();
   };
 
   const handleClearEquipment = () => {
     clearEquipment();
-    if (fromSession) setFromSession(null);
+    if (fromSession) leaveRepeatedSession();
   };
 
   const handleToggleMuscle = (muscle: ExerciseAttributeValueEnum) => {
     toggleMuscle(muscle);
-    if (fromSession) setFromSession(null);
+    if (fromSession) leaveRepeatedSession();
   };
 
   const handleStepClick = (stepNumber: number) => {
