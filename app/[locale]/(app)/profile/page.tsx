@@ -1,7 +1,10 @@
 "use client";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
+import { TrendingUp } from "lucide-react";
 import { useI18n } from "locales/client";
 
+import { paths } from "@/shared/constants/paths";
 import { HorizontalTopBanner } from "@/modules/ads/ui";
 import { WorkoutSessionList } from "@/features/workout-session/ui/workout-session-list";
 import { WorkoutSessionHeatmap } from "@/features/workout-session/ui/workout-session-heatmap";
@@ -34,8 +37,12 @@ export default function ProfilePage() {
       {!session && <LocalAlert className="my-4" />}
       {session && (
         <div className="mt-4">
-          <div>
+          <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-2xl font-bold">Hello, {session.user?.name} 👋</h2>
+            <Link className="btn btn-outline btn-sm gap-2" href={paths.progress}>
+              <TrendingUp className="h-4 w-4" />
+              Evoluția mea
+            </Link>
           </div>
         </div>
       )}

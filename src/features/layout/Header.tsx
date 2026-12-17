@@ -1,11 +1,12 @@
 "use client";
 
 import Image from "next/image";
-import { LogIn, UserPlus, LogOut, User, Crown, Sparkles } from "lucide-react";
+import { LogIn, UserPlus, LogOut, User, Crown, Sparkles, TrendingUp } from "lucide-react";
 import { useI18n } from "locales/client";
 import Logo from "@public/logo.png";
 import ChristmasLogo from "@public/images/seasonal/logo-christmas.png";
 
+import { paths } from "@/shared/constants/paths";
 import { SiteConfig } from "@/shared/config/site-config";
 import { RemoveAdsText } from "@/modules/premium/ui/RemoveAdsText";
 import { usePremiumStatus } from "@/modules/premium/lib/use-premium";
@@ -92,9 +93,15 @@ export const Header = () => {
               tabIndex={0}
             >
               <li>
-                <Link className="!no-underline" href="/profil" size="base" variant="nav">
+                <Link className="!no-underline" href={paths.profile} size="base" variant="nav">
                   <User className="w-4 h-4 text-gray-700 dark:text-gray-300" />
                   {t("commons.profile")}
+                </Link>
+              </li>
+              <li>
+                <Link className="!no-underline" href={paths.progress} size="base" variant="nav">
+                  <TrendingUp className="w-4 h-4 text-gray-700 dark:text-gray-300" />
+                  Evoluția mea
                 </Link>
               </li>
 

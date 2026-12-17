@@ -7,6 +7,7 @@ export const paths = {
   resetPassword: "/cont/resetare-parola",
   verifyEmail: "/cont/verificare-email",
   profile: "/profil",
+  progress: "/profil/evolutie",
   privacy: "/confidentialitate",
   terms: "/termeni-si-conditii",
   programs: "/programe",
