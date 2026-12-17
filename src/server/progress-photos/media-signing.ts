@@ -2,7 +2,7 @@ import { createHmac } from "node:crypto";
 
 import { env } from "@/env";
 
-export type MediaAction = "put" | "get" | "exists" | "delete";
+export type MediaAction = "put" | "get" | "thumb" | "exists" | "delete";
 
 /** Same pattern as KEY_PATTERN in brand/media-server/media.php. */
 export const STORAGE_KEY_PATTERN = /^[A-Za-z0-9_-]{1,64}\/[A-Za-z0-9-]{1,64}\.jpg$/;

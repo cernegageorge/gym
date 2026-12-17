@@ -8,6 +8,7 @@
  * Cereri (toți parametrii în adresă: a = acțiunea, k = cheia fișierului, e = expirarea, s = semnătura):
  *   POST ?a=put     câmpul "file" (JPEG, PNG sau WebP)  -> salvează poza ca JPEG curat, fără date EXIF/GPS
  *   GET  ?a=get     -> trimite poza
+ *   GET  ?a=thumb   -> trimite miniatura de 400 px (sau poza, dacă miniatura lipsește)
  *   GET  ?a=exists  -> 200 dacă poza există, altfel 404
  *   POST ?a=delete  -> șterge poza
  */
@@ -21,7 +22,8 @@ const ALLOWED_ORIGIN = 'https://gym.cernega.ro';
 // -------------------------------------
 
 const MAX_BYTES = 12 * 1024 * 1024;
-const MAX_SIDE = 2000;
+const MAX_SIDE = 1280;
+const THUMB_SIDE = 400;
 const KEY_PATTERN = '~^[A-Za-z0-9_-]{1,64}/[A-Za-z0-9-]{1,64}\.jpg$~';
 
 header('X-Content-Type-Options: nosniff');
@@ -55,7 +57,7 @@ $key = (string) ($_GET['k'] ?? '');
 $expires = (string) ($_GET['e'] ?? '');
 $signature = (string) ($_GET['s'] ?? '');
 
-if (!in_array($action, ['put', 'get', 'exists', 'delete'], true)) {
+if (!in_array($action, ['put', 'get', 'thumb', 'exists', 'delete'], true)) {
     fail(400, 'Acțiune necunoscută.');
 }
 if (!preg_match(KEY_PATTERN, $key)) {
@@ -70,17 +72,20 @@ if (!hash_equals($expected, $signature)) {
 }
 
 $path = STORAGE . '/photos/' . $key;
+$thumbPath = substr($path, 0, -4) . '.thumb.jpg';
 $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 
 switch ($action) {
     case 'get':
-        if (!is_file($path)) {
+    case 'thumb':
+        $file = ($action === 'thumb' && is_file($thumbPath)) ? $thumbPath : $path;
+        if (!is_file($file)) {
             fail(404, 'Poza nu există.');
         }
         header('Content-Type: image/jpeg');
-        header('Content-Length: ' . filesize($path));
-        header('Cache-Control: private, max-age=600');
-        readfile($path);
+        header('Content-Length: ' . filesize($file));
+        header('Cache-Control: private, max-age=3600');
+        readfile($file);
         exit;
 
     case 'exists':
@@ -92,8 +97,10 @@ switch ($action) {
         if ($method !== 'POST') {
             fail(405, 'Folosește POST.');
         }
-        if (is_file($path)) {
-            unlink($path);
+        foreach ([$path, $thumbPath] as $file) {
+            if (is_file($file)) {
+                unlink($file);
+            }
         }
         http_response_code(200);
         echo 'ok';
@@ -159,12 +166,20 @@ switch ($action) {
         if (!is_dir($dir) && !mkdir($dir, 0700, true)) {
             fail(500, 'Nu pot crea folderul.');
         }
+        $thumbScale = min(1, THUMB_SIDE / max($newWidth, $newHeight));
+        $thumbWidth = max(1, (int) round($newWidth * $thumbScale));
+        $thumbHeight = max(1, (int) round($newHeight * $thumbScale));
+        $thumb = imagecreatetruecolor($thumbWidth, $thumbHeight);
+        imagecopyresampled($thumb, $output, 0, 0, 0, 0, $thumbWidth, $thumbHeight, $newWidth, $newHeight);
+
         $temp = $path . '.tmp';
-        if (!imagejpeg($output, $temp, 85) || !rename($temp, $path)) {
+        if (!imagejpeg($thumb, $thumbPath, 75) || !imagejpeg($output, $temp, 80) || !rename($temp, $path)) {
             @unlink($temp);
+            @unlink($thumbPath);
             fail(500, 'Nu pot salva poza.');
         }
         chmod($path, 0600);
+        chmod($thumbPath, 0600);
         http_response_code(201);
         echo 'ok';
         exit;

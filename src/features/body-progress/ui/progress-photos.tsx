@@ -8,14 +8,14 @@ import { confirmPhotoUploadAction, deletePhotoAction, startPhotoUploadAction } f
 
 import type { ProgressPhotoView } from "@/server/progress-photos/progress-photo.service";
 
-const MAX_SIDE = 2000;
+const MAX_SIDE = 1280;
 const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Bucharest" }).format(new Date());
 const showDate = (day: string) => {
   const [year, month, date] = day.split("-");
   return `${Number(date)}.${month}.${year}`;
 };
 
-/** Redraws the photo as a JPEG of at most 2000 px: smaller upload, and the EXIF data (GPS included) is left behind. */
+/** Redraws the photo as a JPEG of at most 1280 px: smaller upload, and the EXIF data (GPS included) is left behind. */
 async function shrink(file: File): Promise<Blob> {
   const bitmap = await createImageBitmap(file, { imageOrientation: "from-image" });
   const scale = Math.min(1, MAX_SIDE / Math.max(bitmap.width, bitmap.height));
@@ -28,7 +28,7 @@ async function shrink(file: File): Promise<Blob> {
   context.fillRect(0, 0, canvas.width, canvas.height);
   context.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
   bitmap.close();
-  return new Promise((resolve, reject) => canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error("blob"))), "image/jpeg", 0.85));
+  return new Promise((resolve, reject) => canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error("blob"))), "image/jpeg", 0.8));
 }
 
 interface ProgressPhotosProps {
@@ -144,7 +144,7 @@ export function ProgressPhotos({ photos, enabled, hasConsent = false, readOnly =
           {photos.map((photo) => (
             <figure className="overflow-hidden rounded-lg border border-gray-200 dark:border-gray-700" key={photo.id}>
               <a href={photo.url} rel="noreferrer" target="_blank">
-                <img alt={`Poză din ${showDate(photo.takenAt)}`} className="aspect-[3/4] w-full object-cover" loading="lazy" src={photo.url} />
+                <img alt={`Poză din ${showDate(photo.takenAt)}`} className="aspect-[3/4] w-full object-cover" loading="lazy" src={photo.thumbUrl} />
               </a>
               <figcaption className="flex items-center justify-between gap-1 p-2 text-xs">
                 <span>

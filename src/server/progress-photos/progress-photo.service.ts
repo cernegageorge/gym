@@ -14,6 +14,7 @@ export interface ProgressPhotoView {
   takenAt: string;
   note: string | null;
   url: string;
+  thumbUrl: string;
 }
 
 function assertConfigured() {
@@ -29,6 +30,7 @@ export async function listPhotos(userId: string): Promise<ProgressPhotoView[]> {
     takenAt: photo.takenAt.toISOString().slice(0, 10),
     note: photo.note,
     url: signedMediaUrl("get", photo.storageKey, VIEW_SECONDS),
+    thumbUrl: signedMediaUrl("thumb", photo.storageKey, VIEW_SECONDS),
   }));
 }
 
