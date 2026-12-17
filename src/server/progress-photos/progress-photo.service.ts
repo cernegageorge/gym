@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 
+import { ownsKey, userFolder } from "./storage-key";
 import * as repo from "./progress-photo.repository";
 import { isMediaConfigured, signedMediaUrl, STORAGE_KEY_PATTERN } from "./media-signing";
 
@@ -48,7 +49,7 @@ export async function startUpload(userId: string, consent: boolean) {
   if ((await repo.countPhotos(userId)) >= MAX_PHOTOS) {
     throw new ServerError("BAD_REQUEST", `Poți păstra cel mult ${MAX_PHOTOS} de poze. Șterge câteva mai vechi.`);
   }
-  const key = `${userId}/${randomUUID()}.jpg`;
+  const key = `${userFolder(userId, await repo.findUserName(userId))}/${randomUUID()}.jpg`;
   if (!STORAGE_KEY_PATTERN.test(key)) throw new ServerError("BAD_REQUEST", "Contul nu poate încărca poze.");
   return { key, uploadUrl: signedMediaUrl("put", key, UPLOAD_SECONDS) };
 }
@@ -56,7 +57,7 @@ export async function startUpload(userId: string, consent: boolean) {
 /** Saves the photo once the media server confirms it holds the file. */
 export async function confirmUpload(userId: string, input: { key: string; takenAt: string; note?: string }) {
   assertConfigured();
-  if (!input.key.startsWith(`${userId}/`) || !STORAGE_KEY_PATTERN.test(input.key)) {
+  if (!ownsKey(userId, input.key)) {
     throw new ServerError("BAD_REQUEST", "Poza nu îți aparține.");
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(input.takenAt)) throw new ServerError("BAD_REQUEST", "Data nu e validă.");

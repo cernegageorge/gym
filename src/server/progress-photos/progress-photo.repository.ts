@@ -20,6 +20,11 @@ export function deletePhoto(id: string) {
   return prisma.progressPhoto.delete({ where: { id } });
 }
 
+export async function findUserName(userId: string) {
+  const user = await prisma.user.findUnique({ where: { id: userId }, select: { name: true } });
+  return user?.name ?? "";
+}
+
 export async function findPhotoConsent(userId: string) {
   const user = await prisma.user.findUnique({ where: { id: userId }, select: { progressPhotoConsentAt: true } });
   return user?.progressPhotoConsentAt ?? null;

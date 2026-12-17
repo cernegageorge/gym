@@ -4,8 +4,7 @@ import { env } from "@/env";
 
 export type MediaAction = "put" | "get" | "thumb" | "exists" | "delete";
 
-/** Same pattern as KEY_PATTERN in brand/media-server/media.php. */
-export const STORAGE_KEY_PATTERN = /^[A-Za-z0-9_-]{1,64}\/[A-Za-z0-9-]{1,64}\.jpg$/;
+export { STORAGE_KEY_PATTERN } from "./storage-key";
 
 export function isMediaConfigured() {
   return Boolean(env.MEDIA_URL && env.MEDIA_SECRET);

@@ -10,8 +10,9 @@ cu un secret comun. Fără o semnătură validă și neexpirată, scriptul nu d�
 2. **Secretul.** Generează un șir aleatoriu de 64 de caractere, de exemplu în PowerShell:
    `-join ((1..64) | % { '{0:x}' -f (Get-Random -Max 16) })`. Pune-l, singur pe un rând, în fișierul
    `cernega-media-private/secret.txt`. Nu-l trimite nimănui pe chat sau e-mail.
-3. **Scriptul.** Deschide `media.php`, înlocuiește `/home/CONT/cernega-media-private` cu calea de la pasul 1 și urcă fișierul
-   în folderul subdomeniului `media.cernega.ro`.
+3. **Scriptul.** Urcă `media.php`, neschimbat, în folderul subdomeniului `media.cernega.ro` (de exemplu `/home/<cont>/media`).
+   Scriptul caută singur `cernega-media-private` în folderul de deasupra, deci cele două foldere trebuie să fie vecine.
+   Pozele fiecărui utilizator stau în `cernega-media-private/photos/<nume-cont>-<id>/`.
 4. **PHP.** În cPanel → *Select PHP Version* (sau *MultiPHP Manager*): PHP 7.4 sau mai nou, cu extensiile `gd` și `exif`
    bifate.
 5. **SSL.** cPanel → *SSL/TLS Status* → *Run AutoSSL*, ca `https://media.cernega.ro` să aibă certificat.
@@ -24,4 +25,4 @@ cu un secret comun. Fără o semnătură validă și neexpirată, scriptul nu d�
 ## Verificare
 
 `https://media.cernega.ro/media.php` deschis direct în browser trebuie să răspundă „Acțiune necunoscută.”. Dacă scrie
-„Serverul media nu este configurat.”, calea din script sau `secret.txt` nu e corectă.
+„Serverul media nu este configurat.”, folderul `cernega-media-private` nu e lângă folderul subdomeniului sau `secret.txt` lipsește.

@@ -2,10 +2,12 @@
 /**
  * Cernega – pozele de progres ale utilizatorilor.
  *
- * Se copiază în folderul subdomeniului media.cernega.ro. Pozele stau în STORAGE, în afara folderelor publice,
+ * Se copiază, neschimbat, în folderul subdomeniului media.cernega.ro. Pozele stau în STORAGE, în afara folderelor publice,
  * și se pot citi, încărca sau șterge doar cu un link semnat de gym.cernega.ro (HMAC-SHA256, cu termen de expirare).
  *
  * Cereri (toți parametrii în adresă: a = acțiunea, k = cheia fișierului, e = expirarea, s = semnătura):
+ * Fiecare utilizator are folderul lui, numit după numele contului și id-ul lui (de exemplu george-cernega-<id>).
+ *
  *   POST ?a=put     câmpul "file" (JPEG, PNG sau WebP)  -> salvează poza ca JPEG curat, fără date EXIF/GPS
  *   GET  ?a=get     -> trimite poza
  *   GET  ?a=thumb   -> trimite miniatura de 400 px (sau poza, dacă miniatura lipsește)
@@ -15,11 +17,10 @@
 
 declare(strict_types=1);
 
-// ---- De completat o singură dată ----
-// Calea completă a folderului privat (din File Manager). NU trebuie să fie în public_html sau în folderul subdomeniului.
-const STORAGE = '/home/CONT/cernega-media-private';
+// Folderul privat stă lângă folderul subdomeniului, nu în el: /home/<cont>/media/media.php -> /home/<cont>/cernega-media-private.
+// Scriptul îl găsește singur, deci fișierul se urcă neschimbat.
+define('STORAGE', dirname(__DIR__) . '/cernega-media-private');
 const ALLOWED_ORIGIN = 'https://gym.cernega.ro';
-// -------------------------------------
 
 const MAX_BYTES = 12 * 1024 * 1024;
 const MAX_SIDE = 1280;
