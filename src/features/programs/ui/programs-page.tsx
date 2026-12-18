@@ -4,6 +4,7 @@ import { Locale } from "locales/types";
 import { getI18n } from "locales/server";
 
 import { getPublicPrograms } from "../actions/get-public-programs.action";
+import { ProgramLevelFilter } from "./program-level-filter";
 import { ProgramCard } from "./program-card";
 
 import { SiteConfig } from "@/shared/config/site-config";
@@ -101,22 +102,14 @@ export async function ProgramsPage({ locale }: ProgramsPageProps) {
           <div>
             <h2 className="sr-only">{t("programs.available_programs")}</h2>
 
-            {/* Grille asymétrique mobile-first */}
-            <div aria-label={t("programs.workout_programs")} className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6" role="list">
-              {programs.map((program, index) => (
-                <article
-                  className={"relative animate-fade-in-up"}
-                  key={program.id}
-                  role="listitem"
-                  style={{
-                    animationDelay: `${index * 100}ms`,
-                    animationFillMode: "both",
-                  }}
-                >
-                  <ProgramCard locale={locale} program={program} size={index === 0 ? "medium" : "medium"} />
-                </article>
-              ))}
-            </div>
+            <ProgramLevelFilter
+              items={programs.map((program) => ({
+                id: program.id,
+                level: program.level,
+                card: <ProgramCard locale={locale} program={program} size="medium" />,
+              }))}
+              label={t("programs.workout_programs")}
+            />
 
             {/* Coming Soon Section - Style plus moderne */}
             <aside className="mt-12 relative">

@@ -53,7 +53,8 @@ export function findPublishedPrograms() {
       },
       enrollments: { select: { id: true } },
     },
-    orderBy: [{ isPremium: "desc" }, { createdAt: "desc" }],
+    // Easiest first (PostgreSQL sorts an enum in declaration order), then in the order they were added.
+    orderBy: [{ isPremium: "desc" }, { level: "asc" }, { createdAt: "asc" }],
   });
 }
 
